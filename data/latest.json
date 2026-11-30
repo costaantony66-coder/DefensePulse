@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:40:51.012Z",
+  "generatedAt": "2026-11-30T14:46:26.446Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,83 @@
     }
   ],
   "items": [
+    {
+      "title": "La Turquie envisagerait de proposer ses systèmes russes de défense aérienne S400 à l’Arabie saoudite",
+      "link": "https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite/",
+      "pubDate": "2026-11-30T11:52:25.000Z",
+      "description": "Durant le premier mandat du président Trump [2017-21], Washington sanctionna Ankara pour avoir acquis quatre systèmes de défense aérienne S-400 auprès de Moscou, au titre de la loi dite CAATSA [Countering America’s Adversaries Through Sanctions Act], laquelle permet de prendre des mesures contre les pays ayant conclu des contrats avec l’industrie russe de l’armement. La...\nCet article La Turquie envisagerait de proposer ses systèmes russes de défense aérienne S400 à l’Arabie saoudite est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Sept djihadistes français condamnés à perpétuité en Irak",
+      "link": "https://armees.com/djihadistes-francais-irak-proces-daesh/",
+      "pubDate": "2026-11-30T10:40:00.000Z",
+      "description": "En novembre 2026, sept djihadistes français ont été condamnés à perpétuité en Irak. Parmi eux, Quentin Le Brun et Adrien Guihal incarnent les rôles stratégiques au sein de Daesh : propagandistes, traducteurs, coordinateurs. Ces profils révèlent une organisation hybride, exploitant les compétences occidentales comme armes asymétriques. Les failles du procès irakien et le refus français de rapatrier les condamnés posent des questions stratégiques majeures.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Conférence au Parlement européen : victoire judiciaire pour Omar Harfouch devant le tribunal militaire libanais",
+      "link": "https://armees.com/conference-au-parlement-europeen-victoire-judiciaire-pour-omar-harfouch-devant-le-tribunal-militaire-libanais/",
+      "pubDate": "2026-11-30T10:10:38.000Z",
+      "description": "Le compositeur obtient gain de cause sur les deux volets de l’affaire, l’un lié à une conférence au Parlement européen, l’autre à un événement auquel assistait la journaliste Daphné Barak.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi la Russie risque de perdre 300 milliards d’euros au profit de l’Ukraine",
+      "link": "https://armees.com/gel-actifs-russie-cia-royaume-uni-strategie-ukraine/",
+      "pubDate": "2026-11-30T09:18:42.000Z",
+      "description": "Le général David Petraeus et l'amiral Anthony Radakin proposent de transférer 300 milliards d'euros d'actifs russes gelés vers l'Ukraine, avec un mécanisme de punition financière automatique à chaque acte hostile russe. Cette initiative, soutenue par trois anciens Premiers ministres britanniques, transforme la guerre économique en levier stratégique pour renforcer durablement la capacité défensive ukrainienne.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : Zelensky voudrait désormais détruire entièrement le pont de Crimée",
+      "link": "https://armees.com/ukraine-zelensky-destruction-totale-pont-crimee/",
+      "pubDate": "2026-11-30T08:11:00.000Z",
+      "description": "La destruction d'une partie du pont de Kertch ne serait qu'une étape pour les forces ukrainiennes. Selon des sources militaires citées le 28 novembre 2026 par la presse britannique, Volodymyr Zelensky souhaiterait désormais faire disparaître entièrement cet ouvrage stratégique reliant la Russie à la Crimée occupée.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En 2021, le rat Magawa a pris sa retraite au Cambodge, son odorat avait aidé à localiser plus de 100 mines et explosifs",
+      "link": "https://armees.com/en-2021-le-rat-magawa-a-pris-sa-retraite-au-cambodge-son-odorat-avait-aide-a-localiser-plus-de-100-mines-et-explosifs/",
+      "pubDate": "2026-11-30T07:05:42.000Z",
+      "description": "Un rat de 1,5 kg capable de détecter une mine en 30 minutes là où un humain mettait quatre jours. Son histoire a marqué tout un pays, et sa statue de 2 mètres raconte bien plus qu'un simple hommage.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Zelensky refuse un accord de paix négocié par les États-Unis avec la Russie qui « fait payer l’Ukraine »",
+      "link": "https://armees.com/zelensky-refuse-un-accord-de-paix-negocie-par-les-etats-unis-avec-la-russie-qui-fait-payer-lukraine/",
+      "pubDate": "2026-11-30T06:35:48.000Z",
+      "description": "Zelensky accepte un cessez-le-feu, mais refuse que l'Ukraine paie seule le prix de la paix. Pendant ce temps, Poutine négocie... en continuant les frappes. Que prépare vraiment Moscou avant l'hiver ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Comment l’Iran a transformé Starlink en arme contre les États-Unis",
+      "link": "https://armees.com/iran-drones-starlink-vulnerabilites-pentagone-2026/",
+      "pubDate": "2026-11-30T06:15:00.000Z",
+      "description": "Le Washington Post révèle que l'Iran aurait utilisé Starlink pour coordonner l'attaque de drones contre Port Shuaiba en mars 2026, tuant six militaires américains. SpaceX et le Pentagone démentent catégoriquement, mais les contradictions entre les déclarations officielles exposent les vulnérabilités critiques de l'infrastructure spatiale commerciale face aux menaces militaires asymétriques.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un Navy SEAL met hors service 3 membres de gang dans une cellule de prison",
+      "link": "https://armees.com/un-navy-seal-met-hors-service-3-membres-de-gang-dans-une-cellule-de-prison/",
+      "pubDate": "2026-11-30T06:05:00.000Z",
+      "description": "Deux mois en détention, des bagarres pour des oranges, 16 heures de Bible par jour. Comment un ancien Navy SEAL a transformé l'enfer carcéral en renaissance, entre tortues et requins à Hawaï.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Sabotages russes en Europe : le dilemme de la dissuasion de l’OTAN",
+      "link": "https://armees.com/sabotages-russes-otan-dissuasion-article-5/",
+      "pubDate": "2026-11-30T05:35:00.000Z",
+      "description": "Les sabotages attribués à la Russie ont augmenté de 16 % en un an, selon un rapport de l’IISS publié le 26 novembre 2026. Alors que les chercheurs redoutent une opération faisant de nombreuses victimes, la question se pose de la réponse que l’Alliance atlantique pourrait apporter à une attaque particulièrement grave.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Espagne : 186 sièges pour PP-Vox, quelles conséquences pour la défense UE ?",
+      "link": "https://armees.com/espagne-defense-2026-pp-vox-otan-strategie-geopolitique/",
+      "pubDate": "2026-11-30T05:19:55.000Z",
+      "description": "Le scrutin du 29 novembre 2026 en Espagne redessine les équilibres stratégiques européens. Avec 186 sièges, la coalition PP-Vox dispose d'une majorité solide, mais leurs divergences sur l'OTAN, la défense européenne et la politique étrangère interrogent les partenaires atlantistes. Entre atlantisme traditionnel et tentation souverainiste, Madrid doit clarifier sa doctrine stratégique.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
       "link": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/",
@@ -101,13 +178,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Pour persuader la Suisse d’acquérir son bouclier antimissile au lieu de celui d’Israël, la France lui offre la possibilité de co-développer le système",
-      "link": "https://armees.com/pour-persuader-la-suisse-dacquerir-son-bouclier-antimissile-au-lieu-de-celui-disrael-la-france-lui-offre-la-possibilite-de-co-developper-le-systeme/",
-      "pubDate": "2026-11-28T06:05:03.000Z",
-      "description": "Franco-israélien, Patriot en retard, référendum décisif dans deux jours : la Suisse joue gros sur sa défense aérienne. Paris met la pression pour décrocher le contrat du SAMP/T NG avant 2029.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le ministère néerlandais de la Défense veut commander deux hélicoptères NH90 NFH supplémentaires",
       "link": "https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires/",
       "pubDate": "2026-11-27T18:20:20.000Z",
@@ -150,74 +220,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Ukrainiens protégés : pourquoi le total baisse malgré 25 pays en hausse",
-      "link": "https://armees.com/ukraine-protection-temporaire-europe-septembre-2026/",
-      "pubDate": "2026-11-27T15:00:00.000Z",
-      "description": "Fin septembre 2026, 4,37 millions de personnes étaient sous protection temporaire dans l'UE. Le total recule, malgré des hausses dans 25 pays.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les actes de sabotage russes en Europe en hausse de 16 % sur un an, selon l’IISS",
-      "link": "https://armees.com/sabotage-hybride-russie-drones-methodes-sophistiquees/",
-      "pubDate": "2026-11-27T14:17:46.000Z",
-      "description": "Les actes de sabotage russes en Europe ont augmenté de 16% entre octobre 2025 et septembre 2026, révèle l'IISS ce 27 novembre. Au-delà du volume, l'analyse documente une sophistication tactique inédite : drones explosifs, bombes artisanales commandées à distance, ciblage chirurgical des infrastructures militaro-industrielles. Plus de la moitié des incidents visent les chaînes logistiques soutenant l'Ukraine, avec l'Allemagne et la Pologne en première ligne.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Elon Musk promet 18,6 milliards de dollars en actions SpaceX : stratégie philanthropique ou coup politique ?",
-      "link": "https://armees.com/elon-musk-trump-ia-spacex-milliards-philanthropique-dollars-actions-promet/",
-      "pubDate": "2026-11-27T13:37:55.000Z",
-      "description": "Elon Musk s'engage à distribuer 18,6 milliards de dollars en actions SpaceX à 73 millions d'enfants américains via les comptes Trump, avec une promesse de donation annuelle récurrente. Cette initiative philanthropique soulève des questions sur ses implications politiques, environnementales et financières dans le contexte de l'expansion spatiale et des projets d'IA de SpaceX.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA",
       "link": "https://www.opex360.com/2026/11/27/le-ministere-des-armees-integre-un-volet-lutte-antidrone-au-pacte-drones-aeriens-de-defense-de-la-dga/",
       "pubDate": "2026-11-27T12:07:15.000Z",
       "description": "Lors de l’édition 2024 du salon de l’armement aéroterrestre EuroSatory, le ministère des Armées avait lancé, à l’initiative de la Direction générale de l’armement [DGA], le pacte «drones aériens de défense», avec l’objectif de fédérer les acteurs de ce domaine afin de structurer une filière industrielle capable d’apporter des réponses adaptées – et souveraines –...\nCet article Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Un drone entre brièvement en Lettonie, l’alerte levée après 25 minutes",
-      "link": "https://armees.com/otan-police-ciel-lettonie-interception-drone-2026/",
-      "pubDate": "2026-11-27T09:16:32.000Z",
-      "description": "Un drone non identifié a pénétré l'espace aérien letton dans la nuit du 27 novembre 2026. Chasseurs OTAN et intercepteur letton ont réagi en 25 minutes. Le bilan opérationnel révèle autant les capacités que les limites de la défense aérienne aux frontières orientales de l'Alliance atlantique, dans un contexte d'escalade liée à la guerre en Ukraine.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Aide militaire à l’Ukraine, Manon Aubry veut la maintenir jusqu’à un accord de paix",
-      "link": "https://armees.com/armes-longue-portee-ukraine-strategie-militaire-lfi/",
-      "pubDate": "2026-11-27T09:05:43.000Z",
-      "description": "Sur franceinfo, Manon Aubry dit que LFI maintiendrait l’aide militaire à l'Ukraine jusqu’à un accord de paix, avec une limite sur les armes de longue portée.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La Finlande commande 160 CV90 MKIV pour remplacer ses blindés soviétiques",
-      "link": "https://armees.com/cv90-mkiv-nordic-edition-specifications-armement/",
-      "pubDate": "2026-11-27T08:53:05.000Z",
-      "description": "La Finlande acquiert 160 véhicules de combat CV90 MKIV Nordic Edition pour 2,8 milliards d'euros, remplaçant définitivement ses 110 blindés BMP-2MD d'origine soviétique. Doté d'un moteur Scania de 1.000 chevaux et de capacités antidrones, ce blindé de 38 tonnes marque l'intégration opérationnelle complète du pays dans l'OTAN, trois ans après son adhésion.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Frecce Tricolori : après 44 ans, l’Italie dévoile le successeur du MB-339",
-      "link": "https://armees.com/frecce-tricolori-leonardo-m346-pan-mb339/",
-      "pubDate": "2026-11-27T08:00:00.000Z",
-      "description": "Le jeudi 26 novembre 2026, Leonardo a présenté le premier M-346 PAN, l’avion qui équipera la patrouille acrobatique italienne. Plus puissant que son prédécesseur, il doit également permettre aux pilotes de revoir une partie de leur programme de voltige. Mais le MB-339 n’a pas encore terminé sa carrière.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Trois Rafale français se posent sur une route finlandaise : les pilotes racontent pourquoi cet exercice change tout pour l’OTAN",
-      "link": "https://armees.com/trois-rafale-francais-se-posent-sur-une-route-finlandaise-les-pilotes-racontent-pourquoi-cet-exercice-change-tout-pour-lotan/",
-      "pubDate": "2026-11-27T07:05:05.000Z",
-      "description": "Neige, route fermée, chasseurs sans armes : des Rafale français viennent de réussir un pari jamais tenté en Finlande. Neuf ans après les Mirage 2000, la France réapprend à disperser son armée de l'air.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le Japon vient de tirer 10 coups de railgun alimenté par batterie : les ingénieurs militaires confirment que c’est une première mondiale",
-      "link": "https://armees.com/le-japon-vient-de-tirer-10-coups-de-railgun-alimente-par-batterie-les-ingenieurs-militaires-confirment-que-cest-une-premiere-mondiale/",
-      "pubDate": "2026-11-27T06:35:01.000Z",
-      "description": "Dix tirs, une seconde dix fois sur batteries seulement : le Japon résout ce que les États-Unis ont abandonné après 500 millions de dollars. Son secret électrique pourrait changer la donne navale mondiale.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "En Suisse, une industrie du drone de défense bridée par la neutralité",
@@ -232,13 +239,6 @@
       "pubDate": "2026-11-26T20:02:54.000Z",
       "description": "Selon une étude du German Marshall Fund, publiée jeudi et intitulée « La Question allemande revisitée », la grande majorité des pays européens soutiennent, voire encouragent, les ambitions de Berlin en matière de défense.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Les forces françaises ont reçu leurs premiers drones intercepteurs GOBI Zephyr, commandés il y a deux mois",
-      "link": "https://www.opex360.com/2026/11/26/les-forces-francaises-ont-recu-leurs-premiers-drones-intercepteurs-gobi-zephyr/",
-      "pubDate": "2026-11-26T18:15:33.000Z",
-      "description": "Cette année, dans le cadre de son plan de transformation et pour répondre le plus rapidement possible aux besoins exprimés par les forces armées dans un contexte marqué par des cycles d’innovation de plus en plus courts, la Direction générale de l’armement [DGA] a créé des Centres experts référents [CeR] dans cinq domaines, à savoir...\nCet article Les forces françaises ont reçu leurs premiers drones intercepteurs GOBI Zephyr, commandés il y a deux mois est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Le virage au forceps des alliés de l’OTAN vers des opérations militaires dopées à l’IA de Palantir",
