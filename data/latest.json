@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:46:26.446Z",
+  "generatedAt": "2026-12-01T05:22:22.532Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Uranium enrichi par laser : le pari américain soulève des enjeux de non-prolifération nucléaire",
+      "link": "https://armees.com/uranium-laser-etats-unis-proliferation-nucleaire/",
+      "pubDate": "2026-12-01T04:30:00.000Z",
+      "description": "Les États-Unis ont autorisé, le 30 novembre 2026, la construction d'une usine d'enrichissement de l'uranium par laser. Si cette technologie doit permettre de renforcer la souveraineté énergétique américaine, elle pose également une question stratégique : comment industrialiser un procédé nucléaire sensible tout en maîtrisant sa diffusion internationale ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le ministère britannique de la Défense va dépenser 2,6 milliards d’euros de plus pour ses blindés Ajax",
+      "link": "https://www.opex360.com/2026/11/30/le-ministere-britannique-de-la-defense-va-depenser-26-milliards-deuros-de-plus-pour-ses-blindes-ajax/",
+      "pubDate": "2026-11-30T18:49:30.000Z",
+      "description": "Le programme Scout SV, confié à la filiale britannique de General Dynamics Land Systems pour 6,3 milliards de livres sterling en 2014, aurait dû permettre la British Army de remplacer rapidement ses blindés CVR[T] par 589 véhicules de combat d’infanterie [VCI] «Ajax» à partir de 2017. Un délai aussi court s’expliquait par le fait que...\nCet article Le ministère britannique de la Défense va dépenser 2,6 milliards d’euros de plus pour ses blindés Ajax est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Rheinmetall a dévoilé le concept d’un drone de surface «arsenal»",
+      "link": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/",
+      "pubDate": "2026-11-30T17:39:04.000Z",
+      "description": "Dans les années 1980, dans le cadre de l’initiative «Navires de combat de surface du XXIe siècle», l’US Navy avait élaboré le concept d’Arsenal Ship, lequel visait à construire des bâtiments dotés de 500 cellules de lancement vertical. La fin de la Guerre froide et l’envolée des coûts en eurent raison… Finalement, elle dût se...\nCet article Rheinmetall a dévoilé le concept d’un drone de surface «arsenal» est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Les forces polonaises adoptent le système de commandement et de contrôle Maven de l’américain Palantir",
+      "link": "https://www.opex360.com/2026/11/30/les-forces-polonaises-adoptent-le-systeme-de-commandement-et-de-controle-maven-de-lamericain-palantir/",
+      "pubDate": "2026-11-30T16:13:34.000Z",
+      "description": "Quand, en août 2025, le Grand Quartier général des puissances alliées en Europe [SHAPE] fit savoir que des «militaires de l’Otan» étaient en train de s’approprier le système de commandement et de contrôle [C2] MSS NATO [pour Maven Smart System NATO], un logiciel utilisant l’intelligence artificielle [IA] développé par le groupe américain Palantir, il n’y...\nCet article Les forces polonaises adoptent le système de commandement et de contrôle Maven de l’américain Palantir est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
     {
       "title": "La Turquie envisagerait de proposer ses systèmes russes de défense aérienne S400 à l’Arabie saoudite",
       "link": "https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite/",
@@ -171,24 +199,10 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "La Finlande, la Lituanie, les Pays-Bas, la Norvège et la Suède débloquent 6 milliards de dollars pour 400 véhicules de combat",
-      "link": "https://armees.com/la-finlande-la-lituanie-les-pays-bas-la-norvege-et-la-suede-debloquent-6-milliards-de-dollars-pour-400-vehicules-de-combat/",
-      "pubDate": "2026-11-28T06:35:20.000Z",
-      "description": "6 milliards de dollars, 430 blindés, cinq pays unis. Derrière ce contrat record avec BAE Systems se cache une stratégie militaire qui redessine la défense du Grand Nord face à la Russie.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le ministère néerlandais de la Défense veut commander deux hélicoptères NH90 NFH supplémentaires",
       "link": "https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires/",
       "pubDate": "2026-11-27T18:20:20.000Z",
       "description": "Les clients de l’hélicoptère NH90, conçu par le consortium NHIndustries [Airbus Helicopters, Leonardo, Fokker], se divisent en deux catégories : les déçus, qui, comme l’Australie et la Norvège, ont fait le choix de s’en débarrasser, et les satisfaits qui, même après des débuts difficiles avec leurs appareils, sont prêts à en acquérir d’autres. Tel est...\nCet article Le ministère néerlandais de la Défense veut commander deux hélicoptères NH90 NFH supplémentaires est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "La force aérienne italienne envisage d’utiliser l’avion d’entraînement M-346 Master pour la lutte antidrone",
-      "link": "https://www.opex360.com/2026/11/27/la-force-aerienne-italienne-envisage-dutiliser-lavion-dentrainement-m-346-master-pour-la-lutte-antidrone/",
-      "pubDate": "2026-11-27T17:19:12.000Z",
-      "description": "La force aérienne italienne [Aeronautica Militare] dispose actuellement de vingt-deux avions d’entraînement M-346 «Master» qui, acquis auprès de Leonardo, sont affectés à l’École internationale de formation au pilotage [IFTS pour International Flight Training School], installée sur la base aérienne de Decimomannu, en Sardaigne. En septembre 2024, pour remplacer les Aermacchi MB-339 de sa patrouille de...\nCet article La force aérienne italienne envisage d’utiliser l’avion d’entraînement M-346 Master pour la lutte antidrone est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -211,20 +225,6 @@
       "pubDate": "2026-11-27T15:43:40.000Z",
       "description": "La firme américaine n’aura accès ni au système ni aux informations qu’il contiendra, a souligné le ministre de la défense polonais, parlant d’un « moment historique ».",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Le Danemark retient le système de commandement et de contrôle SAMOC d’Airbus pour coordonner sa défense aérienne",
-      "link": "https://www.opex360.com/2026/11/27/le-danemark-retient-le-systeme-de-commandement-et-de-controle-samoc-dairbus-pour-coordonner-sa-defense-aerienne/",
-      "pubDate": "2026-11-27T15:43:36.000Z",
-      "description": "Ces derniers mois, grâce à une enveloppe de près de 7,8 milliards d’euros, le Danemark a entrepris de renouveler ses capacités de défense aérienne terrestre, domaine qu’il avait négligé depuis la fin de la Guerre froide. Ainsi, il a fait part de son intention de se procurer plusieurs systèmes dédiés, à savoir le VL MICA,...\nCet article Le Danemark retient le système de commandement et de contrôle SAMOC d’Airbus pour coordonner sa défense aérienne est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA",
-      "link": "https://www.opex360.com/2026/11/27/le-ministere-des-armees-integre-un-volet-lutte-antidrone-au-pacte-drones-aeriens-de-defense-de-la-dga/",
-      "pubDate": "2026-11-27T12:07:15.000Z",
-      "description": "Lors de l’édition 2024 du salon de l’armement aéroterrestre EuroSatory, le ministère des Armées avait lancé, à l’initiative de la Direction générale de l’armement [DGA], le pacte «drones aériens de défense», avec l’objectif de fédérer les acteurs de ce domaine afin de structurer une filière industrielle capable d’apporter des réponses adaptées – et souveraines –...\nCet article Le ministère des armées intègre un volet «lutte antidrone» au pacte «drones aériens de défense» de la DGA est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "En Suisse, une industrie du drone de défense bridée par la neutralité",
