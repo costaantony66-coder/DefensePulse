@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:16:54.574Z",
+  "generatedAt": "2026-12-04T10:41:03.902Z",
   "sources": [
     {
       "key": "opex",
@@ -24,6 +24,55 @@
   ],
   "items": [
     {
+      "title": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
+      "link": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
+      "pubDate": "2026-12-04T09:00:05.000Z",
+      "description": "La candidate du Rassemblement national prône en cas de victoire une sortie du commandement militaire intégré de l’Alliance atlantique, alors que son rival de La France insoumise se fixe toujours pour objectif une sortie « par étapes » de l’OTAN.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Carburants russes : Paris veut élargir les sanctions maritimes aux navires qui ravitaillent la Russie",
+      "link": "https://armees.com/flotte-fantome-russe-sanctions-navires-livraisons-carburant-conference-paris-2026/",
+      "pubDate": "2026-12-04T07:55:32.000Z",
+      "description": "À Paris le 4 décembre 2026, la France propose d’ajouter aux sanctions maritimes les navires qui livrent de l’essence ou du diesel à la Russie. Une liste doit être discutée au niveau européen.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "« C’est grave » : la Russie arrête de déclarer ses satellites militaires à l’ONU, une habitude qu’elle gardait même pendant la guerre froide",
+      "link": "https://armees.com/cest-grave-la-russie-arrete-de-declarer-ses-satellites-militaires-a-lonu-une-habitude-quelle-gardait-meme-pendant-la-guerre-froide/",
+      "pubDate": "2026-12-04T07:05:00.000Z",
+      "description": "La Russie rompt soudain avec 60 ans de transparence spatiale, même pendant la Guerre froide elle jouait le jeu. Pourquoi ce silence maintenant, alors que les tensions en orbite montent dangereusement ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Selon le Pentagone, la Chine a testé une nouvelle arme dans l’espace qui pourrait menacer la sécurité nationale des États-Unis",
+      "link": "https://armees.com/selon-le-pentagone-la-chine-a-teste-une-nouvelle-arme-dans-lespace-qui-pourrait-menacer-la-securite-nationale-des-etats-unis/",
+      "pubDate": "2026-12-04T06:35:00.000Z",
+      "description": "Un satellite chinois capable d'en détruire un autre, repéré en orbite basse. Washington parle de menace directe, Pékin dément. Entre tests secrets et riposte américaine, la guerre spatiale a-t-elle déjà commencé ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Ce fossile de Tyrannosaure cache une vérité que les paléontologues n’osaient pas confirmer : le prédateur alpha était aussi une proie",
+      "link": "https://armees.com/ce-fossile-de-tyrannosaure-cache-une-verite-que-les-paleontologues-nosaient-pas-confirmer-le-predateur-alpha-etait-aussi-une-proie/",
+      "pubDate": "2026-12-04T06:05:14.000Z",
+      "description": "Seize marques de dents sur un simple os de pied racontent une scène glaçante : un petit tyrannosaure dévorant les restes d'un géant de son espèce, 75 millions d'années plus tard.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Dissuasion avancée : après neuf mois de dialogue, la France et le Danemark fixent un cadre de coopération",
+      "link": "https://armees.com/france-danemark-dissuasion-avancee-cadre-2026/",
+      "pubDate": "2026-12-04T05:34:56.000Z",
+      "description": "Le Danemark avait accepté l’invitation française dès le 2 mars 2026. Neuf mois plus tard, Paris et Copenhague se sont entendus sur un cadre de coopération nucléaire, sans remettre en cause leurs souverainetés ni la place de l’OTAN.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Réserve côtière à Cannes : un épisode du parcours de David Lisnard",
+      "link": "https://armees.com/cannes-reserve-cotiere-david-lisnard-biographie/",
+      "pubDate": "2026-12-03T22:37:57.000Z",
+      "description": "L’arrivée d’une escouade de réserve côtière à Cannes illustre le dialogue entre une municipalité et l’État. Une biographie remet cette expérience locale en perspective.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "L’armée de l’Air et de l’Espace a déployé un drone MQ-9A Reaper à Djibouti",
       "link": "https://www.opex360.com/2026/12/03/larmee-de-lair-et-de-lespace-a-deploye-un-drone-mq-9a-reaper-a-djibouti/",
       "pubDate": "2026-12-03T18:40:29.000Z",
@@ -31,10 +80,10 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Thales a lancé la second phase du projet européen de combat  collaboratif terrestre LATACC",
+      "title": "Thales a lancé la seconde phase du projet européen de combat  collaboratif terrestre LATACC",
       "link": "https://www.opex360.com/2026/12/03/thales-a-lance-la-second-phase-du-projet-europeen-de-combat-collaboratif-terrestre-latacc/",
       "pubDate": "2026-12-03T17:36:25.000Z",
-      "description": "En janvier 2024, en lien avec le programme ECOWAR [EU Collaborative Warfare Capabilities], mené au titre de la Coopération structurée permanente [CSP ou PESCO], la Commission européenne confia à Thales France le soin de coordonner le projet LATACC [Land Tactical Collaborative Combat], financé à hauteur de près de 45 millions d’euros par le Fonds européen...\nCet article Thales a lancé la second phase du projet européen de combat  collaboratif terrestre LATACC est apparu en premier sur Zone Militaire.",
+      "description": "En janvier 2024, en lien avec le programme ECOWAR [EU Collaborative Warfare Capabilities], mené au titre de la Coopération structurée permanente [CSP ou PESCO], la Commission européenne confia à Thales France le soin de coordonner le projet LATACC [Land Tactical Collaborative Combat], financé à hauteur de près de 45 millions d’euros par le Fonds européen...\nCet article Thales a lancé la seconde phase du projet européen de combat  collaboratif terrestre LATACC est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -140,48 +189,6 @@
       "link": "https://armees.com/ormuz-attaques-petroliers-securisation-americaine-decembre-2026/",
       "pubDate": "2026-12-03T06:23:00.000Z",
       "description": "Au moins 18 pétroliers transportant du brut ont été attaqués en novembre 2026 dans la région du détroit d'Ormuz. La reprise du trafic maritime, dont se félicite le commandement militaire américain, s'accompagne d'une persistance des menaces contre la navigation commerciale.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un sous-marin espagnol détruit un navire de patrouille dans l’Atlantique grâce à un torpille",
-      "link": "https://armees.com/un-sous-marin-espagnol-detruit-un-navire-de-patrouille-dans-latlantique-grace-a-un-torpille/",
-      "pubDate": "2026-12-03T06:05:01.000Z",
-      "description": "Une seule torpille, un patrouilleur englouti en Atlantique : le sous-marin espagnol Isaac Peral vient de prouver bien plus qu'une simple capacité militaire. Que révèle vraiment cet exercice grandeur nature ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Attaque de Benghazi : l’armée libyenne accuse l’Ukraine et met en cause l’Albanie",
-      "link": "https://armees.com/benghazi-enquete-armee-libyenne-ukraine-albanie/",
-      "pubDate": "2026-12-03T06:00:00.000Z",
-      "description": "Onze jours après l’attaque contre des navires russes à Benghazi, le commandement militaire de l’est de la Libye a dévoilé, mercredi 2 décembre 2026, les premières conclusions de son enquête. Menées avec le concours d’experts russes, les investigations mettent en cause l’Ukraine, mais également l’Albanie, qui conteste catégoriquement les accusations.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Défense : le Royaume-Uni mobilise 19 milliards d’euros pour accélérer sa production militaire",
-      "link": "https://armees.com/royaume-uni-defense-investissement-production-militaire/",
-      "pubDate": "2026-12-03T05:11:00.000Z",
-      "description": "Le Royaume-Uni veut rapprocher ses industriels de la défense des banques et des fonds d’investissement. Le 1er décembre 2026, Londres a annoncé plus de 19 milliards d’euros d’engagements financiers mobilisés en un an et dévoilé une stratégie destinée à accélérer le passage de l’innovation à la production militaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Gaz : la fonte des réserves européennes révèle une fragilité stratégique pour la défense du continent",
-      "link": "https://armees.com/gaz-souverainete-energetique-defense-europe/",
-      "pubDate": "2026-12-03T05:10:00.000Z",
-      "description": "Les stocks européens de gaz naturel diminuent à une vitesse sans précédent depuis 2016 à cette période de l’année. Au-delà des conséquences économiques, cette situation rappelle une réalité stratégique : la capacité de l’Europe à soutenir un effort de défense prolongé dépend aussi de la sécurité de ses approvisionnements énergétiques.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi la Russie cache ses satellites militaires à l’ONU",
-      "link": "https://armees.com/russie-loi-206-fz-satellites-militaires-strategie-orbitale/",
-      "pubDate": "2026-12-03T04:44:33.000Z",
-      "description": "La décision de la Russie d'arrêter de déclarer ses satellites militaires à l'ONU, via la loi 206-FZ, transforme l'orbite basse en un théâtre d'opérations non déclaré. Cette stratégie soulève des questions sur la sécurité spatiale globale.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Renseignement iranien : deux nouvelles arrestations au Royaume-Uni",
-      "link": "https://armees.com/renseignement-iranien-arrestations-royaume-uni/",
-      "pubDate": "2026-12-03T04:37:00.000Z",
-      "description": "La police britannique a annoncé, le 2 décembre 2026, l’arrestation de deux personnes soupçonnées d’avoir apporté leur concours aux services de renseignement iraniens. Une nouvelle affaire pour le contre-espionnage britannique, alors que le MI5 faisait état, en octobre, de plus de 50 arrestations en douze mois dans le cadre de ses opérations liées à l’Iran.",
       "sourceKey": "armees_com"
     },
     {
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/economie/article/2026/11/17/dassault-contre-airbus-une-rivalite-industrielle-qui-complique-le-rearmement-de-l-europe_6812935_3234.html",
       "pubDate": "2026-11-17T09:34:06.000Z",
       "description": "Engagés sur des programmes communs, comme le système de combat aérien du futur (SCAF) ou l’Eurodrone, les deux groupes n’ont jamais réussi à travailler ensemble. Une mésentente durable qui remonte à leur origine.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "« Jupiter », le premier thriller français sur les secrets du bunker de l’Elysée",
-      "link": "https://www.lemonde.fr/m-le-mag/article/2026/11/16/jupiter-le-premier-thriller-francais-sur-les-secrets-du-bunker-de-l-elysee_6812196_4500055.html",
-      "pubDate": "2026-11-16T17:00:08.000Z",
-      "description": "Le premier film d’Alexandre Smia, « Jupiter », en salle le 18 novembre, est un récit de politique-fiction très documenté autour d’un président français confronté à une menace de guerre atomique. Une plongée inédite dans les arcanes du pouvoir.",
       "sourceKey": "geo"
     }
   ]
