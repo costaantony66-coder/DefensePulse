@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:03:06.496Z",
+  "generatedAt": "2026-12-05T10:48:35.769Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,41 @@
     }
   ],
   "items": [
+    {
+      "title": "Fin d’année sur les chapeaux de roues pour le SAMP/T NG",
+      "link": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/",
+      "pubDate": "2026-12-05T08:48:34.000Z",
+      "description": "Encore lui. Après les négociations en cours au Grand-Duché de Luxembourg, le SAMP/T NG fait à nouveau parler de lui un peu partout en Europe. D'est en ouest, tour d'horizon d'une semaine bien chargée pour le système de défense sol-air d'EUROSAM. \nThe post Fin d’année sur les chapeaux de roues pour le SAMP/T NG appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Des scientifiques ont fabriqué quelque chose à partir de rien. Littéralement",
+      "link": "https://armees.com/des-scientifiques-ont-fabrique-quelque-chose-a-partir-de-rien-litteralement/",
+      "pubDate": "2026-12-05T07:05:24.000Z",
+      "description": "Des physiciens américains ont capté l'invisible : des particules surgies du néant quantique, intriquées et bien réelles. Une prouesse qui pourrait enfin percer le mystère de la masse du proton.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cryptographie post-quantique : l’ANSSI fixe le cap pour les systèmes sensibles",
+      "link": "https://armees.com/anssi-cryptographie-post-quantique-calendrier-2027-2030/",
+      "pubDate": "2026-12-05T06:36:14.000Z",
+      "description": "Dans son avis du 4 décembre 2026, l’ANSSI écarte à ce stade une rupture pratique de la cryptographie liée aux récentes avancées de l’IA. Mais pour les fournisseurs de produits de sécurité, le calendrier français commence dès 2027.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le pilote d’un F-16 américain secouru près de l’Iran après le crash de son appareil",
+      "link": "https://armees.com/le-pilote-dun-f-16-americain-secouru-pres-de-liran-apres-le-crash-de-son-appareil/",
+      "pubDate": "2026-12-05T06:35:32.000Z",
+      "description": "Tir iranien, panne technique ou simple coup du sort ? Un F-16 américain s'abîme près d'Ormuz, son pilote repêché en mer. Déjà 80 appareils perdus en neuf mois : la tension monte dangereusement.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Chine équipe ses J-15T de moteurs militaires plus puissants produits localement au lieu des moteurs russes",
+      "link": "https://armees.com/la-chine-equipe-ses-j-15t-de-moteurs-militaires-plus-puissants-produits-localement-au-lieu-des-moteurs-russes/",
+      "pubDate": "2026-12-05T06:05:48.000Z",
+      "description": "Un numéro de série, une photo à Zhuhai, et c'est toute la stratégie aéronautique chinoise qui se dévoile : la Chine coupe enfin le cordon avec les moteurs russes sur son chasseur embarqué.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Sécurité spatiale : ce que l’Europe veut changer dans les missions de l’EUSPA",
       "link": "https://armees.com/euspa-securite-spatiale-europe-mandat-2026/",
@@ -164,13 +199,6 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Budget de la défense : les 436 milliards d’euros ne régleront pas tout",
-      "link": "https://armees.com/budget-defense-cour-comptes-programmation-decembre-2026/",
-      "pubDate": "2026-12-03T16:34:36.000Z",
-      "description": "Dans sa note du 1er décembre 2026, la Cour des comptes rappelle que l’augmentation des crédits militaires ne garantit pas, à elle seule, le renforcement des armées françaises. Encore faut-il pouvoir employer cet argent efficacement.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La Grèce va construire un nouvel abri antiaérien à Athènes sur un ancien site olympique, le premier depuis plus de quatre-vingts ans",
       "link": "https://www.lemonde.fr/international/article/2026/12/03/la-grece-va-construire-un-nouvel-abri-antiaerien-a-athenes-sur-un-ancien-site-olympique-le-premier-depuis-plus-de-quatre-vingts-ans_6817912_3210.html",
       "pubDate": "2026-12-03T16:15:09.000Z",
@@ -185,13 +213,6 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Cyberdéfense : et si les pirates parvenaient à tromper les IA chargées de les détecter ?",
-      "link": "https://armees.com/cyberdefense-manipulation-intelligence-artificielle-securite/",
-      "pubDate": "2026-12-03T15:40:00.000Z",
-      "description": "L'intelligence artificielle est appelée à jouer un rôle croissant dans la protection des infrastructures informatiques. Mais les prévisions de Fortinet pour 2027 soulèvent une question stratégique : comment garantir la fiabilité des informations sur lesquelles reposent les décisions de cyberdéfense ?",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Au titre de la dissuasion avancée, les Pays-Bas et le Danemark renforcent leur coopération militaire avec la France",
       "link": "https://www.opex360.com/2026/12/03/au-titre-de-la-dissuasion-avancee-les-pays-bas-et-le-danemark-renforcent-leur-cooperation-militaire-avec-la-france/",
       "pubDate": "2026-12-03T11:55:49.000Z",
@@ -199,25 +220,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Cybersécurité militaire : la NSA veut protéger les secrets de défense avant que l’IA ne puisse les compromettre",
-      "link": "https://armees.com/nsa-cryptographie-post-quantique-secrets-defense-ia/",
-      "pubDate": "2026-12-03T11:30:00.000Z",
-      "description": "L’agence américaine de renseignement a appelé, le 2 décembre 2026, à accélérer le déploiement de la cryptographie post-quantique. Pour les armées, dont certains équipements et secrets doivent être protégés pendant plusieurs décennies, la menace revêt une dimension particulière.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Rachat de Theon par Safran : « La vision nocturne, enjeu majeur du champ de bataille, met en lumière la rivalité croissante entre Thales et Safran »",
       "link": "https://www.lemonde.fr/economie/article/2026/12/03/rachat-de-theon-par-safran-la-vision-nocturne-enjeu-majeur-du-champ-de-bataille-met-en-lumiere-la-rivalite-croissante-entre-thales-et-safran_6817856_3234.html",
       "pubDate": "2026-12-03T10:00:15.000Z",
       "description": "La course à l’optronique est un marqueur important de la compétition à laquelle se livrent les deux géants français de la défense, constate Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
       "sourceKey": "geo"
-    },
-    {
-      "title": "La Commission européenne transforme sa stratégie de sécurité énergétique pour une résilience accrue",
-      "link": "https://armees.com/securite-energetique-commission-ue-europeenne-strategie-resilience/",
-      "pubDate": "2026-12-03T09:23:34.000Z",
-      "description": "La Commission européenne a dévoilé une révision majeure de sa politique énergétique, mettant fin aux obligations de stockage de gaz rigides et intégrant une stratégie pour la fusion nucléaire. Cette réforme vise à accroître la résilience énergétique de l'UE face à des menaces hybrides croissantes.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Arquus à la charge sur le successeur du Leclerc",
@@ -385,13 +392,6 @@
       "link": "https://forcesoperations.com/des-radars-gm200-mm-a-pour-la-suisse/",
       "pubDate": "2026-11-20T07:51:02.000Z",
       "description": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner vers Thales pour muscler ses moyens de surveillance de l'espace aérien. \nThe post Des radars GM200 MM/A pour la Suisse appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
-    },
-    {
-      "title": "L’Europe valide le rapprochement entre Thales et Kongsberg",
-      "link": "https://forcesoperations.com/leurope-valide-le-rapprochement-entre-thales-et-kongsberg/",
-      "pubDate": "2026-11-19T14:22:54.000Z",
-      "description": "L'Europe a tranché, la voie est libre pour la future co-entreprise créée en Norvège par Thales et le groupe local Kongsberg. \nThe post L’Europe valide le rapprochement entre Thales et Kongsberg appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
     },
     {
