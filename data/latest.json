@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:48:35.769Z",
+  "generatedAt": "2026-12-05T19:01:12.268Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,41 @@
     }
   ],
   "items": [
+    {
+      "title": "L’armée de Terre va réactiver le 43e Régiment d’Infanterie pour soutenir l’état-major du 1er Corps d’armée",
+      "link": "https://www.opex360.com/2026/12/05/larmee-de-terre-va-reactiver-le-43e-regiment-dinfanterie-pour-soutenir-letat-major-du-1er-corps-darmee/",
+      "pubDate": "2026-12-05T14:51:42.000Z",
+      "description": "Chargé de soutenir les différents états-majors tenant garnison à Lille, comme celui du Corps de réaction rapide – France [CRR-fr, devenu depuis le 1er Corps d’armée] ou encore celui du Commandement de la force terrestre [CFT, désormais CFOT, pour Commandement de la force et des opérations terrestres], le 43e Régiment d’Infanterie [RI] n’échappa à la...\nCet article L’armée de Terre va réactiver le 43e Régiment d’Infanterie pour soutenir l’état-major du 1er Corps d’armée est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Case Officer : un jeu d’espionnage où il faut savoir à qui faire confiance",
+      "link": "https://armees.com/case-officer-operation-humint-jeu-espionnage/",
+      "pubDate": "2026-12-05T12:06:36.000Z",
+      "description": "Un jeu de stratégie et de négociation sur le renseignement humain : découvrez Opération HUMINT : Case Officer, de 2 à 4 joueurs, dès 12 ans.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Arquus et Michelin ont l’intention de développer un châssis pour le futur char CAPINT, successeur du Leclerc",
+      "link": "https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/",
+      "pubDate": "2026-12-05T12:06:28.000Z",
+      "description": "Étant donné que Berlin a décidé de développer, sans attendre, le successeur du Leopard 2, le char franco-allemand sur lequel devait reposer le Système principal de combat terrestre [MGCS – Main Ground Combat System] ne verra pas le jour de sitôt. Ce qui met ainsi l’armée de Terre en difficulté, le Leclerc devant être retiré...\nCet article Arquus et Michelin ont l’intention de développer un châssis pour le futur char CAPINT, successeur du Leclerc est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse",
+      "link": "https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/",
+      "pubDate": "2026-12-05T11:15:09.000Z",
+      "description": "Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la Guerre Froide, le programme Golden Dome [«Dôme d’or»], dévoilé par le président Trump en mai 2025, vise à développer un système de défense antimissile comprenant un réseau de capteurs et de satellites pour détecter et...\nCet article La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Prêt SAFE : la France reçoit 2,3 milliards d’euros, mais il reste 85 % à débloquer",
+      "link": "https://armees.com/safe-france-premier-versement-2-3-milliards-decembre-2026/",
+      "pubDate": "2026-12-05T09:32:36.000Z",
+      "description": "Le 4 décembre 2026, la Commission européenne a confirmé le premier versement à la France au titre de SAFE. Le préfinancement représente 15 % du prêt autorisé en avril ; les 85 % restants ne seront pas versés automatiquement.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Fin d’année sur les chapeaux de roues pour le SAMP/T NG",
       "link": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/",
@@ -171,20 +206,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Dissuasion avancée : après neuf mois de dialogue, la France et le Danemark fixent un cadre de coopération",
-      "link": "https://armees.com/france-danemark-dissuasion-avancee-cadre-2026/",
-      "pubDate": "2026-12-04T05:34:56.000Z",
-      "description": "Le Danemark avait accepté l’invitation française dès le 2 mars 2026. Neuf mois plus tard, Paris et Copenhague se sont entendus sur un cadre de coopération nucléaire, sans remettre en cause leurs souverainetés ni la place de l’OTAN.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Réserve côtière à Cannes : un épisode du parcours de David Lisnard",
-      "link": "https://armees.com/cannes-reserve-cotiere-david-lisnard-biographie/",
-      "pubDate": "2026-12-03T22:37:57.000Z",
-      "description": "L’arrivée d’une escouade de réserve côtière à Cannes illustre le dialogue entre une municipalité et l’État. Une biographie remet cette expérience locale en perspective.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "L’armée de l’Air et de l’Espace a déployé un drone MQ-9A Reaper à Djibouti",
       "link": "https://www.opex360.com/2026/12/03/larmee-de-lair-et-de-lespace-a-deploye-un-drone-mq-9a-reaper-a-djibouti/",
       "pubDate": "2026-12-03T18:40:29.000Z",
@@ -213,13 +234,6 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Au titre de la dissuasion avancée, les Pays-Bas et le Danemark renforcent leur coopération militaire avec la France",
-      "link": "https://www.opex360.com/2026/12/03/au-titre-de-la-dissuasion-avancee-les-pays-bas-et-le-danemark-renforcent-leur-cooperation-militaire-avec-la-france/",
-      "pubDate": "2026-12-03T11:55:49.000Z",
-      "description": "À l’Île-Longue, devant le sous-marin nucléaire lanceur d’engins [SNLE] le «Téméraire», en mars dernier, le président Macron développa le concept de «dissuasion avancée», après avoir rappelé la dimension européenne des intérêts vitaux de la France. Pour rappel, il s’agit d’associer les partenaires européens qui le souhaitent aux manœuvres des forces stratégiques françaises, dans une logique...\nCet article Au titre de la dissuasion avancée, les Pays-Bas et le Danemark renforcent leur coopération militaire avec la France est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Rachat de Theon par Safran : « La vision nocturne, enjeu majeur du champ de bataille, met en lumière la rivalité croissante entre Thales et Safran »",
       "link": "https://www.lemonde.fr/economie/article/2026/12/03/rachat-de-theon-par-safran-la-vision-nocturne-enjeu-majeur-du-champ-de-bataille-met-en-lumiere-la-rivalite-croissante-entre-thales-et-safran_6817856_3234.html",
       "pubDate": "2026-12-03T10:00:15.000Z",
@@ -234,13 +248,6 @@
       "sourceKey": "fob"
     },
     {
-      "title": "La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur",
-      "link": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/",
-      "pubDate": "2026-12-02T18:36:48.000Z",
-      "description": "En février 2025, Airbus fit savoir que la Direction générale de l’armement [DGA] avait retenu son A321XLR pour développer un nouvel avion de patrouille maritime, appelé à succéder à l’Atlantique 2 de la Marine nationale à l’horizon 2035-40. Et cela aux dépens de la proposition de Dassault Aviation, qui misait sur une adaptation de son...\nCet article La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Treillis et protection balistique : plus de 700 M€ pour habiller les armées françaises",
       "link": "https://forcesoperations.com/treillis-et-protection-balistique-plus-de-700-me-pour-habiller-les-armees-francaises/",
       "pubDate": "2026-12-02T18:33:18.000Z",
@@ -253,13 +260,6 @@
       "pubDate": "2026-12-02T18:30:08.000Z",
       "description": "Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée. Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer d’« armes de contrôle spatial en orbite ».",
       "sourceKey": "geo"
-    },
-    {
-      "title": "La Marine nationale a créé sa première flottille de drones navals",
-      "link": "https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/",
-      "pubDate": "2026-12-02T17:51:24.000Z",
-      "description": "Depuis 2024, la Flottille 36F, basée à Hyères [Var] est chargée de mettre en œuvre tous les six drones aériens S-100 Camcopter [ou SERVAL] de la Marine nationale. Pour autant, cela n’en fait pas une «unité de drones» dans la mesure où elle est également dotée d’hélicoptères AS565 Panther. Ce qui n’est pas le cas...\nCet article La Marine nationale a créé sa première flottille de drones navals est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Des nouvelles du HIL",
