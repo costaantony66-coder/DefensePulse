@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:32:24.549Z",
+  "generatedAt": "2026-12-05T02:03:06.496Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Sécurité spatiale : ce que l’Europe veut changer dans les missions de l’EUSPA",
+      "link": "https://armees.com/euspa-securite-spatiale-europe-mandat-2026/",
+      "pubDate": "2026-12-04T19:35:04.000Z",
+      "description": "Le Conseil de l’Union européenne a arrêté sa position sur la réforme de l’EUSPA le 4 décembre 2026. Derrière le changement de nom de l’agence spatiale se dessine surtout une nouvelle organisation de la sécurité des services européens à partir de 2028.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG",
       "link": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng/",
@@ -210,13 +217,6 @@
       "link": "https://armees.com/securite-energetique-commission-ue-europeenne-strategie-resilience/",
       "pubDate": "2026-12-03T09:23:34.000Z",
       "description": "La Commission européenne a dévoilé une révision majeure de sa politique énergétique, mettant fin aux obligations de stockage de gaz rigides et intégrant une stratégie pour la fusion nucléaire. Cette réforme vise à accroître la résilience énergétique de l'UE face à des menaces hybrides croissantes.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Libye : trois patrouilleurs turcs rejoignent la flotte de Haftar, sur fond d’embargo international",
-      "link": "https://armees.com/libye-patrouilleurs-turquie-haftar-embargo/",
-      "pubDate": "2026-12-03T08:58:00.000Z",
-      "description": "Trois bâtiments militaires construits en Turquie ont été admis au service le 30 novembre 2026 à Benghazi, dans l’est de la Libye. Deux d’entre eux auraient initialement été destinés à la marine nigériane. Une livraison qui intervient alors que l’embargo des Nations unies sur les armes à destination de la Libye reste en vigueur.",
       "sourceKey": "armees_com"
     },
     {
