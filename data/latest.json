@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:01:12.268Z",
+  "generatedAt": "2026-12-06T00:58:50.660Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Ukraine : 1,79 milliard d’euros de plus pour la défense, avec une part européenne en hausse",
+      "link": "https://armees.com/ukraine-ue-neuvieme-versement-179-milliard-defense-decembre-2026/",
+      "pubDate": "2026-12-05T21:37:37.000Z",
+      "description": "Le 4 décembre 2026, la Commission européenne a versé une neuvième tranche du prêt de soutien à l’Ukraine. Par rapport à novembre, le montant augmente peu, mais la part annoncée des achats européens évolue sensiblement.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "L’armée de Terre va réactiver le 43e Régiment d’Infanterie pour soutenir l’état-major du 1er Corps d’armée",
       "link": "https://www.opex360.com/2026/12/05/larmee-de-terre-va-reactiver-le-43e-regiment-dinfanterie-pour-soutenir-letat-major-du-1er-corps-darmee/",
@@ -196,13 +203,6 @@
       "link": "https://armees.com/selon-le-pentagone-la-chine-a-teste-une-nouvelle-arme-dans-lespace-qui-pourrait-menacer-la-securite-nationale-des-etats-unis/",
       "pubDate": "2026-12-04T06:35:00.000Z",
       "description": "Un satellite chinois capable d'en détruire un autre, repéré en orbite basse. Washington parle de menace directe, Pékin dément. Entre tests secrets et riposte américaine, la guerre spatiale a-t-elle déjà commencé ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Ce fossile de Tyrannosaure cache une vérité que les paléontologues n’osaient pas confirmer : le prédateur alpha était aussi une proie",
-      "link": "https://armees.com/ce-fossile-de-tyrannosaure-cache-une-verite-que-les-paleontologues-nosaient-pas-confirmer-le-predateur-alpha-etait-aussi-une-proie/",
-      "pubDate": "2026-12-04T06:05:14.000Z",
-      "description": "Seize marques de dents sur un simple os de pied racontent une scène glaçante : un petit tyrannosaure dévorant les restes d'un géant de son espèce, 75 millions d'années plus tard.",
       "sourceKey": "armees_com"
     },
     {
