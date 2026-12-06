@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:26:53.666Z",
+  "generatedAt": "2026-12-06T23:37:36.757Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "title": "F-16 perdu à Ormuz : le CENTCOM met en cause un autre avion américain",
+      "link": "https://armees.com/f-16-ormuz-erreur-ciblage-avion-americain-centcom/",
+      "pubDate": "2026-12-06T22:59:49.000Z",
+      "description": "Le commandement américain attribue l’éjection du pilote à une erreur de ciblage d’un autre appareil américain. Le pilote a été secouru près d’Oman. L’enquête se poursuit.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Nidal Hasan exécuté : ce que les derniers recours disent de la justice militaire américaine",
+      "link": "https://armees.com/nidal-hasan-execution-justice-militaire-recours-2026/",
+      "pubDate": "2026-12-06T17:33:55.000Z",
+      "description": "Le 5 décembre 2026, les États-Unis ont procédé à leur première exécution militaire depuis 1961. La Cour suprême avait rejeté une nouvelle demande de sursis et refusé d’examiner le dernier recours.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique",
       "link": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/",
@@ -197,20 +211,6 @@
       "pubDate": "2026-12-04T11:55:31.000Z",
       "description": "Implanté depuis 1946 à Sarov, ville située dans la région de Nijni Novgorod, à environ 450 km de Moscou, l’Institut panrusse de recherche scientifique en physique expérimentale [VNIIEF] est à la Russie ce que la Direction des applications militaires du Commissariat à l’énergie atomique et aux énergies alternatives [DAM/CEA] est à la France. C’est là...\nCet article Russie : Un incident sérieux est survenu dans un centre de recherche sur les armes nucléaires est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Russie : une fake news sur la guerre en Ukraine comme prétexte à convoquer les ambassadeurs français et britannique",
-      "link": "https://armees.com/guerre-informationnelle-russie-fake-news-securite-2026/",
-      "pubDate": "2026-12-04T10:25:29.000Z",
-      "description": "La Russie a convoqué les ambassadeurs français et britannique sur la base d'un faux document prétendant prouver un complot occidental contre Moscou. Ce document, daté de 2008, présente des anachronismes flagrants. La France et le Royaume-Uni dénoncent une manipulation visant à influencer les négociations sur l'Ukraine.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Royaume-Uni : quand la cyberdéfense devient offensive",
-      "link": "https://armees.com/cybersecurite-infrastructure-critique-royaume-uni-strategie/",
-      "pubDate": "2026-12-04T10:02:55.000Z",
-      "description": "Le Royaume-Uni annonce une interdiction historique des paiements de rançon pour protéger ses infrastructures critiques et le secteur public. Cette mesure vise à réduire l'attrait financier des attaques de ransomware, dans un contexte où 43 % des entreprises ont été touchées par une cyberattaque en 2025.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
