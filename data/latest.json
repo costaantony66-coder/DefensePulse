@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:05:15.790Z",
+  "generatedAt": "2026-12-08T16:47:21.838Z",
   "sources": [
     {
       "key": "opex",
@@ -24,17 +24,157 @@
   ],
   "items": [
     {
+      "title": "L’armée allemande a réactivé sa force terrestre de défense aérienne",
+      "link": "https://www.opex360.com/2026/12/08/larmee-allemande-a-reactive-sa-force-terrestre-de-defense-aerienne/",
+      "pubDate": "2026-12-08T16:30:36.000Z",
+      "description": "Bien avant la guerre en Ukraine, l’armée de Terre avait relancé le débat sur la protection de ses unités de mêlée contre les menaces aériennes, ses capacités en la matière ayant été significativement amoindries après le retrait des systèmes Roland et la décision de confier les batteries SAMP/T [Sol-Air Moyenne Portée / Terrestre] à l’armée...\nCet article L’armée allemande a réactivé sa force terrestre de défense aérienne est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Le drone intercepteur de drones Blaze est désormais produit en France",
+      "link": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/",
+      "pubDate": "2026-12-08T16:09:16.000Z",
+      "description": "Ribeauvillé n’accueille pas qu’un marché de Noël atypique. C'est dans cette petite ville alsacienne que DSV produira, dès ce mois-ci, un drone intercepteur de drones au profit des armées françaises et en partenariat avec une entreprise locale. \nThe post Le drone intercepteur de drones Blaze est désormais produit en France appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Cybersécurité : Microsoft veut réserver aux États certaines capacités de l’intelligence artificielle",
+      "link": "https://armees.com/microsoft-ia-cybersecurite-chiffrement-capacites-strategiques/",
+      "pubDate": "2026-12-08T14:56:00.000Z",
+      "description": "Les progrès de l’intelligence artificielle dans le domaine des mathématiques inquiètent les responsables de la sécurité informatique. Le 8 décembre 2026, Microsoft a proposé de limiter l’accès des acteurs privés aux capacités susceptibles de menacer les systèmes de chiffrement.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Blue Origin lève 9 milliards d’euros : un nouveau souffle pour les ambitions militaires de New Glenn",
+      "link": "https://armees.com/blue-origin-new-glenn-financement-space-force/",
+      "pubDate": "2026-12-08T14:50:00.000Z",
+      "description": "Blue Origin a annoncé le 7 décembre 2026 sa première levée de fonds auprès d’investisseurs extérieurs. Pour l’entreprise de Jeff Bezos, également titulaire de contrats avec la Space Force américaine, l’enjeu est notamment d’augmenter considérablement la fréquence des lancements de sa fusée New Glenn.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Nvidia : l’accord avec Pékin qui révèle les limites de la guerre américaine des puces",
+      "link": "https://armees.com/nvidia-chine-mellanox-guerre-technologique/",
+      "pubDate": "2026-12-08T14:20:00.000Z",
+      "description": "En acceptant de maintenir les activités de Mellanox en Israël lors de son acquisition en 2020, Nvidia a souscrit à une exigence chinoise jusqu'ici non publique. Révélé devant le Congrès américain, cet engagement remet en lumière le rôle stratégique des infrastructures réseau dans la course à l'intelligence artificielle.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Afghanistan : le Pakistan revendique une frappe ayant fait plus de 36 morts",
+      "link": "https://armees.com/pakistan-afghanistan-frappe-nimroz-decembre-2026/",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "description": "Le Pakistan a annoncé, mardi 8 décembre 2026, avoir tué plus de 36 combattants en Afghanistan. Les autorités talibanes livrent une tout autre version des événements. Cette nouvelle frappe intervient après une attaque meurtrière contre le projet minier de Reko Diq, dans le sud-ouest du Pakistan.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prêts SAFE : plus de 12,6 milliards d’euros demandés, mais pas encore accordés",
+      "link": "https://armees.com/safe-prets-defense-europe-demandes-decembre-2026/",
+      "pubDate": "2026-12-08T13:36:05.000Z",
+      "description": "Neuf États européens avaient manifesté leur intérêt pour plus de 12,1 milliards d’euros de prêts SAFE le 2 décembre 2026. L’Irlande les a rejoints depuis. Que reste-t-il à répartir et quelle part des demandes concerne l’Ukraine ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "MBDA et Safran s’allient avec le sud-coréen Hanwha dans le domaine des systèmes terrestres de frappe à longue portée",
+      "link": "https://www.opex360.com/2026/12/08/mbda-et-safran-sallient-avec-le-sud-coreen-hanwha-dans-le-domaine-des-systemes-terrestres-de-frappe-a-longue-portee/",
+      "pubDate": "2026-12-08T11:58:46.000Z",
+      "description": "Doté d’une interface proche de celle du Lance-roquettes unitaire [LRU], disposant d’un large éventail de munitions et acquis en grande nombre par la Pologne et la Norvège, le lance-roquettes multiple K239 Chunmoo, du sud-coréen Hanwha Aerospace, faisait partie des favoris dans le cas où l’industrie française n’aurait pas été en mesure de proposer une solution...\nCet article MBDA et Safran s’allient avec le sud-coréen Hanwha dans le domaine des systèmes terrestres de frappe à longue portée est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "« L’augmentation des dépenses militaires en Europe, encouragée par Donald Trump, profite avant tout aux entreprises du continent, ce qui n’était pas le but recherché par la Maison Blanche »",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/08/l-augmentation-des-depenses-militaires-en-europe-encouragee-par-donald-trump-profite-avant-tout-aux-entreprises-du-continent-ce-qui-n-etait-pas-le-but-recherche-par-la-maison-blanche_6819454_3234.html",
+      "pubDate": "2026-12-08T10:03:29.000Z",
+      "description": "Les fabricants d’armes européens ont fait mieux que beaucoup de leurs concurrents internationaux, selon une étude du Sipri. Les industriels des pays nordiques, qui ont réévalué la menace russe depuis l’invasion en Ukraine, affichent les taux de croissance les plus soutenus, observe Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Puces Nvidia : les révélations de Tim Teter exposent les limites du contrôle des exportations américaines",
+      "link": "https://armees.com/nvidia-puces-ia-chine-exportations-tracabilite-securite/",
+      "pubDate": "2026-12-08T09:58:00.000Z",
+      "description": "Le témoignage du directeur juridique de Nvidia, rendu public le 7 décembre 2026 par le Congrès américain, soulève une question de sécurité nationale. Comment empêcher les puces d’intelligence artificielle les plus puissantes d’arriver en Chine lorsque leur fabricant ne sait pas toujours où elles se trouvent, ni qui les utilise ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Nvidia : le retour de Jensen Huang expose les failles du contrôle des puces destinées à la Chine",
+      "link": "https://armees.com/nvidia-huang-controle-exportations-puces-chine/",
+      "pubDate": "2026-12-08T09:00:00.000Z",
+      "description": "Un actionnaire de Nvidia poursuit le directeur général du groupe et ses administrateurs devant la justice américaine. Au-delà des préjudices financiers allégués, la procédure soulève une question de sécurité nationale : comment garantir que les processeurs américains les plus avancés ne parviennent pas à des utilisateurs étrangers auxquels Washington entend en interdire l'accès ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberespionnage : une nouvelle faille Exchange menace la confidentialité des messageries",
+      "link": "https://armees.com/microsoft-exchange-faille-cyberespionnage-decembre-2026/",
+      "pubDate": "2026-12-08T09:00:00.000Z",
+      "description": "Microsoft a révélé le 6 décembre 2026 une faille critique permettant à des pirates d’accéder aux courriels de leurs victimes. Une vulnérabilité similaire avait déjà été exploitée en juillet par un groupe de cyberespionnage aligné sur la Russie, notamment contre des administrations américaines et européennes.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Royal Navy : des essais du drone Talon en 2027, mais aucune commande de série annoncée",
+      "link": "https://armees.com/royal-navy-vanquish-talon-essais-2027/",
+      "pubDate": "2026-12-08T08:38:55.000Z",
+      "description": "La marine britannique a confirmé le 7 décembre 2026 la signature d'une déclaration d'intention avec Northrop Grumman dans le cadre du projet Vanquish. L'objectif est une démonstration fin 2027, et non une entrée en service à cette date.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Des milliers de vétérans ne répondent pas à l’appel du ministère de la Défense pour se préparer à la guerre",
+      "link": "https://armees.com/des-milliers-de-veterans-ne-repondent-pas-a-lappel-du-ministere-de-la-defense-pour-se-preparer-a-la-guerre/",
+      "pubDate": "2026-12-08T07:05:07.000Z",
+      "description": "Un vétéran sur cinq seulement a répondu à l'appel du ministère britannique. Pourquoi un tel silence chez les 95 000 réservistes censés répondre présent en cas de conflit ? La réponse interroge sur la vraie capacité de mobilisation du pays.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Drone militaire : sept entreprises en lice pour remplacer le MQ-9 Reaper américain",
+      "link": "https://armees.com/drone-mq-9-reaper-successeur-mma-us-air-force/",
+      "pubDate": "2026-12-08T07:02:00.000Z",
+      "description": "L'US Air Force a sélectionné sept entreprises pour développer le successeur du MQ-9 Reaper. Avec son programme Massed Modular Aircraft (MMA), le Pentagone espère disposer de 500 nouveaux drones d'ici à 2032, moins onéreux et conçus pour être produits en série.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Trump prêt à retirer 80 000 troupes d’Europe ?",
+      "link": "https://armees.com/retrait-troupes-europe-memorandum-hegseth-ndaa-2025/",
+      "pubDate": "2026-12-08T07:01:00.000Z",
+      "description": "Le président Trump menace de retirer les troupes américaines d'Europe en cas de shutdown fédéral. Le secrétaire à la Défense, Pete Hegseth, a préparé un mémorandum pour suspendre le soutien à l'Ukraine, mais des obstacles légaux compliquent la mise en œuvre de ces menaces.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La guerre technologique entre les États-Unis et la Chine s’étend aux robots humanoïdes, les entreprises chinoises dominent le marché mondial",
+      "link": "https://armees.com/la-guerre-technologique-entre-les-etats-unis-et-la-chine-setend-aux-robots-humanoides-les-entreprises-chinoises-dominent-le-marche-mondial/",
+      "pubDate": "2026-12-08T06:35:33.000Z",
+      "description": "Un robot militaire chinois rampe sous des barbelés à la télévision nationale. Pékin verrouille déjà l'export de cette technologie, Washington ferme ses frontières. Course à l'armement ou simple démonstration de force ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Réarmement : la défense française pourrait avoir besoin de 500 000 m² de nouveaux bâtiments par an",
+      "link": "https://armees.com/rearmement-france-besoins-immobilier-industrie-defense/",
+      "pubDate": "2026-12-08T06:30:00.000Z",
+      "description": "Pour produire davantage d'équipements militaires, encore faut-il avoir la place de les fabriquer. Une étude publiée le 7 décembre 2026 par Icade et le Groupe SCET HTC estime que le développement de l'industrie française de défense pourrait générer des besoins immobiliers atteignant 500 000 mètres carrés par an. Un enjeu de souveraineté qui dépasse largement la question des budgets militaires.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine, l’ONU dévoile l’horreur des tortures commises par les Russes",
+      "link": "https://armees.com/guerre-en-ukraine-lonu-devoile-lhorreur-des-tortures-commises-par-les-russes/",
+      "pubDate": "2026-12-08T06:05:31.000Z",
+      "description": "Derrière les murs du Collège des Bernardins, des visages anonymes racontent dix ans de silence, d'électrochocs et d'espoir. Paris vient d'en parrainer deux. Leur histoire va vous glacer le sang.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Règles de la guerre : les pays qui exportent plus de la moitié des armements majeurs restent à l’écart",
+      "link": "https://armees.com/regles-guerre-exportateurs-armes-etats-unis-russie-israel/",
+      "pubDate": "2026-12-08T05:35:00.000Z",
+      "description": "En Jordanie, 133 États ont réaffirmé leur engagement en faveur du droit international humanitaire le 7 décembre 2026. Mais parmi les pays qui n’ont pas rejoint cette initiative figurent les États-Unis, la Russie et Israël, trois acteurs majeurs de l’industrie mondiale de l’armement. Or, la déclaration touche directement à la question du soutien militaire aux pays en guerre.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Avec le «programme 410», le ministère des Armées veut expérimenter des robots humanoïdes",
       "link": "https://www.opex360.com/2026/12/07/avec-le-programme-410-le-ministere-des-armees-veut-experimenter-des-robots-humanoides/",
       "pubDate": "2026-12-07T18:22:15.000Z",
-      "description": "Alors que la Chine accélère ses travaux sur les robots humanoïdes pouvant faire office de «soldat», comme en témoigne le prototype que le groupe Norinco a dévoilé lors de la 16e édition du salon Airshow China, que l’Ukraine entend en faire autant et qu’Israël envisagerait d’en acquérir un millier «Phantom Mk1» auprès de la société...\nCet article Avec le «programme 410», le ministère des Armées veut expérimenter des robots humanoïdes est apparu en premier sur Zone Militaire.",
+      "description": "Alors que la Chine accélère ses travaux sur les robots humanoïdes pouvant faire office de «soldat», comme en témoigne le prototype que le groupe Norinco a dévoilé lors de la 16e édition du salon Airshow China, que l’Ukraine entend en faire autant et qu’Israël envisagerait d’acquérir un millier de «Phantom Mk1» auprès de la société...\nCet article Avec le «programme 410», le ministère des Armées veut expérimenter des robots humanoïdes est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
       "title": "Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long",
       "link": "https://www.opex360.com/2026/12/07/le-ministere-des-armees-a-lance-lexercice-de-prospective-defense-2040-pour-se-reapproprier-la-culture-du-temps-long/",
       "pubDate": "2026-12-07T17:20:30.000Z",
-      "description": "«L’avenir n’est jamais que du présent à mettre en ordre. Tu n’as pas à le prévoir, mais à le permettre», a écrit le commandant Antoine de Saint-Exupéry dans «Le petit Prince». Sauf que, de nos jours, on ne parle plus de «prévoir l’avenir» mais de «l’anticiper», ce qui est sans doute encore plus compliqué. Quant...\nCet article Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long est apparu en premier sur Zone Militaire.",
+      "description": "«L’avenir n’est jamais que du présent à mettre en ordre. Tu n’as pas à le prévoir, mais à le permettre», a écrit le commandant Antoine de Saint-Exupéry dans «Citadelle». Sauf que, de nos jours, on ne parle plus de «prévoir l’avenir» mais de «l’anticiper», ce qui est sans doute encore plus compliqué. Quant à le...\nCet article Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -45,123 +185,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Russie et OTAN : ce que les travaux militaires près de la Finlande permettent de conclure",
-      "link": "https://armees.com/russie-finlande-otan-travaux-militaires-decembre-2026/",
-      "pubDate": "2026-12-07T14:45:09.000Z",
-      "description": "Une enquête de Reuters publiée le 4 décembre 2026 fait état de nouvelles constructions militaires russes dans le nord-ouest du pays. Ces travaux s’inscrivent dans une réorganisation amorcée en 2024, sans démontrer à eux seuls un déploiement imminent.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Défense : Palantir et Anduril bouleversent le classement mondial de l’armement",
-      "link": "https://armees.com/palantir-anduril-ia-militaire-classement-sipri/",
-      "pubDate": "2026-12-07T14:41:00.000Z",
-      "description": "L’intelligence artificielle prend une place croissante dans l’industrie militaire. Palantir et Anduril, qui fournissent aux armées des logiciels d’aide à la décision et des systèmes autonomes, intègrent pour la première fois le classement mondial des 100 principales entreprises de l’armement publié par le SIPRI le 7 décembre 2026.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La Chine teste une arme antimissile depuis l’espace, une première qui inquiète Washington",
-      "link": "https://armees.com/chine-arme-antimissile-espace-satellite/",
-      "pubDate": "2026-12-07T14:20:00.000Z",
-      "description": "La Chine aurait réalisé, fin octobre 2026, un essai militaire inédit : tenter d’intercepter un missile lancé depuis la Terre à l’aide d’une arme embarquée sur un satellite. Le 5 décembre 2026, le commandement militaire américain a apporté de nouvelles précisions sur cette expérimentation dont le résultat exact demeure inconnu.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Zhuhai 2026 : la Chine présente ses nouveaux armements",
-      "link": "https://armees.com/apl-armements-furtifs-zhuhai-2026-j20-j35/",
-      "pubDate": "2026-12-07T13:44:17.000Z",
-      "description": "Le Salon aéronautique de Zhuhai, ouvert ce lundi 7 décembre, met en scène la nouvelle génération d'armements de la Chine. Avec des avions furtifs, des navires de guerre avancés et des systèmes sans équipage, l'APL démontre ses capacités technologiques accrues, marquant un tournant stratégique majeur.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Les revenus des principaux industriels de l’armement dans le monde ont atteint un niveau record en 2025",
       "link": "https://www.opex360.com/2026/12/07/les-revenus-des-principaux-industriels-de-larmement-dans-le-monde-ont-atteint-un-niveau-record-en-2025/",
       "pubDate": "2026-12-07T12:14:59.000Z",
       "description": "Avec des dépenses militaires mondiales en constante augmentation depuis maintenant plus de dix ans [leur montant a atteint 2 887 milliards de dollars en 2025], il n’est guère surprenant de voir le chiffre d’affaires des cent principales entreprises du secteur de l’armement progresser tout aussi significativement. Ainsi, selon une nouvelle étude de l’Institut de recherche...\nCet article Les revenus des principaux industriels de l’armement dans le monde ont atteint un niveau record en 2025 est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Ukraine : le front stabilisé selon Drapaty",
-      "link": "https://armees.com/ukraine-stabilisation-front-drapaty-strategie-2026/",
-      "pubDate": "2026-12-07T09:55:34.000Z",
-      "description": "Le chef de l'armée ukrainienne, Mykhaïlo Drapaty, a annoncé le 6 décembre 2026 que le front est stabilisé, avec une réduction notable des pertes. Malgré cette amélioration, des défis opérationnels subsistent, et certaines données ne peuvent être vérifiées de manière indépendante.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cybersécurité : ce que la France veut financer avec ses 200 millions d’euros",
-      "link": "https://armees.com/france-2030-cybersecurite-200-millions-repartition-decembre-2026/",
-      "pubDate": "2026-12-07T08:41:19.000Z",
-      "description": "Le gouvernement a précisé le 4 décembre 2026 la répartition des 200 millions d’euros de France 2030 consacrés à la cybersécurité. Deux appels à projets marquent une nouvelle étape, mais les capacités promises restent à développer.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Défense aérienne de l’Ukraine : ce qu’Alice Rufo attend d’une réunion à Paris",
-      "link": "https://armees.com/defense-aerienne-ukraine-alice-rufo-reunion-paris-missiles-balistiques/",
-      "pubDate": "2026-12-07T07:07:33.000Z",
-      "description": "Alice Rufo annonce une réunion à Paris sur la défense contre les missiles balistiques en Ukraine. Quel rôle la France veut-elle jouer ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le directeur de la CIA choisit Poutine contre Trump : « Je ne pouvais plus mentir »",
-      "link": "https://armees.com/le-directeur-de-la-cia-choisit-poutine-contre-trump-je-ne-pouvais-plus-mentir/",
-      "pubDate": "2026-12-07T07:05:55.000Z",
-      "description": "700 000 soldats russes tués, un pari sur l'hiver voué à l'échec selon la CIA, et un Kremlin absent du G20 : la guerre d'Ukraine cache des tensions jusque dans le camp américain.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un ancien Navy SEAL révèle comment la prochaine guerre sera remportée",
-      "link": "https://armees.com/un-ancien-navy-seal-revele-comment-la-prochaine-guerre-sera-remportee/",
-      "pubDate": "2026-12-07T06:35:00.000Z",
-      "description": "Un ancien Navy SEAL le prédit : la prochaine guerre ne se jouera ni sur les plages ni dans les airs, mais dans les usines. Son explication, entre drones low-cost et coupures de courant généralisées, donne froid dans le dos.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Israël : Eisenkot promet de renforcer Tsahal et défie Netanyahou",
-      "link": "https://armees.com/eisenkot-renforce-tsahal-gouvernement-israel-2026/",
-      "pubDate": "2026-12-07T06:19:56.000Z",
-      "description": "Gadi Eisenkot, ancien chef de Tsahal, a formé un gouvernement d'urgence pour remplacer Netanyahu. Il promet de renforcer immédiatement les forces armées israéliennes malgré les défis d'une coalition minoritaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Destruction des lanceurs de missiles balistiques russes, désactivation des raffineries de pétrole, le commandant en chef ukrainien explicite les succès à l’occasion de la Journée des Forces Armées",
-      "link": "https://armees.com/destruction-des-lanceurs-de-missiles-balistiques-russes-desactivation-des-raffineries-de-petrole-le-commandant-en-chef-ukrainien-explicite-les-succes-a-loccasion-de-la-journee-des-forces-armees/",
-      "pubDate": "2026-12-07T06:05:56.000Z",
-      "description": "57 % du raffinage russe à l'arrêt, treize lanceurs de missiles détruits, Kostiantynivka disputée mètre par mètre : le commandant Drapatyi dévoile les coulisses d'une guerre où chaque détail peut tout changer.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Intelligence artificielle : le MI6 veut un téléphone rouge pour éviter une crise militaire",
-      "link": "https://armees.com/intelligence-artificielle-militaire-mi6-telephone-rouge/",
-      "pubDate": "2026-12-07T05:10:00.000Z",
-      "description": "Soixante-trois ans après la création d'une ligne de communication directe entre Washington et Moscou, l'intelligence artificielle pourrait-elle justifier la mise en place d'un dispositif similaire ? C'est ce que propose Blaise Metreweli, la directrice du renseignement extérieur britannique, qui s'inquiète des risques que cette technologie fait peser sur la sécurité internationale.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Iran : quatre avions de combat américains perdus dans des erreurs de ciblage ?",
-      "link": "https://armees.com/iran-avions-americains-tirs-amis-f16-f15/",
-      "pubDate": "2026-12-07T04:10:00.000Z",
-      "description": "La perte d’un F-16 américain le 4 décembre 2026 près du détroit d’Ormuz rappelle un incident survenu neuf mois plus tôt au Koweït. Trois F-15E avaient alors été abattus par les forces d’un pays allié des États-Unis. Cette fois, c’est un autre avion américain qui serait responsable de l’accident.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Baltique : quatre interceptions d’avions russes en six jours, sans intrusion selon Varsovie",
-      "link": "https://armees.com/pologne-baltique-quatre-interceptions-decembre-2026/",
-      "pubDate": "2026-12-07T03:39:40.000Z",
-      "description": "Le 6 décembre 2026, la Pologne a annoncé une quatrième interception d'un avion de reconnaissance russe depuis le début du mois. La répétition des incidents pose la question de la sécurité des vols, même hors de l'espace aérien polonais.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "F-16 perdu à Ormuz : le CENTCOM met en cause un autre avion américain",
-      "link": "https://armees.com/f-16-ormuz-erreur-ciblage-avion-americain-centcom/",
-      "pubDate": "2026-12-06T22:59:49.000Z",
-      "description": "Le commandement américain attribue l’éjection du pilote à une erreur de ciblage d’un autre appareil américain. Le pilote a été secouru près d’Oman. L’enquête se poursuit.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Nidal Hasan exécuté : ce que les derniers recours disent de la justice militaire américaine",
-      "link": "https://armees.com/nidal-hasan-execution-justice-militaire-recours-2026/",
-      "pubDate": "2026-12-06T17:33:55.000Z",
-      "description": "Le 5 décembre 2026, les États-Unis ont procédé à leur première exécution militaire depuis 1961. La Cour suprême avait rejeté une nouvelle demande de sursis et refusé d’examiner le dernier recours.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique",
@@ -192,25 +220,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse",
-      "link": "https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/",
-      "pubDate": "2026-12-05T11:15:09.000Z",
-      "description": "Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la Guerre Froide, le programme Golden Dome [«Dôme d’or»], dévoilé par le président Trump en mai 2025, vise à développer un système de défense antimissile comprenant un réseau de capteurs et de satellites pour détecter et...\nCet article La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Fin d’année sur les chapeaux de roues pour le SAMP/T NG",
       "link": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/",
       "pubDate": "2026-12-05T08:48:34.000Z",
       "description": "Encore lui. Après les négociations en cours au Grand-Duché de Luxembourg, le SAMP/T NG fait à nouveau parler de lui un peu partout en Europe. D'est en ouest, tour d'horizon d'une semaine bien chargée pour le système de défense sol-air d'EUROSAM. \nThe post Fin d’année sur les chapeaux de roues pour le SAMP/T NG appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG",
-      "link": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng/",
-      "pubDate": "2026-12-04T18:49:18.000Z",
-      "description": "Estimant que «la sécurité ne s’arrête pas à ses frontières» et qu’il est nécessaire de «rester solidaire avec ses alliés», le Luxembourg prévoit de porter son effort de défense à 2,1 % de son PIB en 2027, ce qui représente environ 1,4 milliard d’euros. «Dans un monde en proie à des tensions croissantes qui remettent...\nCet article Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
@@ -388,13 +402,6 @@
       "sourceKey": "fob"
     },
     {
-      "title": "Des radars GM200 MM/A pour la Suisse",
-      "link": "https://forcesoperations.com/des-radars-gm200-mm-a-pour-la-suisse/",
-      "pubDate": "2026-11-20T07:51:02.000Z",
-      "description": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner vers Thales pour muscler ses moyens de surveillance de l'espace aérien. \nThe post Des radars GM200 MM/A pour la Suisse appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
-    },
-    {
       "title": "Guerre en Ukraine : la présence de soldats français en Ukraine fait-elle de Paris un « cobelligérant » contre qui la Russie pourrait riposter ?",
       "link": "https://www.lemonde.fr/international/article/2026/11/19/guerre-en-ukraine-la-presence-de-soldats-francais-en-ukraine-fait-elle-de-paris-un-cobelligerant-contre-qui-la-russie-pourrait-riposter_6813225_3210.html",
       "pubDate": "2026-11-19T04:30:09.000Z",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/les-decodeurs/article/2026/11/18/inside-deutsche-bank-les-contorsions-du-geant-bancaire-pour-financer-les-marchands-d-armes_6813080_4355770.html",
       "pubDate": "2026-11-18T05:58:00.000Z",
       "description": "Chars à Gaza, blindés vendus au Qatar ou bombes larguées au Yémen. Une fuite de documents internes de la première banque allemande révèle comment elle multiplie les arrangements juridiques et éthiques pour continuer à financer les firmes de la défense, en contournant son propre département de contrôle des risques.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "En Pologne, auprès d’un exercice militaire inédit de la coalition des volontaires, dirigé par la France et le Royaume-Uni",
-      "link": "https://www.lemonde.fr/international/article/2026/11/17/en-pologne-aupres-d-un-exercice-militaire-inedit-de-la-coalition-des-volontaires-dirige-par-la-france-et-le-royaume-uni_6812990_3210.html",
-      "pubDate": "2026-11-17T15:00:15.000Z",
-      "description": "Jusqu’au 22 novembre, près de 2 800 soldats issus de 11 nations différentes participent en Pologne à un exercice sans précédent nommé « Koalicja ». Cette force multinationale pour l’Ukraine pourrait se déployer le jour où la guerre avec la Russie cessera.",
       "sourceKey": "geo"
     }
   ]
