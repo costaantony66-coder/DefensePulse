@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:56:45.768Z",
+  "generatedAt": "2026-12-10T05:28:15.649Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,76 @@
     }
   ],
   "items": [
+    {
+      "title": "La DGA commande un missile balistique de 2 500 km",
+      "link": "https://armees.com/missile-balistique-terrestre-arianegroup-2500km-2035/",
+      "pubDate": "2026-12-10T04:21:05.000Z",
+      "description": "La Direction générale de l'armement a confié à ArianeGroup, le 9 décembre, une étude de levée de risques pour développer un missile balistique terrestre de 2 500 km. Ce programme, visant à renforcer les capacités de frappe françaises, prévoit une première mise en service en 2035.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "F-35 : un fabricant britannique passe sous contrôle américain",
+      "link": "https://armees.com/f35-fabricant-britannique-acquisition-americaine-implications-defense/",
+      "pubDate": "2026-12-09T21:50:09.000Z",
+      "description": "Un fabricant britannique de composants pour le F-35 est sur le point d'être acquis par un fonds américain pour 8,8 milliards de livres sterling. Cette transaction, annoncée le 9 décembre 2026, soulève des inquiétudes sur la souveraineté technologique et la sécurité collective.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Royaume-Uni : 2,5 milliards de livres pour une défense cyber contre l’Iran et la Russie",
+      "link": "https://armees.com/royaume-uni-defense-cyber-2026-iran-russie/",
+      "pubDate": "2026-12-09T21:39:00.000Z",
+      "description": "Le Royaume-Uni a lancé un plan national de cybersécurité face aux cybermenaces croissantes de l'Iran et de la Russie. Avec 2,5 milliards de livres investis pour renforcer les capacités du ministère de la Défense, le plan inclut des mesures contre les rançongiciels et mise sur l'IA pour protéger les infrastructures critiques.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Missile balistique français : ce qu’ArianeGroup a réellement reçu comme commande",
+      "link": "https://armees.com/arianegroup-missile-balistique-etude-dga-2026/",
+      "pubDate": "2026-12-09T20:33:45.000Z",
+      "description": "La DGA a confié à ArianeGroup une étude préparatoire de deux ans, annoncée le 9 décembre 2026. La réalisation du futur missile conventionnel est envisagée à partir de 2028.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La France commande à ArianeGroup le développement d’un missile conventionnel de frappe dans la profondeur",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/09/la-france-commande-a-arianegroup-le-developpement-d-un-missile-conventionnel-de-frappe-dans-la-profondeur_6819842_3234.html",
+      "pubDate": "2026-12-09T19:43:20.000Z",
+      "description": "Cette arme, pouvant atteindre une cible à plus de 2 500 km, pourrait être livrée aux forces à l’horizon 2035. Paris et la Commission s’inquiètent des lacunes européennes dans ce domaine face à la Russie.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "La Défense belge va envoyer l’un de ses hélicoptères NH90 TTH au musée",
+      "link": "https://www.opex360.com/2026/12/09/la-defense-belge-va-envoyer-lun-de-ses-helicopteres-nh90-tth-au-musee/",
+      "pubDate": "2026-12-09T18:19:29.000Z",
+      "description": "En 2025, la Défense belge a retiré prématurément du service les quatre hélicoptères NH90 TTH [Tactical Transport Helicopter] qui lui avaient été livrés environ dix ans plus tôt par le consortium NHIndustries, formé par Airbus Helicopters, Leonardo et Fokker. Et de justifier cette mesure par leur faible disponibilité, leur complexité et leurs coûts d’exploitation trop...\nCet article La Défense belge va envoyer l’un de ses hélicoptères NH90 TTH au musée est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Le Pérou a commandé douze chasseurs-bombardiers F-16 Viper supplémentaires",
+      "link": "https://www.opex360.com/2026/12/09/le-perou-a-commande-douze-chasseurs-bombardiers-f-16-viper-supplementaires/",
+      "pubDate": "2026-12-09T17:15:04.000Z",
+      "description": "L’an passé, des rumeurs insistantes affirmèrent que la force aérienne péruvienne [FAP – Fuerza Aérea del Perú] avait choisi le JAS-39 Gripen E/F du groupe suédois Saab pour remplacer ses Mirage 2000D/DP et ses MiG-29 Fulcrum… Et cela alors que le processus de sélection n’était même pas encore entré dans sa phase finale et que...\nCet article Le Pérou a commandé douze chasseurs-bombardiers F-16 Viper supplémentaires est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Reconnaissance faciale : une fuite massive de données biométriques alerte sur la sécurité des militaires",
+      "link": "https://armees.com/reconnaissance-faciale-securite-militaires-renseignement/",
+      "pubDate": "2026-12-09T15:45:00.000Z",
+      "description": "Plus de 115 millions d'enregistrements biométriques ont été découverts dans une base de données accessible sur Internet, révèle Cybernews le 9 décembre 2026. Alors que les armées tentent de limiter l'exposition numérique de leurs personnels, les moteurs de recherche par reconnaissance faciale compliquent la séparation entre identité civile et identité professionnelle.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le ministère des Armées confie à ArianeGroup une étude sur le futur missile balistique sol-sol à très longue portée",
+      "link": "https://www.opex360.com/2026/12/09/le-ministere-des-armees-confie-a-arianegroup-une-etude-sur-le-futur-missile-balistique-sol-sol-a-tres-longue-portee/",
+      "pubDate": "2026-12-09T15:24:01.000Z",
+      "description": "Avancé par la président Macron lors du discours sur la dissuasion nucléaire qu’il a prononcé en mars dernier à l’Île-Longue, le projet de développer un missile balistique sol-sol d’une portée de plus de 2 000 km pour disposer de «nouvelles options pour gérer conventionnellement l’escalade» ne fait pas l’unanimité. En effet, selon le Sénat, la...\nCet article Le ministère des Armées confie à ArianeGroup une étude sur le futur missile balistique sol-sol à très longue portée est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Budget de la défense 2027 : ce que les 63,4 milliards d’euros changeraient pour l’industrie",
+      "link": "https://armees.com/budget-defense-2027-industrie-francaise-cedric-perrin/",
+      "pubDate": "2026-12-09T14:22:19.000Z",
+      "description": "Le projet de budget de la défense 2027 prévoit 63,4 milliards d’euros hors pensions. Les commandes et les engagements pluriannuels restent tributaires du vote du budget.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Ukraine : abris mobiles pour renforcer la protection civile",
       "link": "https://armees.com/abris-mobiles-ukraine-defense-civile-frappes-russes-2026/",
@@ -136,41 +206,6 @@
       "sourceKey": "fob"
     },
     {
-      "title": "Cybersécurité : Microsoft veut réserver aux États certaines capacités de l’intelligence artificielle",
-      "link": "https://armees.com/microsoft-ia-cybersecurite-chiffrement-capacites-strategiques/",
-      "pubDate": "2026-12-08T14:56:00.000Z",
-      "description": "Les progrès de l’intelligence artificielle dans le domaine des mathématiques inquiètent les responsables de la sécurité informatique. Le 8 décembre 2026, Microsoft a proposé de limiter l’accès des acteurs privés aux capacités susceptibles de menacer les systèmes de chiffrement.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Blue Origin lève 9 milliards d’euros : un nouveau souffle pour les ambitions militaires de New Glenn",
-      "link": "https://armees.com/blue-origin-new-glenn-financement-space-force/",
-      "pubDate": "2026-12-08T14:50:00.000Z",
-      "description": "Blue Origin a annoncé le 7 décembre 2026 sa première levée de fonds auprès d’investisseurs extérieurs. Pour l’entreprise de Jeff Bezos, également titulaire de contrats avec la Space Force américaine, l’enjeu est notamment d’augmenter considérablement la fréquence des lancements de sa fusée New Glenn.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Nvidia : l’accord avec Pékin qui révèle les limites de la guerre américaine des puces",
-      "link": "https://armees.com/nvidia-chine-mellanox-guerre-technologique/",
-      "pubDate": "2026-12-08T14:20:00.000Z",
-      "description": "En acceptant de maintenir les activités de Mellanox en Israël lors de son acquisition en 2020, Nvidia a souscrit à une exigence chinoise jusqu'ici non publique. Révélé devant le Congrès américain, cet engagement remet en lumière le rôle stratégique des infrastructures réseau dans la course à l'intelligence artificielle.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Afghanistan : le Pakistan revendique une frappe ayant fait plus de 36 morts",
-      "link": "https://armees.com/pakistan-afghanistan-frappe-nimroz-decembre-2026/",
-      "pubDate": "2026-12-08T14:00:00.000Z",
-      "description": "Le Pakistan a annoncé, mardi 8 décembre 2026, avoir tué plus de 36 combattants en Afghanistan. Les autorités talibanes livrent une tout autre version des événements. Cette nouvelle frappe intervient après une attaque meurtrière contre le projet minier de Reko Diq, dans le sud-ouest du Pakistan.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Prêts SAFE : plus de 12,6 milliards d’euros demandés, mais pas encore accordés",
-      "link": "https://armees.com/safe-prets-defense-europe-demandes-decembre-2026/",
-      "pubDate": "2026-12-08T13:36:05.000Z",
-      "description": "Neuf États européens avaient manifesté leur intérêt pour plus de 12,1 milliards d’euros de prêts SAFE le 2 décembre 2026. L’Irlande les a rejoints depuis. Que reste-t-il à répartir et quelle part des demandes concerne l’Ukraine ?",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "MBDA et Safran s’allient avec le sud-coréen Hanwha dans le domaine des systèmes terrestres de frappe à longue portée",
       "link": "https://www.opex360.com/2026/12/08/mbda-et-safran-sallient-avec-le-sud-coreen-hanwha-dans-le-domaine-des-systemes-terrestres-de-frappe-a-longue-portee/",
       "pubDate": "2026-12-08T11:58:46.000Z",
@@ -185,13 +220,6 @@
       "sourceKey": "geo"
     },
     {
-      "title": "Puces Nvidia : les révélations de Tim Teter exposent les limites du contrôle des exportations américaines",
-      "link": "https://armees.com/nvidia-puces-ia-chine-exportations-tracabilite-securite/",
-      "pubDate": "2026-12-08T09:58:00.000Z",
-      "description": "Le témoignage du directeur juridique de Nvidia, rendu public le 7 décembre 2026 par le Congrès américain, soulève une question de sécurité nationale. Comment empêcher les puces d’intelligence artificielle les plus puissantes d’arriver en Chine lorsque leur fabricant ne sait pas toujours où elles se trouvent, ni qui les utilise ?",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Avec le «programme 410», le ministère des Armées veut expérimenter des robots humanoïdes",
       "link": "https://www.opex360.com/2026/12/07/avec-le-programme-410-le-ministere-des-armees-veut-experimenter-des-robots-humanoides/",
       "pubDate": "2026-12-07T18:22:15.000Z",
@@ -203,27 +231,6 @@
       "link": "https://www.opex360.com/2026/12/07/le-ministere-des-armees-a-lance-lexercice-de-prospective-defense-2040-pour-se-reapproprier-la-culture-du-temps-long/",
       "pubDate": "2026-12-07T17:20:30.000Z",
       "description": "«L’avenir n’est jamais que du présent à mettre en ordre. Tu n’as pas à le prévoir, mais à le permettre», a écrit le commandant Antoine de Saint-Exupéry dans «Citadelle». Sauf que, de nos jours, on ne parle plus de «prévoir l’avenir» mais de «l’anticiper», ce qui est sans doute encore plus compliqué. Quant à le...\nCet article Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le porte-avions britannique HMS Prince of Wales a été visé par un drone d’attaque lors de son dernier passage en mer Rouge",
-      "link": "https://www.opex360.com/2026/12/07/le-porte-avions-britannique-hms-prince-of-wales-a-ete-vise-par-un-drone-dattaque-lors-de-son-dernier-passage-en-mer-rouge/",
-      "pubDate": "2026-12-07T15:55:00.000Z",
-      "description": "Menée entre avril et novembre 2025 par le groupe aéronaval formé autour du porte-avions britanniques HMS Prince of Wales, l’opération Highmast avait fait couler beaucoup d’encre quand l’un des dix-huit chasseurs-bombardiers F-35B de son groupe aérien embarqué [GAé] fut immobilisé pendant cinq semaines en Inde à cause d’une panne hydraulique. Cela étant, le ministère britannique...\nCet article Le porte-avions britannique HMS Prince of Wales a été visé par un drone d’attaque lors de son dernier passage en mer Rouge est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Les revenus des principaux industriels de l’armement dans le monde ont atteint un niveau record en 2025",
-      "link": "https://www.opex360.com/2026/12/07/les-revenus-des-principaux-industriels-de-larmement-dans-le-monde-ont-atteint-un-niveau-record-en-2025/",
-      "pubDate": "2026-12-07T12:14:59.000Z",
-      "description": "Avec des dépenses militaires mondiales en constante augmentation depuis maintenant plus de dix ans [leur montant a atteint 2 887 milliards de dollars en 2025], il n’est guère surprenant de voir le chiffre d’affaires des cent principales entreprises du secteur de l’armement progresser tout aussi significativement. Ainsi, selon une nouvelle étude de l’Institut de recherche...\nCet article Les revenus des principaux industriels de l’armement dans le monde ont atteint un niveau record en 2025 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique",
-      "link": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/",
-      "pubDate": "2026-12-06T12:26:56.000Z",
-      "description": "En 2021, le général Philippe Lavigne, alors chef d’état-major de l’armée de l’Air & de l’Espace [CEMAAE], s’était dit «impressionné» par les performances et l’ergonomie de l’avion à propulsion électrique de type Alpha Electro, à bord duquel il venait de voler pour rejoindre la base aérienne 107 de Villacoublay depuis l’aérodrome de Toussus-le-Noble. «L’avion électrique...\nCet article L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/international/article/2026/11/19/guerre-en-ukraine-la-presence-de-soldats-francais-en-ukraine-fait-elle-de-paris-un-cobelligerant-contre-qui-la-russie-pourrait-riposter_6813225_3210.html",
       "pubDate": "2026-11-19T04:30:09.000Z",
       "description": "Le gouvernement a reconnu avoir déployé des militaires sur le territoire ukrainien dans le cadre de missions de formation et de maintenance, ravivant le débat sur les risques de voir Moscou prendre la France pour cible ou sur la nécessité d’une consultation du Parlement.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "« Inside Deutsche Bank » : les contorsions du géant bancaire pour financer les marchands d’armes",
-      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/11/18/inside-deutsche-bank-les-contorsions-du-geant-bancaire-pour-financer-les-marchands-d-armes_6813080_4355770.html",
-      "pubDate": "2026-11-18T05:58:00.000Z",
-      "description": "Chars à Gaza, blindés vendus au Qatar ou bombes larguées au Yémen. Une fuite de documents internes de la première banque allemande révèle comment elle multiplie les arrangements juridiques et éthiques pour continuer à financer les firmes de la défense, en contournant son propre département de contrôle des risques.",
       "sourceKey": "geo"
     }
   ]
