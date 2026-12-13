@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:13:57.394Z",
+  "generatedAt": "2026-12-13T07:59:11.280Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,41 @@
     }
   ],
   "items": [
+    {
+      "title": "Opérationnels depuis plus de 20 ans, le Royaume-Uni engage 4,6 milliards d’euros avec BAE Systems pour l’entretien de ses avions de chasse Typhoon durant une décennie",
+      "link": "https://armees.com/operationnels-depuis-plus-de-20-ans-le-royaume-uni-engage-46-milliards-deuros-avec-bae-systems-pour-lentretien-de-ses-avions-de-chasse-typhoon-durant-une-decennie/",
+      "pubDate": "2026-12-13T07:05:05.000Z",
+      "description": "3,85 milliards de livres, 1 200 emplois préservés, IA et impression 3D : le nouveau contrat Typhoon bat tous les records du précédent accord. Son secret ? Des économies qui ont dépassé 38 % des prévisions.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Chine confirme un accord pour renforcer ses relations militaires avec la Grande-Bretagne",
+      "link": "https://armees.com/la-chine-confirme-un-accord-pour-renforcer-ses-relations-militaires-avec-la-grande-bretagne/",
+      "pubDate": "2026-12-13T06:35:28.000Z",
+      "description": "Londres parle de simple routine, Pékin évoque un accord d'élargissement militaire. Même rencontre, deux versions radicalement opposées. Que cache vraiment ce dialogue, trois semaines avant la visite surprise de Li Qiang à Londres ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Des ouvriers du bâtiment mettent au jour un navire médiéval de 24,5 mètres enterré sous une rue fréquentée depuis 650 ans",
+      "link": "https://armees.com/des-ouvriers-du-batiment-mettent-au-jour-un-navire-medieval-de-245-metres-enterre-sous-une-rue-frequentee-depuis-650-ans/",
+      "pubDate": "2026-12-13T06:05:34.000Z",
+      "description": "Sous une rue de Tallinn dormait un navire du XIVe siècle, sa boussole intacte et 300 objets figés par le temps. Chaussures usées, flèches, carcasses de rats : un naufrage figé dans ses moindres détails vous attend.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
+      "link": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
+      "pubDate": "2026-12-13T05:00:16.000Z",
+      "description": "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérieure à ce qui est observé dans la guerre terrestre.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Anciens combattants, une nouvelle délégation au ministère des Armées dès janvier",
+      "link": "https://armees.com/delegation-monde-combattant-memoire-culture-2026/",
+      "pubDate": "2026-12-13T04:47:30.000Z",
+      "description": "Le 1er janvier 2027, une délégation remplacera la direction de la mémoire, de la culture et des archives. Elle coordonnera notamment la politique de reconnaissance et de réparation et participera au pilotage de l’Office national des combattants et des victimes de guerre.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Serbie : la tragédie de Barič frappe une industrie de défense que Belgrade voulait développer",
       "link": "https://armees.com/serbie-explosion-prva-iskra-industrie-defense/",
@@ -154,34 +189,6 @@
       "link": "https://armees.com/nasa-italie-strategie-geopolitique-artemis-chine/",
       "pubDate": "2026-12-11T10:41:52.000Z",
       "description": "Le 8 décembre 2026, la NASA et l'Italie ont signé un accord pour le développement d'un habitat lunaire. Ce partenariat renforce l'alliance transatlantique et prépare la compétition spatiale face à la Chine. L'Italie jouera un rôle clé dans la conception du module, tandis que la NASA continue de viser une installation permanente sur la Lune d'ici 2032.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Site nucléaire : une explosion à Sarov tue six scientifiques",
-      "link": "https://armees.com/site-nucleaire-explosion-sarov-chercheurs-militaires/",
-      "pubDate": "2026-12-11T10:07:53.000Z",
-      "description": "Le 3 décembre 2026, une explosion à Sarov a tué six scientifiques, dont deux spécialistes en technologies pyrotechniques. Cette perte questionne la sécurité des sites nucléaires russes et l'impact sur les capacités militaires du pays.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Kaliningrad : le plan militaire de Poutine intrigue",
-      "link": "https://armees.com/kaliningrad-renforcement-militaire-poutine-2026-otan/",
-      "pubDate": "2026-12-11T09:36:45.000Z",
-      "description": "Le 10 décembre 2026, Vladimir Poutine a annoncé un renforcement militaire à Kaliningrad en réponse aux exercices de l'OTAN, sans préciser les moyens. Cette décision s'inscrit dans un contexte de tensions croissantes entre la Russie et l'Alliance.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Dissuasion nucléaire : pourquoi l’OTAN s’intéresse aux sous-marins français de l’Île Longue",
-      "link": "https://armees.com/otan-ile-longue-dissuasion-nucleaire-francaise/",
-      "pubDate": "2026-12-11T08:59:00.000Z",
-      "description": "Le secrétaire général de l'OTAN, Mark Rutte, et les ambassadeurs des pays membres de l'Alliance ont visité la base française de l'Île Longue le 10 décembre 2026. Un déplacement qui rappelle combien l'indépendance de la dissuasion nucléaire française, loin d'être incompatible avec la défense collective, participe à la sécurité de l'Europe.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Recrutement : l’armée de Terre se rapproche des Missions Locales",
-      "link": "https://armees.com/armee-terre-recrutement-convention-missions-locales/",
-      "pubDate": "2026-12-11T08:25:00.000Z",
-      "description": "L’armée de Terre entend renforcer la connaissance de ses métiers auprès des jeunes en recherche d’emploi. Une convention signée avec l’Union nationale des Missions Locales, lors des Rencontres nationales de Reims des 9 et 10 décembre 2026, doit faciliter leur orientation vers les formations et les carrières militaires.",
       "sourceKey": "armees_com"
     },
     {
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/international/article/2026/11/21/a-geneve-la-communaute-internationale-echoue-a-interdire-les-robots-tueurs_6814012_3210.html",
       "pubDate": "2026-11-21T12:36:49.000Z",
       "description": "Alors que la menace des systèmes d’armes létales autonomes, désormais assistées par l’intelligence artificielle, se fait chaque jour plus précise dans les zones de combat, la Russie, les Etats-Unis et Israël se sont opposés à l’ouverture de négociations pour un traité international sur ce type d’armes.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Dans la défense, le rapprochement entre le Canada et l’Union européenne prend corps",
-      "link": "https://www.lemonde.fr/international/article/2026/11/21/dans-la-defense-le-rapprochement-entre-le-canada-et-l-union-europeenne-prend-corps_6814009_3210.html",
-      "pubDate": "2026-11-21T11:30:03.000Z",
-      "description": "Sur fond de tensions géopolitiques mondiales et d’incertitudes quant à l’engagement américain, Ottawa et Bruxelles coopèrent sur le soutien à l’Ukraine et le réarmement du Vieux Continent.",
       "sourceKey": "geo"
     }
   ]
