@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:59:11.280Z",
+  "generatedAt": "2026-12-13T23:36:08.695Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Archives de la Défense : qui contrôlera les dossiers, les photos et les films dès janvier ?",
+      "link": "https://armees.com/archives-defense-controle-shd-ecpad-arrete-11-decembre-2026/",
+      "pubDate": "2026-12-13T22:44:44.000Z",
+      "description": "À compter du 1er janvier 2027, le Service historique de la Défense et l’ECPAD exerceront le contrôle des archives dans leurs domaines respectifs, sous la responsabilité de la nouvelle délégation au monde combattant.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Harkis et conjoints survivants, les nouveaux montants des allocations viagères sont publiés",
+      "link": "https://armees.com/harkis-allocations-revalorisation-octobre-2026-arretes-11-decembre/",
+      "pubDate": "2026-12-13T13:49:10.000Z",
+      "description": "Deux arrêtés publiés le 13 décembre fixent les nouveaux barèmes annuels avec effet au 1er octobre 2026. La rente versée seule et l’allocation destinée à certains conjoints survivants atteignent chacune 9 662 euros.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception",
+      "link": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/",
+      "pubDate": "2026-12-13T12:33:31.000Z",
+      "description": "Constituée de «cellules» comprenant chacune une anode, une cathode et un électrolyte solide, associées à des pastilles chauffantes, une pile thermique est une source d’énergie électrique à usage unique qui, activée par la chaleur, peut être stockée pendant de longues périodes sans se décharger, contrairement aux batteries classiques, dont les performances ont tendance à se...\nCet article La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "La Marine nationale veut louer un navire d’essais et de mesures acoustiques avec une option d’achat",
+      "link": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/",
+      "pubDate": "2026-12-13T11:40:59.000Z",
+      "description": "Dans le combat naval, la furtivité d’un navire, qu’il s’agisse d’un bâtiment de surface ou d’un sous-marin, est essentielle. Les radars ayant des capacités de détection toujours plus performantes, qui plus est sur de longues distances, les coques et les superstructures des bateaux de guerre ont évolué vers des formes plus épurées afin de réduire...\nCet article La Marine nationale veut louer un navire d’essais et de mesures acoustiques avec une option d’achat est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
     {
       "title": "Opérationnels depuis plus de 20 ans, le Royaume-Uni engage 4,6 milliards d’euros avec BAE Systems pour l’entretien de ses avions de chasse Typhoon durant une décennie",
       "link": "https://armees.com/operationnels-depuis-plus-de-20-ans-le-royaume-uni-engage-46-milliards-deuros-avec-bae-systems-pour-lentretien-de-ses-avions-de-chasse-typhoon-durant-une-decennie/",
@@ -171,25 +199,11 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Mirage 2000-5F en Ukraine : renfort français contre les drones russes",
-      "link": "https://armees.com/mirage-2000-defense-aerienne-ukraine-drones-russes/",
-      "pubDate": "2026-12-11T13:36:48.000Z",
-      "description": "Le ministère de la Défense ukrainien a reçu de nouveaux Mirage 2000-5F français, augmentant à sept le nombre total depuis 2024. Ces chasseurs renforcent la défense aérienne contre les drones russes.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La Royal Air Force investit près de 4 milliards de livres sterling pour la maintenance de ses Eurofighter Typhoon",
       "link": "https://www.opex360.com/2026/12/11/la-royal-air-force-investit-pres-de-4-milliards-de-livres-sterling-pour-la-maintenance-de-ses-eurofighter-typhoon/",
       "pubDate": "2026-12-11T12:08:26.000Z",
       "description": "Après le retrait des appareils les plus anciens, ceux de la tranche dite T1, la Royal Air Force aligne actuellement 111 avions de combat Eurofighter Typhoon. Constituant l’épine dorsale de son aviation de combat, ces derniers sont intensivement sollicités, avec un total de plus de 20 000 heures de vol effectuées au cours des exercices...\nCet article La Royal Air Force investit près de 4 milliards de livres sterling pour la maintenance de ses Eurofighter Typhoon est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Italie et NASA signent pour un habitat sur la Lune",
-      "link": "https://armees.com/nasa-italie-strategie-geopolitique-artemis-chine/",
-      "pubDate": "2026-12-11T10:41:52.000Z",
-      "description": "Le 8 décembre 2026, la NASA et l'Italie ont signé un accord pour le développement d'un habitat lunaire. Ce partenariat renforce l'alliance transatlantique et prépare la compétition spatiale face à la Chine. L'Italie jouera un rôle clé dans la conception du module, tandis que la NASA continue de viser une installation permanente sur la Lune d'ici 2032.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "La British Army retient Anduril UK pour concevoir un drone censé accompagner ses hélicoptères AH-64E Apache",
@@ -204,20 +218,6 @@
       "pubDate": "2026-12-10T18:00:48.000Z",
       "description": "C'est peu dire si les moyens manquent pour adapter la défense opérationnelle du territoire (DOT) aux nouveaux défis sécuritaires. Équiper correctement l'un de ses deux piliers, la Gendarmerie nationale, exigerait à lui seul de trouver plusieurs centaines de millions d'euros avant la fin de la décennie.\nThe post Un sursaut budgétaire nécessaire pour la défense opérationnelle du territoire appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Berlin va se doter de satellites inspecteurs et d’armes spatiales dans le cadre d’un programme de «lancements réactifs»",
-      "link": "https://www.opex360.com/2026/12/10/berlin-va-se-doter-de-satellites-inspecteurs-et-darmes-spatiales-dans-le-cadre-dun-programme-de-lancements-reactifs/",
-      "pubDate": "2026-12-10T17:30:17.000Z",
-      "description": "Ayant observé des manœuvres «inamicales» effectuées par des engins «butineurs» près de ses satellites civils et militaires, la France a élaboré une stratégie spatiale de défense, laquelle a donné lieu à l’opération ARES [Action et résilience spatiale]. Celle-ci prévoit de doter le ministère des Armées, au travers du Commandement de l’Espace [CDE], d’une capacité de...\nCet article Berlin va se doter de satellites inspecteurs et d’armes spatiales dans le cadre d’un programme de «lancements réactifs» est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "La Marine nationale renforce la protection de ses derniers chasseurs de mines Tripartite contre les drones",
-      "link": "https://www.opex360.com/2026/12/10/la-marine-nationale-renforce-la-protection-de-ses-derniers-chasseurs-de-mines-tripartite-contre-les-drones/",
-      "pubDate": "2026-12-10T15:38:15.000Z",
-      "description": "Le 19 novembre, à l’issue de son ultime déploiement qui l’a mené au Moyen-Orient, le Chasseur de Mines Tripartite [CMT] Andromède a officiellement été retiré du service par la Marine nationale. Désormais, celle-ci ne compte plus que sept bâtiments de ce type, dont cinq sont basés à Brest, les deux autres étant affectés à Toulon....\nCet article La Marine nationale renforce la protection de ses derniers chasseurs de mines Tripartite contre les drones est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Emmanuel Macron dresse le bilan de son action en matière de défense et appelle à un « effort de transformation existentiel de nos armées »",
