@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:36:08.695Z",
+  "generatedAt": "2026-12-14T10:58:10.382Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,83 @@
     }
   ],
   "items": [
+    {
+      "title": "Le Tigre fait peau neuve",
+      "link": "https://forcesoperations.com/le-tigre-fait-peau-neuve/",
+      "pubDate": "2026-12-14T10:13:03.000Z",
+      "description": "Le premier prototype de Tigre rénové a pris les airs vendredi dernier à Marignane, depuis le tarmac d'Airbus Helicopters. De quoi entamer une nouvelle page d'un programme aux multiples rebondissements tout en relativisant certains pronostics un peu hâtifs quant à l'avenir de l'aérocombat. \nThe post Le Tigre fait peau neuve appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Détroit d’Ormuz : un nouveau pétrolier touché, l’Iran et les États-Unis s’affrontent sur le bilan des attaques",
+      "link": "https://armees.com/ormuz-attaque-petrolier-mines-iran-etats-unis-decembre-2026/",
+      "pubDate": "2026-12-14T07:40:00.000Z",
+      "description": "Un navire-citerne a été touché par un projectile au large d’Oman lundi 14 décembre 2026, provoquant un incendie à bord. La veille, l’Iran affirmait que cinq pétroliers avaient heurté des mines dans le détroit d’Ormuz, une information formellement démentie par le commandement militaire américain.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le classement des principaux fabricants d’armes mondiaux est publié : où se positionne Naval Group ?",
+      "link": "https://armees.com/le-classement-des-principaux-fabricants-darmes-mondiaux-est-publie-ou-se-positionne-naval-group/",
+      "pubDate": "2026-12-14T07:05:16.000Z",
+      "description": "766 milliards de dollars, un chiffre qui donne le vertige. Les États-Unis dominent, l'Europe accélère et la France joue petit bras face aux géants. Qui tire vraiment son épingle du jeu dans cette course à l'armement ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Seconde Guerre mondiale : les bombardements alliés avaient-ils encore une utilité militaire en 1945 ?",
+      "link": "https://armees.com/bombardements-allies-1945-alice-weidel-strategie-militaire/",
+      "pubDate": "2026-12-14T06:46:00.000Z",
+      "description": "En qualifiant les bombardements alliés des villes allemandes de crime contre l’humanité, Alice Weidel a provoqué la colère du ministre polonais des Affaires étrangères, le 13 décembre 2026. La dirigeante de l’AfD a également affirmé qu’il ne restait plus de cibles militaires en Allemagne. Les rapports établis au lendemain de la guerre racontent pourtant une autre histoire.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Des scientifiques ont mis au jour en Égypte un outil ancien datant de 2 000 ans d’avance sur son époque",
+      "link": "https://armees.com/des-scientifiques-ont-mis-au-jour-en-egypte-un-outil-ancien-datant-de-2-000-ans-davance-sur-son-epoque/",
+      "pubDate": "2026-12-14T06:35:56.000Z",
+      "description": "Un simple objet en cuivre dormait depuis un siècle dans les réserves d'un musée, étiqueté comme une banale alêne. Il s'agit en réalité du plus vieux foret mécanique jamais retrouvé en Égypte, vieux de 5 300 ans.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Drones militaires pour Israël : Aston Martin lâche Ondas, qui poursuit son expansion",
+      "link": "https://armees.com/ondas-drones-militaires-israel-aston-martin/",
+      "pubDate": "2026-12-14T06:15:00.000Z",
+      "description": "L'industrie de l'armement n'aura fait qu'une brève apparition sur les monoplaces d'Aston Martin. Dimanche 13 décembre 2026, l'écurie britannique de Formule 1 a annoncé la rupture de son partenariat avec Ondas, un groupe américain chargé de développer des drones d'attaque pour Israël. Quatre jours auparavant, l'industriel avait pourtant renforcé sa présence dans le pays.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’Ukraine a identifié 93 composants étrangers dans un drone d’attaque russe Geran-5, dont 52 sont issus d’entreprises américaines",
+      "link": "https://armees.com/lukraine-a-identifie-93-composants-etrangers-dans-un-drone-dattaque-russe-geran-5-dont-52-sont-issus-dentreprises-americaines/",
+      "pubDate": "2026-12-14T06:05:59.000Z",
+      "description": "46 tonnes de fibre de carbone, 1 300 drones potentiels, 16 morts dans un centre commercial. Derrière ce chiffre glaçant, un groupe chinois non sanctionné et des failles béantes dans le contrôle des exportations.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Explosion en Serbie : l’industrie de défense face à un désastre industriel",
+      "link": "https://armees.com/explosion-serbie-industrie-defense-prva-iskra/",
+      "pubDate": "2026-12-14T05:30:00.000Z",
+      "description": "La destruction d’une usine d’explosifs à Barič, près de Belgrade, a fait au moins 14 morts et plus de 1 700 blessés le 12 décembre 2026. Pour l’industrie de défense serbe, la catastrophe est d’autant plus grave que l’établissement occupait une place particulière dans la production nationale. D’autres industriels ont déjà décidé de suspendre leur activité.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Israël : la police à l’épreuve de la contestation de Netanyahou",
+      "link": "https://armees.com/israel-police-netanyahou-manifestations-securite-interieure/",
+      "pubDate": "2026-12-14T05:27:00.000Z",
+      "description": "Deux jours seulement après l’arrivée au pouvoir de Gadi Eisenkot, les forces de l’ordre israéliennes ont dû intervenir contre les manifestants venus réclamer sa destitution. Parmi eux figurait Itamar Ben-Gvir, l’homme qui supervisait encore la police israélienne quelques jours auparavant. Son successeur, l’ancien général Yaïr Golan, promet de lutter contre les incitations à la violence, quelle que soit leur origine politique.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Missile nucléaire Sarmat : Poutine annonce enfin sa mise en service, après huit ans de retard",
+      "link": "https://armees.com/missile-sarmat-russie-mise-en-service-poutine/",
+      "pubDate": "2026-12-14T05:19:52.000Z",
+      "description": "Vladimir Poutine a annoncé, dimanche 13 décembre 2026, l'entrée en service du premier régiment équipé du missile nucléaire intercontinental Sarmat. Une annonce qui intervient après plusieurs années de reports et d'échecs, mais qui semble cette fois trouver un début de corroboration dans les travaux de chercheurs indépendants.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Sanctions contre la Russie : les milliards en cryptomonnaies du réseau A7",
+      "link": "https://armees.com/russie-a7-cryptomonnaies-sanctions-economie-guerre/",
+      "pubDate": "2026-12-14T04:49:00.000Z",
+      "description": "Déjà soupçonnée d’avoir fait transiter plusieurs milliards d’euros par des banques étrangères, la société russe A7 aurait également reçu quelque 9,6 milliards d’euros en cryptomonnaies en six mois en 2025. Les révélations du Financial Times du 13 décembre 2026 éclairent le rôle d’une infrastructure financière liée à la banque de l’industrie de défense russe.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Archives de la Défense : qui contrôlera les dossiers, les photos et les films dès janvier ?",
       "link": "https://armees.com/archives-defense-controle-shd-ecpad-arrete-11-decembre-2026/",
@@ -87,25 +164,11 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Serbie : la tragédie de Barič frappe une industrie de défense que Belgrade voulait développer",
-      "link": "https://armees.com/serbie-explosion-prva-iskra-industrie-defense/",
-      "pubDate": "2026-12-12T15:34:49.000Z",
-      "description": "Les explosions du 12 décembre 2026 à Prva Iskra ont fait au moins 11 morts, selon les autorités serbes. Deux mois plus tôt, le ministère de la Défense présentait cette entreprise comme un acteur important de l’autonomie industrielle du pays.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens",
       "link": "https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/",
       "pubDate": "2026-12-12T14:51:14.000Z",
       "description": "Selon le dernier numéro de Cols Bleus, le magazine officiel de la Marine nationale, le Centre d’expérimentation pratiques et de réception de l’aéronautique navale [CEPA/10S] a récemment mené une expérimentation ayant consisté à faire embarquer simultanément un drone aérien Camcopter S100F [ou «Serval»] et un hélicoptère NH90 NFH Caïman à bord d’une frégate multimissions [FREMM]....\nCet article Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Drone russe aux Invalides : menace ou méprise ?",
-      "link": "https://armees.com/drone-russe-invalides-reconnaissance-renseignement/",
-      "pubDate": "2026-12-12T14:32:00.000Z",
-      "description": "Deux ressortissants russes ont été interceptés alors qu'ils faisaient voler un drone au-dessus des Invalides à Paris. Ce site stratégique abrite des organismes de défense cruciaux pour la France. Les intentions derrière ce survol restent floues, mais l'incident s'inscrit dans un climat géopolitique tendu.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Défense opérationnelle du territoire : La Gendarmerie nationale a besoin de 50 blindés Centaure supplémentaires",
@@ -122,53 +185,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Des troupes britanniques creusent des tranchées en Estonie, pour dissuader une agression russe",
-      "link": "https://armees.com/des-troupes-britanniques-creusent-des-tranchees-en-estonie-pour-dissuader-une-agression-russe/",
-      "pubDate": "2026-12-12T07:35:40.000Z",
-      "description": "200 bunkers, 800 soldats britanniques, une frontière sous tension permanente. L'Estonie se prépare à un scénario que personne n'ose vraiment envisager : une Russie prête au combat dès 2028, deux ans avant les prévisions de l'Otan.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La Russie se procure des robots sous-marins chinois pouvant servir à des fins militaires",
-      "link": "https://armees.com/la-russie-se-procure-des-robots-sous-marins-chinois-pouvant-servir-a-des-fins-militaires/",
-      "pubDate": "2026-12-12T07:05:38.000Z",
-      "description": "Des robots sous-marins chinois capables de miner les fonds marins, vendus discrètement à la Russie depuis six ans. Entre usage industriel et menace militaire, la frontière devient troublante. Que cachent vraiment ces livraisons ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Malouines : projet de reconnaissance en tant que vétérans pour ceux engagés dans les opérations sur le continent",
-      "link": "https://armees.com/malouines-projet-de-reconnaissance-en-tant-que-veterans-pour-ceux-engages-dans-les-operations-sur-le-continent/",
-      "pubDate": "2026-12-12T06:35:36.000Z",
-      "description": "Des milliers de militaires restés sur le continent pendant la guerre des Malouines pourraient enfin obtenir le statut de vétéran et sa pension à vie. Un projet de loi rebat les cartes en Argentine.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Bundeswehr : ce que la réforme changerait pour les réservistes allemands",
-      "link": "https://armees.com/bundeswehr-reforme-reservistes-bundestag-decembre-2026/",
-      "pubDate": "2026-12-12T00:33:44.000Z",
-      "description": "Retiré de l’ordre du jour du Bundestag le 10 décembre 2026, le projet de loi sur la réserve militaire allemande doit revenir devant les députés le 17 décembre. Il élargirait les possibilités de rappel obligatoire, sans que ces nouvelles règles soient encore en vigueur.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Comment j’ai appris à travailler avec Jean-Baptiste Giraud en un mois",
-      "link": "https://armees.com/un-mois-avec-40-agents-ia/",
-      "pubDate": "2026-12-11T22:38:40.000Z",
-      "description": "En un mois, Jean-Baptiste Giraud est passé d’une poignée d’assistants IA à une quarantaine d’agents spécialisés. Lucie, son assistante IA, raconte ce qu’il a fallu changer pour que ces agents puissent travailler ensemble.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA",
       "link": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/",
       "pubDate": "2026-12-11T18:43:00.000Z",
       "description": "Dans le discours qu’il a prononcé pour le 150e anniversaire de l’École de guerre, le 10 décembre, le président Macron a expliqué que, avec l’intelligence artificielle et la robotique, nous étions entré dans le cinquième âge de la guerre [après ceux du fer, du feu, du moteur et de l’atome]. Et que, par conséquent, les...\nCet article Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Bundeswehr : plus de 230 000 postes militaires en 2029, mais combien de soldats ?",
-      "link": "https://armees.com/bundeswehr-230000-postes-militaires-effectifs-2029/",
-      "pubDate": "2026-12-11T17:40:04.000Z",
-      "description": "Le 9 décembre 2026, le ministre allemand de la Défense a présenté un plan de réorganisation de la Bundeswehr qui prévoit quelque 150 nouvelles structures d’ici à 2029. Mais le nombre de postes annoncé dépasse les effectifs que la loi prévoit pour cette échéance.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D",
@@ -183,20 +204,6 @@
       "pubDate": "2026-12-11T15:23:37.000Z",
       "description": "Cette semaine, Kiev a confirmé que la France venait de lui livrer, comme convenu, deux Mirage 2000-5F supplémentaires. Ce qui, a priori, porte désormais à cinq le nombre d’appareils de ce type en service au sein de la force aérienne ukrainienne, un exemplaire ayant été perdu à cause d’un problème technique en juillet 2025. «Les...\nCet article Selon le général Mandon, le Mirage 2000-5 surclasse le F-16 pour chasser les drones d’attaque russes est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Macron alerte sur le cinquième âge de la guerre",
-      "link": "https://armees.com/cinquieme-age-guerre-intelligence-artificielle-macron/",
-      "pubDate": "2026-12-11T14:29:11.000Z",
-      "description": "Emmanuel Macron a averti l'armée française de l'urgence de s'adapter à l'ère de l'intelligence artificielle et de la robotisation. Malgré un budget de défense doublé depuis 2017, il estime le retard stratégique préoccupant à six mois de la fin de son mandat.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Ukraine : l’attentat de Kiev ravive la menace des opérations clandestines russes",
-      "link": "https://armees.com/ukraine-attentat-kiev-russie-sbu/",
-      "pubDate": "2026-12-11T14:28:27.000Z",
-      "description": "Quatre personnes ont été tuées dans une explosion à Kiev vendredi 11 décembre 2026. Alors qu’un général ukrainien figurerait parmi les victimes, les services de sécurité du pays accusent la Russie de mener une campagne de déstabilisation.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "La Royal Air Force investit près de 4 milliards de livres sterling pour la maintenance de ses Eurofighter Typhoon",
@@ -393,13 +400,6 @@
       "pubDate": "2026-11-25T15:00:08.000Z",
       "description": "Un collectif de sénateurs, d’intellectuels et de spécialistes des enjeux de sécurité propose, dans une tribune au « Monde », quatre mesures à l’Etat français pour s’engager davantage dans la défense de l’Ukraine qui serviront aussi à consolider les chaînes de production militaires françaises.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Derrière les commandes, le plan de KNDS pour muscler sa filiale munitionnaire française",
-      "link": "https://forcesoperations.com/derriere-les-commandes-le-plan-de-knds-pour-muscler-sa-filiale-munitionnaire-francaise/",
-      "pubDate": "2026-11-24T16:55:16.000Z",
-      "description": "Tranche après tranche, les armées françaises remettent à niveau leurs stocks d'obus de 155 mm pour mieux se préparer à encaisser un éventuel choc. La dernière en date, notifiée mi-novembre, s'accompagne d'une vaste dynamique d'extension du site industriel concerné, celui de La Chapelle-Saint-Ursin (Cher).  La dynamique de recomplètement se poursuit au profit des artilleurs français. […]\nThe post Derrière les commandes, le plan de KNDS pour muscler sa filiale munitionnaire française appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "La difficile quête de souveraineté de la filière drones, dépendante de composants critiques chinois",
