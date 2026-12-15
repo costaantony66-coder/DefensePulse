@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:58:10.382Z",
+  "generatedAt": "2026-12-15T08:21:00.340Z",
   "sources": [
     {
       "key": "opex",
@@ -24,11 +24,123 @@
   ],
   "items": [
     {
+      "title": "Le gouvernement a limogé le chef de l’armée de l’air après l’incident diplomatique avec le Chili lié au détroit de Magellan argentin",
+      "link": "https://armees.com/le-gouvernement-a-limoge-le-chef-de-larmee-de-lair-apres-lincident-diplomatique-avec-le-chili-lie-au-detroit-de-magellan-argentin/",
+      "pubDate": "2026-12-15T07:05:34.000Z",
+      "description": "Un commandant limogé quatre mois après une phrase de trop sur un détroit frontalier. Qui est son remplaçant et quel dossier explosif l'attend désormais ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Près de 80 % des jeunes Allemands refusent de faire leur service militaire",
+      "link": "https://armees.com/pres-de-80-des-jeunes-allemands-refusent-de-faire-leur-service-militaire/",
+      "pubDate": "2026-12-15T06:35:25.000Z",
+      "description": "78% des jeunes Allemands refusent catégoriquement de servir dans la Bundeswehr, note zéro sur dix. Pourtant, le ministre Pistorius y voit un succès. Comment expliquer ce paradoxe alors que les besoins vont exploser dès 2028 ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En 1982, lors de la guerre des Malouines, une famille a coopéré avec les services secrets britanniques : 44 ans après, la Royal Navy lui a offert un drapeau",
+      "link": "https://armees.com/en-1982-lors-de-la-guerre-des-malouines-une-famille-a-coopere-avec-les-services-secrets-britanniques-44-ans-apres-la-royal-navy-lui-a-offert-un-drapeau/",
+      "pubDate": "2026-12-15T06:05:17.000Z",
+      "description": "Un drapeau, une famille, un secret de guerre vieux de 40 ans. Comment les Pole-Evans ont transmis des renseignements vitaux aux Britanniques pendant le conflit des Malouines ? L'histoire méconnue refait surface.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : CNews sanctionnée pour son traitement du discours russe",
+      "link": "https://armees.com/cnews-arcom-ukraine-discours-russe-sanction/",
+      "pubDate": "2026-12-15T05:05:00.000Z",
+      "description": "L'Arcom a infligé une amende de 400 000 euros à CNews pour sept émissions consacrées à la guerre en Ukraine. Le régulateur estime que la chaîne a insuffisamment mis en perspective des analyses rejoignant les positions officielles de Moscou.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Léo Péria-Peigné : « Si le Royaume-Uni dispose de forces armées affaiblies, l’ensemble du bilan défensif européen est fragilisé »",
+      "link": "https://www.lemonde.fr/international/article/2026/12/15/leo-peria-peigne-si-le-royaume-uni-dispose-de-forces-armees-affaiblies-l-ensemble-du-bilan-defensif-europeen-est-fragilise_6821776_3210.html",
+      "pubDate": "2026-12-15T05:00:19.000Z",
+      "description": "Dans un entretien au « Monde », le chercheur à l’Institut français des relations internationales souligne les fragilités des forces armées britanniques et les risques qui en découlent pour la défense du Vieux Continent.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "La CNIL et Viginum publient huit réflexes contre les manipulations en ligne",
+      "link": "https://armees.com/cnil-viginum-conseils-manipulations-en-ligne-14-decembre-2026/",
+      "pubDate": "2026-12-15T03:41:58.000Z",
+      "description": "L’affiche publiée le 14 décembre s’adresse aux internautes. Elle explique comment remonter à l’origine d’une publication, replacer une image dans son contexte et signaler un contenu frauduleux ou illicite.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX",
+      "link": "https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/",
+      "pubDate": "2026-12-14T18:24:32.000Z",
+      "description": "Selon des documents budgétaires récemment publiés par le gouvernement suédois, la France devrait acquérir jusqu’à vingt vedettes rapides CV90 dans le cadre d’une procédure de gré à gré. Ce qui signifie que ces embarcations seront commandées à Saab par l’Administration suédoise du matériel de défense [FMV] avant d’être ensuite remises à la Direction générale de...\nCet article Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur",
+      "link": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
+      "pubDate": "2026-12-14T17:42:11.000Z",
+      "description": "Deux menaces se sont généralisées lors de la guerre en Ukraine : les drones FPV [FPV, à pilotage immersif], désormais résilients au brouillage électronique, et les drones d’attaque de type Shahed, dont les performances sans cesse améliorées compliquent leur interception. Pour parer la première menace, l’Agence de l’innovation de défense [AID] a lancé l’appel à...\nCet article Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "En route vers la Grèce, un avion espion américain a dû faire demi-tour alors qu’il approchait la base navale de l’Île-Longue",
+      "link": "https://www.opex360.com/2026/12/14/en-route-vers-la-grece-un-avion-espion-americain-a-du-faire-demi-tour-alors-quil-approchait-la-base-navale-de-lile-longue/",
+      "pubDate": "2026-12-14T15:37:32.000Z",
+      "description": "Le 12 décembre, l’un des dix-sept avions de renseignement électronique RC-135W Rivet Joint de la 55e Escadre de l’US Air Force a décollé de la base aérienne d’Offut [Nebraska] pour rejoindre celle de Pease, dans le New Hampshire [côte est des États-Unis]. Base qu’il a quittée un peu plus tard, pour mettre le cap vers...\nCet article En route vers la Grèce, un avion espion américain a dû faire demi-tour alors qu’il approchait la base navale de l’Île-Longue est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Cyberattaques contre les supermarchés : l’UE sanctionne une unité iranienne et trois responsables",
+      "link": "https://armees.com/cyberattaques-supermarches-sanctions-ue-iran-2026-2748/",
+      "pubDate": "2026-12-14T14:50:49.000Z",
+      "description": "Les mesures adoptées le 14 décembre prévoient un gel des avoirs et, pour les trois personnes visées, une interdiction d’entrer dans l’Union européenne ou d’y transiter. La France avait attribué les attaques en novembre.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Russie frappe quatre cargos en mer Noire",
+      "link": "https://armees.com/mer-noire-russie-frappes-navires-decembre/",
+      "pubDate": "2026-12-14T13:44:31.000Z",
+      "description": "Le ministère russe de la Défense a annoncé avoir frappé quatre cargos et un remorqueur près d'Odessa, affirmant qu'ils transportaient du matériel militaire ukrainien. Ces attaques s'inscrivent dans une stratégie de guerre d'usure en mer Noire, malgré l'absence de confirmation indépendante.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaques : la NASA et des organismes stratégiques américains visés par des pirates assistés par l’IA",
+      "link": "https://armees.com/cyberattaques-nasa-organismes-strategiques-americains-intelligence-artificielle/",
+      "pubDate": "2026-12-14T13:42:58.000Z",
+      "description": "La NASA, le département américain de l’Énergie et des dizaines d’autres organismes publics figurent parmi les victimes d’une vague de cyberattaques révélée le 14 décembre 2026. L’intelligence artificielle accélère les intrusions et réduit le temps de réaction des États.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’armée de Terre va généraliser les unités de drones de contact au sein des régiments de cavalerie et d’infanterie",
+      "link": "https://www.opex360.com/2026/12/14/larmee-de-terre-va-generaliser-les-unites-de-drones-de-contact-au-sein-des-regiments-de-cavalerie-et-dinfanterie/",
+      "pubDate": "2026-12-14T12:12:50.000Z",
+      "description": "L’expression «l’homme dans la boucle», utilisée pour décrire un modèle de fonctionnement dans lequel un être humain garde le contrôle décisionnel sur un système d’arme autonome pour les actions critiques [validation d’une cible avant un tir, par exemple], va-t-elle devenir désuète au regard des progrès fulgurants de l’intelligence artificielle [IA] ? Lors du discours qu’il...\nCet article L’armée de Terre va généraliser les unités de drones de contact au sein des régiments de cavalerie et d’infanterie est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
       "title": "Le Tigre fait peau neuve",
       "link": "https://forcesoperations.com/le-tigre-fait-peau-neuve/",
       "pubDate": "2026-12-14T10:13:03.000Z",
       "description": "Le premier prototype de Tigre rénové a pris les airs vendredi dernier à Marignane, depuis le tarmac d'Airbus Helicopters. De quoi entamer une nouvelle page d'un programme aux multiples rebondissements tout en relativisant certains pronostics un peu hâtifs quant à l'avenir de l'aérocombat. \nThe post Le Tigre fait peau neuve appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
+    },
+    {
+      "title": "Informatique quantique : la Défense française mise désormais sur trois entreprises pour 2032",
+      "link": "https://armees.com/proqcima-informatique-quantique-defense-france-2032/",
+      "pubDate": "2026-12-14T10:12:27.000Z",
+      "description": "La Direction générale de l’armement a annoncé, le 11 décembre 2026, la sélection d’Alice & Bob, de Quandela et de Quobly pour la deuxième phase du programme PROQCIMA. L’objectif est de disposer de deux prototypes d’ordinateurs quantiques de conception française tolérants aux fautes à l’horizon 2032.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaque russe : Londres accuse le FSB d’avoir ciblé ses infrastructures énergétiques",
+      "link": "https://armees.com/cyberattaque-russe-royaume-uni-fsb-otan/",
+      "pubDate": "2026-12-14T10:10:00.000Z",
+      "description": "Le Royaume-Uni a annoncé, lundi 14 décembre 2026, des sanctions contre une unité du renseignement russe accusée d'avoir mené une cyberattaque contre son secteur énergétique en juin. Une opération qui intervient dans un contexte de multiplication des menaces hybrides contre les pays de l'OTAN.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Nouvel An 2027 : les préfets renforcent les restrictions face aux tirs de mortiers d’artifice",
+      "link": "https://armees.com/nouvel-an-2027-interdictions-mortiers-artifice-forces-ordre/",
+      "pubDate": "2026-12-14T09:16:01.000Z",
+      "description": "Alors que l’interdiction nationale de certains articles pyrotechniques a expiré le 12 décembre 2026, plusieurs préfets ont adopté des restrictions couvrant les fêtes de fin d’année. Pour les policiers et les gendarmes, la lutte contre le détournement des mortiers d’artifice s’appuie désormais aussi sur un arsenal pénal renforcé.",
+      "sourceKey": "armees_com"
     },
     {
       "title": "Détroit d’Ormuz : un nouveau pétrolier touché, l’Iran et les États-Unis s’affrontent sur le bilan des attaques",
@@ -66,55 +178,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "L’Ukraine a identifié 93 composants étrangers dans un drone d’attaque russe Geran-5, dont 52 sont issus d’entreprises américaines",
-      "link": "https://armees.com/lukraine-a-identifie-93-composants-etrangers-dans-un-drone-dattaque-russe-geran-5-dont-52-sont-issus-dentreprises-americaines/",
-      "pubDate": "2026-12-14T06:05:59.000Z",
-      "description": "46 tonnes de fibre de carbone, 1 300 drones potentiels, 16 morts dans un centre commercial. Derrière ce chiffre glaçant, un groupe chinois non sanctionné et des failles béantes dans le contrôle des exportations.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Explosion en Serbie : l’industrie de défense face à un désastre industriel",
-      "link": "https://armees.com/explosion-serbie-industrie-defense-prva-iskra/",
-      "pubDate": "2026-12-14T05:30:00.000Z",
-      "description": "La destruction d’une usine d’explosifs à Barič, près de Belgrade, a fait au moins 14 morts et plus de 1 700 blessés le 12 décembre 2026. Pour l’industrie de défense serbe, la catastrophe est d’autant plus grave que l’établissement occupait une place particulière dans la production nationale. D’autres industriels ont déjà décidé de suspendre leur activité.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Israël : la police à l’épreuve de la contestation de Netanyahou",
-      "link": "https://armees.com/israel-police-netanyahou-manifestations-securite-interieure/",
-      "pubDate": "2026-12-14T05:27:00.000Z",
-      "description": "Deux jours seulement après l’arrivée au pouvoir de Gadi Eisenkot, les forces de l’ordre israéliennes ont dû intervenir contre les manifestants venus réclamer sa destitution. Parmi eux figurait Itamar Ben-Gvir, l’homme qui supervisait encore la police israélienne quelques jours auparavant. Son successeur, l’ancien général Yaïr Golan, promet de lutter contre les incitations à la violence, quelle que soit leur origine politique.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Missile nucléaire Sarmat : Poutine annonce enfin sa mise en service, après huit ans de retard",
-      "link": "https://armees.com/missile-sarmat-russie-mise-en-service-poutine/",
-      "pubDate": "2026-12-14T05:19:52.000Z",
-      "description": "Vladimir Poutine a annoncé, dimanche 13 décembre 2026, l'entrée en service du premier régiment équipé du missile nucléaire intercontinental Sarmat. Une annonce qui intervient après plusieurs années de reports et d'échecs, mais qui semble cette fois trouver un début de corroboration dans les travaux de chercheurs indépendants.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Sanctions contre la Russie : les milliards en cryptomonnaies du réseau A7",
-      "link": "https://armees.com/russie-a7-cryptomonnaies-sanctions-economie-guerre/",
-      "pubDate": "2026-12-14T04:49:00.000Z",
-      "description": "Déjà soupçonnée d’avoir fait transiter plusieurs milliards d’euros par des banques étrangères, la société russe A7 aurait également reçu quelque 9,6 milliards d’euros en cryptomonnaies en six mois en 2025. Les révélations du Financial Times du 13 décembre 2026 éclairent le rôle d’une infrastructure financière liée à la banque de l’industrie de défense russe.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Archives de la Défense : qui contrôlera les dossiers, les photos et les films dès janvier ?",
-      "link": "https://armees.com/archives-defense-controle-shd-ecpad-arrete-11-decembre-2026/",
-      "pubDate": "2026-12-13T22:44:44.000Z",
-      "description": "À compter du 1er janvier 2027, le Service historique de la Défense et l’ECPAD exerceront le contrôle des archives dans leurs domaines respectifs, sous la responsabilité de la nouvelle délégation au monde combattant.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Harkis et conjoints survivants, les nouveaux montants des allocations viagères sont publiés",
-      "link": "https://armees.com/harkis-allocations-revalorisation-octobre-2026-arretes-11-decembre/",
-      "pubDate": "2026-12-13T13:49:10.000Z",
-      "description": "Deux arrêtés publiés le 13 décembre fixent les nouveaux barèmes annuels avec effet au 1er octobre 2026. La rente versée seule et l’allocation destinée à certains conjoints survivants atteignent chacune 9 662 euros.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception",
       "link": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/",
       "pubDate": "2026-12-13T12:33:31.000Z",
@@ -129,39 +192,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Opérationnels depuis plus de 20 ans, le Royaume-Uni engage 4,6 milliards d’euros avec BAE Systems pour l’entretien de ses avions de chasse Typhoon durant une décennie",
-      "link": "https://armees.com/operationnels-depuis-plus-de-20-ans-le-royaume-uni-engage-46-milliards-deuros-avec-bae-systems-pour-lentretien-de-ses-avions-de-chasse-typhoon-durant-une-decennie/",
-      "pubDate": "2026-12-13T07:05:05.000Z",
-      "description": "3,85 milliards de livres, 1 200 emplois préservés, IA et impression 3D : le nouveau contrat Typhoon bat tous les records du précédent accord. Son secret ? Des économies qui ont dépassé 38 % des prévisions.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La Chine confirme un accord pour renforcer ses relations militaires avec la Grande-Bretagne",
-      "link": "https://armees.com/la-chine-confirme-un-accord-pour-renforcer-ses-relations-militaires-avec-la-grande-bretagne/",
-      "pubDate": "2026-12-13T06:35:28.000Z",
-      "description": "Londres parle de simple routine, Pékin évoque un accord d'élargissement militaire. Même rencontre, deux versions radicalement opposées. Que cache vraiment ce dialogue, trois semaines avant la visite surprise de Li Qiang à Londres ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Des ouvriers du bâtiment mettent au jour un navire médiéval de 24,5 mètres enterré sous une rue fréquentée depuis 650 ans",
-      "link": "https://armees.com/des-ouvriers-du-batiment-mettent-au-jour-un-navire-medieval-de-245-metres-enterre-sous-une-rue-frequentee-depuis-650-ans/",
-      "pubDate": "2026-12-13T06:05:34.000Z",
-      "description": "Sous une rue de Tallinn dormait un navire du XIVe siècle, sa boussole intacte et 300 objets figés par le temps. Chaussures usées, flèches, carcasses de rats : un naufrage figé dans ses moindres détails vous attend.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
       "link": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
       "pubDate": "2026-12-13T05:00:16.000Z",
       "description": "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérieure à ce qui est observé dans la guerre terrestre.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Anciens combattants, une nouvelle délégation au ministère des Armées dès janvier",
-      "link": "https://armees.com/delegation-monde-combattant-memoire-culture-2026/",
-      "pubDate": "2026-12-13T04:47:30.000Z",
-      "description": "Le 1er janvier 2027, une délégation remplacera la direction de la mémoire, de la culture et des archives. Elle coordonnera notamment la politique de reconnaissance et de réparation et participera au pilotage de l’Office national des combattants et des victimes de guerre.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens",
@@ -189,34 +224,6 @@
       "link": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/",
       "pubDate": "2026-12-11T18:43:00.000Z",
       "description": "Dans le discours qu’il a prononcé pour le 150e anniversaire de l’École de guerre, le 10 décembre, le président Macron a expliqué que, avec l’intelligence artificielle et la robotique, nous étions entré dans le cinquième âge de la guerre [après ceux du fer, du feu, du moteur et de l’atome]. Et que, par conséquent, les...\nCet article Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D",
-      "link": "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
-      "pubDate": "2026-12-11T17:21:11.000Z",
-      "description": "Le 9 décembre, le ministère des Armées a annoncé qu’un Mirage 2000D RMV de l’Escadron de chasse et d’expérimentation 1/30 Côte d’Argent venait d’effectuer «le premier test en vol d’un logiciel IA, spécialisé dans la construction de trajectoires optimisées dans des espaces aériens défendus». Et cela afin de préparer le projet HypAIRion qui, mené par...\nCet article DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Selon le général Mandon, le Mirage 2000-5 surclasse le F-16 pour chasser les drones d’attaque russes",
-      "link": "https://www.opex360.com/2026/12/11/selon-le-general-mandon-le-mirage-2000-5-surclasse-le-f-16-pour-chasser-les-drones-dattaque-russes/",
-      "pubDate": "2026-12-11T15:23:37.000Z",
-      "description": "Cette semaine, Kiev a confirmé que la France venait de lui livrer, comme convenu, deux Mirage 2000-5F supplémentaires. Ce qui, a priori, porte désormais à cinq le nombre d’appareils de ce type en service au sein de la force aérienne ukrainienne, un exemplaire ayant été perdu à cause d’un problème technique en juillet 2025. «Les...\nCet article Selon le général Mandon, le Mirage 2000-5 surclasse le F-16 pour chasser les drones d’attaque russes est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "La Royal Air Force investit près de 4 milliards de livres sterling pour la maintenance de ses Eurofighter Typhoon",
-      "link": "https://www.opex360.com/2026/12/11/la-royal-air-force-investit-pres-de-4-milliards-de-livres-sterling-pour-la-maintenance-de-ses-eurofighter-typhoon/",
-      "pubDate": "2026-12-11T12:08:26.000Z",
-      "description": "Après le retrait des appareils les plus anciens, ceux de la tranche dite T1, la Royal Air Force aligne actuellement 111 avions de combat Eurofighter Typhoon. Constituant l’épine dorsale de son aviation de combat, ces derniers sont intensivement sollicités, avec un total de plus de 20 000 heures de vol effectuées au cours des exercices...\nCet article La Royal Air Force investit près de 4 milliards de livres sterling pour la maintenance de ses Eurofighter Typhoon est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "La British Army retient Anduril UK pour concevoir un drone censé accompagner ses hélicoptères AH-64E Apache",
-      "link": "https://www.opex360.com/2026/12/10/la-british-army-retient-anduril-uk-pour-concevoir-un-drone-cense-accompagner-ses-helicopteres-ah-64e-apache/",
-      "pubDate": "2026-12-10T18:33:52.000Z",
-      "description": "Considérant que l’hélicoptère de reconnaissance et d’attaque n’a pas encore dit son dernier mot malgré la généralisation des drones aériens sur le champ de bataille, l’Aviation légère de l’armée de Terre [ALAT] a élaboré une feuille de route pour développer le concept de «dronisation de l’aérocombat». La première étape, qui a déjà fait l’objet d’expérimentations,...\nCet article La British Army retient Anduril UK pour concevoir un drone censé accompagner ses hélicoptères AH-64E Apache est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/economie/article/2026/11/24/la-difficile-quete-de-souverainete-de-la-filiere-drones-dependante-de-composants-critiques-chinois_6814731_3234.html",
       "pubDate": "2026-11-24T09:30:05.000Z",
       "description": "Moteurs, batteries, hélices… De nombreux appareils, y compris destinés à des usages militaires, ne peuvent pas voler sans ces pièces produites en Chine. Les industriels cherchent à développer une filière européenne pour viser l’indépendance.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "A Genève, la communauté internationale échoue à interdire les robots tueurs",
-      "link": "https://www.lemonde.fr/international/article/2026/11/21/a-geneve-la-communaute-internationale-echoue-a-interdire-les-robots-tueurs_6814012_3210.html",
-      "pubDate": "2026-11-21T12:36:49.000Z",
-      "description": "Alors que la menace des systèmes d’armes létales autonomes, désormais assistées par l’intelligence artificielle, se fait chaque jour plus précise dans les zones de combat, la Russie, les Etats-Unis et Israël se sont opposés à l’ouverture de négociations pour un traité international sur ce type d’armes.",
       "sourceKey": "geo"
     }
   ]
