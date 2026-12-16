@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:21:00.340Z",
+  "generatedAt": "2026-12-16T03:55:00.842Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,104 @@
     }
   ],
   "items": [
+    {
+      "title": "Aide européenne à la défense : où vont les 95 millions d’euros annoncés par l’UE ?",
+      "link": "https://armees.com/facilite-europeenne-paix-95-millions-ghana-montenegro-bosnie/",
+      "pubDate": "2026-12-16T02:49:30.000Z",
+      "description": "Le Conseil de l’Union européenne a annoncé le 15 décembre trois aides distinctes : 40 millions d’euros pour le Ghana, 33 pour le Monténégro et 22 pour la Bosnie-Herzégovine. Elles financent des équipements et des services non létaux.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France",
+      "link": "https://www.opex360.com/2026/12/15/le-soutien-logistique-du-drone-europeen-euromale-fait-lobjet-dun-consensus-entre-les-pays-clients-dont-la-france/",
+      "pubDate": "2026-12-15T18:43:33.000Z",
+      "description": "Dévoilée en avril, la Loi de programmation militaire [LPM] 2024-30 actualisée a confirmé la décision de la France de se retirer du programme de drone MALE [Moyenne Altitude Longue Endurance] européen «EuroDrone lancé il y a maintenant plus de dix ans. Et de justifier cette décision en expliquant que cet appareil, qui n’a toujours effectué...\nCet article Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "David Lisnard veut des commandes pluriannuelles pour l’industrie de défense",
+      "link": "https://armees.com/david-lisnard-defense-antimissile-commandes-pluriannuelles/",
+      "pubDate": "2026-12-15T18:17:58.000Z",
+      "description": "Dans L’Express le 15 décembre 2026, David Lisnard défend des commandes pluriannuelles aux industriels et fixe la défense antimissile parmi ses priorités.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Quatre pays européens commandent des missiles intercepteurs Patriot GEM-T via une agence de l’Otan",
+      "link": "https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/",
+      "pubDate": "2026-12-15T17:40:51.000Z",
+      "description": "Fin 2022, MBDA Deutschland et le groupe américain RTX finalisèrent une «feuille de route» pour localiser la production des missiles intercepteurs GEM-T [guidance enhanced missile] destinés au marché européen à Schrobenhausen, en Bavière. Pour cela, les deux industriels comptaient s’appuyer COMLOG, la coentreprise qu’ils avaient créée en 1987 afin d’assurer le maintien en condition opérationnelle...\nCet article Quatre pays européens commandent des missiles intercepteurs Patriot GEM-T via une agence de l’Otan est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Un rapport parlementaire s’interroge sur l’utilité des deux porte-avions de la Royal Navy",
+      "link": "https://www.opex360.com/2026/12/15/un-rapport-parlementaire-sinterroge-sur-lutilite-des-deux-porte-avions-de-la-royal-navy/",
+      "pubDate": "2026-12-15T16:35:27.000Z",
+      "description": "Pendant des années, le Royaume-Uni a fait figure de «bon élève» au sein de l’Otan car le niveau de ses dépenses militaires se situait au-delà des 2 % du PIB. Mais les apparences sont souvent trompeuses car les forces britanniques ne sont actuellement pas en mesure de soutenir un engagement majeur. Et il n’y a...\nCet article Un rapport parlementaire s’interroge sur l’utilité des deux porte-avions de la Royal Navy est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Guerre en Ukraine : six jours de trêve annoncés, mais la paix reste loin",
+      "link": "https://armees.com/ukraine-russie-trois-cessez-le-feu-noel-2026/",
+      "pubDate": "2026-12-15T14:25:00.000Z",
+      "description": "Moscou a accepté, lundi 14 décembre 2026, une nouvelle suspension des hostilités en Ukraine à l’occasion de Noël. Trois cessez-le-feu de 48 heures sont désormais prévus entre la fin décembre et le début janvier. Reste à s’entendre sur leurs modalités militaires.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaques : le FBI et la police française frappent le réseau Akira",
+      "link": "https://armees.com/cyberattaques-akira-fbi-france-operation-dystopia/",
+      "pubDate": "2026-12-15T14:20:00.000Z",
+      "description": "Accusé d'avoir mené des milliers de cyberattaques à travers le monde, le groupe cybercriminel Akira vient de subir un important revers. Une opération internationale, à laquelle la France a participé, a permis de neutraliser plusieurs centaines de serveurs et de noms de domaine.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Russie et l’Ukraine concluent un cessez-le-feu pour Noël et la fin d’année",
+      "link": "https://armees.com/cessez-feu-noel-russie-ukraine-9-jours-combats/",
+      "pubDate": "2026-12-15T13:05:47.000Z",
+      "description": "La Russie et l'Ukraine échangent 3 404 prisonniers au Bélarus, marquant le plus grand échange de leur conflit. Ce geste s'accompagne de cessez-le-feu prévus pour les fêtes, testant leur capacité à respecter des engagements sans précédent.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’Arabie saoudite va entamer des négociations avec Lockheed Martin pour acquérir 48 chasseurs-bombardiers F-35A",
+      "link": "https://www.opex360.com/2026/12/15/larabie-saoudite-va-entamer-des-negociations-avec-lockheed-martin-pour-acquerir-48-chasseurs-bombardiers-f-35a/",
+      "pubDate": "2026-12-15T11:47:36.000Z",
+      "description": "Le 14 décembre, le président américain, Donald Trump, a confirmé que la Turquie était en bonne voie pour réintégrer le programme F-35, dont elle avait été exclue en 2019 pour avoir acquis, malgré son appartenance à l’Otan, quatre systèmes de défense aérienne S400 auprès de la Russie. «Ils [les Turcs] devaient se débarrasser des S-400…...\nCet article L’Arabie saoudite va entamer des négociations avec Lockheed Martin pour acquérir 48 chasseurs-bombardiers F-35A est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "L’armée de Terre déjà à pied d’oeuvre sur le drone AR3 EVO",
+      "link": "https://forcesoperations.com/larmee-de-terre-deja-a-pied-doeuvre-sur-le-drone-ar3-evo/",
+      "pubDate": "2026-12-15T11:21:59.000Z",
+      "description": "À peine commandé, le drone tactique AR3 EVO a déjà rejoint les rangs de l'armée de Terre pour y servir à la formation des premiers équipages, apprenait-on à l'occasion de la célébration de la Sainte Barbe. \nThe post L’armée de Terre déjà à pied d’oeuvre sur le drone AR3 EVO appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Une surveillante tuée à Fleury-Mérogis, au cœur du domaine pénitentiaire",
+      "link": "https://armees.com/fleury-merogis-surveillante-tuee-logement-fonction-prison/",
+      "pubDate": "2026-12-15T09:50:00.000Z",
+      "description": "Une fonctionnaire de l’administration pénitentiaire a été retrouvée morte dans son logement de fonction à Fleury-Mérogis. Sur ce vaste domaine de l’Essonne, les personnels et leurs familles vivent à proximité des bâtiments de détention, une particularité prévue dès la conception de la prison.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Ukraine et en Russie, le nombre de civils tués bat des records",
+      "link": "https://armees.com/drones-bombardements-russie-ukraine-civils-2026/",
+      "pubDate": "2026-12-15T08:53:35.000Z",
+      "description": "La guerre en Ukraine entre dans une nouvelle phase inquiétante : entre juin et novembre 2026, le nombre de civils tués ou blessés a augmenté de 76%, atteignant des niveaux record avec 2 087 morts et 12 400 blessés. Les drones de nouvelle génération et les bombardements massifs se sont intensifiés, ciblant les infrastructures civiles essentielles.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Munitions : après la catastrophe en Serbie, la Pologne peut-elle répondre aux besoins européens ?",
+      "link": "https://armees.com/munitions-europe-pologne-serbie-nitro-chem/",
+      "pubDate": "2026-12-15T07:53:01.000Z",
+      "description": "La destruction de l’usine serbe Prva Iskra place le groupe polonais Nitro-Chem au cœur des préoccupations européennes. Mais le champion industriel polonais a déjà signé d’importants contrats à l’exportation, notamment avec les États-Unis.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Sanctions contre la Russie : l’UE cible les réseaux d’influence, pas seulement l’économie",
+      "link": "https://armees.com/sanctions-russie-reseaux-influence-ue-14-decembre-2026/",
+      "pubDate": "2026-12-15T07:39:39.000Z",
+      "description": "Le 14 décembre 2026, l’Union européenne a sanctionné huit personnes et trois organisations pour des activités qu’elle attribue à la politique de déstabilisation russe. Ce dispositif vise notamment les moyens de financement des acteurs désignés.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Le gouvernement a limogé le chef de l’armée de l’air après l’incident diplomatique avec le Chili lié au détroit de Magellan argentin",
       "link": "https://armees.com/le-gouvernement-a-limoge-le-chef-de-larmee-de-lair-apres-lincident-diplomatique-avec-le-chili-lie-au-detroit-de-magellan-argentin/",
@@ -52,10 +150,10 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Léo Péria-Peigné : « Si le Royaume-Uni dispose de forces armées affaiblies, l’ensemble du bilan défensif européen est fragilisé »",
+      "title": "Léo Péria-Peigné, chercheur à l’IFRI : « Si le Royaume-Uni dispose de forces armées affaiblies, l’ensemble du bilan défensif européen est fragilisé »",
       "link": "https://www.lemonde.fr/international/article/2026/12/15/leo-peria-peigne-si-le-royaume-uni-dispose-de-forces-armees-affaiblies-l-ensemble-du-bilan-defensif-europeen-est-fragilise_6821776_3210.html",
       "pubDate": "2026-12-15T05:00:19.000Z",
-      "description": "Dans un entretien au « Monde », le chercheur à l’Institut français des relations internationales souligne les fragilités des forces armées britanniques et les risques qui en découlent pour la défense du Vieux Continent.",
+      "description": "Dans un entretien au « Monde », le chercheur à l’Institut français des relations internationales souligne les fragilités des forces armées britanniques et les risques qui en découlent pour la défense de l’Europe.",
       "sourceKey": "geo"
     },
     {
@@ -101,13 +199,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Cyberattaques : la NASA et des organismes stratégiques américains visés par des pirates assistés par l’IA",
-      "link": "https://armees.com/cyberattaques-nasa-organismes-strategiques-americains-intelligence-artificielle/",
-      "pubDate": "2026-12-14T13:42:58.000Z",
-      "description": "La NASA, le département américain de l’Énergie et des dizaines d’autres organismes publics figurent parmi les victimes d’une vague de cyberattaques révélée le 14 décembre 2026. L’intelligence artificielle accélère les intrusions et réduit le temps de réaction des États.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "L’armée de Terre va généraliser les unités de drones de contact au sein des régiments de cavalerie et d’infanterie",
       "link": "https://www.opex360.com/2026/12/14/larmee-de-terre-va-generaliser-les-unites-de-drones-de-contact-au-sein-des-regiments-de-cavalerie-et-dinfanterie/",
       "pubDate": "2026-12-14T12:12:50.000Z",
@@ -120,62 +211,6 @@
       "pubDate": "2026-12-14T10:13:03.000Z",
       "description": "Le premier prototype de Tigre rénové a pris les airs vendredi dernier à Marignane, depuis le tarmac d'Airbus Helicopters. De quoi entamer une nouvelle page d'un programme aux multiples rebondissements tout en relativisant certains pronostics un peu hâtifs quant à l'avenir de l'aérocombat. \nThe post Le Tigre fait peau neuve appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Informatique quantique : la Défense française mise désormais sur trois entreprises pour 2032",
-      "link": "https://armees.com/proqcima-informatique-quantique-defense-france-2032/",
-      "pubDate": "2026-12-14T10:12:27.000Z",
-      "description": "La Direction générale de l’armement a annoncé, le 11 décembre 2026, la sélection d’Alice & Bob, de Quandela et de Quobly pour la deuxième phase du programme PROQCIMA. L’objectif est de disposer de deux prototypes d’ordinateurs quantiques de conception française tolérants aux fautes à l’horizon 2032.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaque russe : Londres accuse le FSB d’avoir ciblé ses infrastructures énergétiques",
-      "link": "https://armees.com/cyberattaque-russe-royaume-uni-fsb-otan/",
-      "pubDate": "2026-12-14T10:10:00.000Z",
-      "description": "Le Royaume-Uni a annoncé, lundi 14 décembre 2026, des sanctions contre une unité du renseignement russe accusée d'avoir mené une cyberattaque contre son secteur énergétique en juin. Une opération qui intervient dans un contexte de multiplication des menaces hybrides contre les pays de l'OTAN.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Nouvel An 2027 : les préfets renforcent les restrictions face aux tirs de mortiers d’artifice",
-      "link": "https://armees.com/nouvel-an-2027-interdictions-mortiers-artifice-forces-ordre/",
-      "pubDate": "2026-12-14T09:16:01.000Z",
-      "description": "Alors que l’interdiction nationale de certains articles pyrotechniques a expiré le 12 décembre 2026, plusieurs préfets ont adopté des restrictions couvrant les fêtes de fin d’année. Pour les policiers et les gendarmes, la lutte contre le détournement des mortiers d’artifice s’appuie désormais aussi sur un arsenal pénal renforcé.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Détroit d’Ormuz : un nouveau pétrolier touché, l’Iran et les États-Unis s’affrontent sur le bilan des attaques",
-      "link": "https://armees.com/ormuz-attaque-petrolier-mines-iran-etats-unis-decembre-2026/",
-      "pubDate": "2026-12-14T07:40:00.000Z",
-      "description": "Un navire-citerne a été touché par un projectile au large d’Oman lundi 14 décembre 2026, provoquant un incendie à bord. La veille, l’Iran affirmait que cinq pétroliers avaient heurté des mines dans le détroit d’Ormuz, une information formellement démentie par le commandement militaire américain.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le classement des principaux fabricants d’armes mondiaux est publié : où se positionne Naval Group ?",
-      "link": "https://armees.com/le-classement-des-principaux-fabricants-darmes-mondiaux-est-publie-ou-se-positionne-naval-group/",
-      "pubDate": "2026-12-14T07:05:16.000Z",
-      "description": "766 milliards de dollars, un chiffre qui donne le vertige. Les États-Unis dominent, l'Europe accélère et la France joue petit bras face aux géants. Qui tire vraiment son épingle du jeu dans cette course à l'armement ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Seconde Guerre mondiale : les bombardements alliés avaient-ils encore une utilité militaire en 1945 ?",
-      "link": "https://armees.com/bombardements-allies-1945-alice-weidel-strategie-militaire/",
-      "pubDate": "2026-12-14T06:46:00.000Z",
-      "description": "En qualifiant les bombardements alliés des villes allemandes de crime contre l’humanité, Alice Weidel a provoqué la colère du ministre polonais des Affaires étrangères, le 13 décembre 2026. La dirigeante de l’AfD a également affirmé qu’il ne restait plus de cibles militaires en Allemagne. Les rapports établis au lendemain de la guerre racontent pourtant une autre histoire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Des scientifiques ont mis au jour en Égypte un outil ancien datant de 2 000 ans d’avance sur son époque",
-      "link": "https://armees.com/des-scientifiques-ont-mis-au-jour-en-egypte-un-outil-ancien-datant-de-2-000-ans-davance-sur-son-epoque/",
-      "pubDate": "2026-12-14T06:35:56.000Z",
-      "description": "Un simple objet en cuivre dormait depuis un siècle dans les réserves d'un musée, étiqueté comme une banale alêne. Il s'agit en réalité du plus vieux foret mécanique jamais retrouvé en Égypte, vieux de 5 300 ans.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Drones militaires pour Israël : Aston Martin lâche Ondas, qui poursuit son expansion",
-      "link": "https://armees.com/ondas-drones-militaires-israel-aston-martin/",
-      "pubDate": "2026-12-14T06:15:00.000Z",
-      "description": "L'industrie de l'armement n'aura fait qu'une brève apparition sur les monoplaces d'Aston Martin. Dimanche 13 décembre 2026, l'écurie britannique de Formule 1 a annoncé la rupture de son partenariat avec Ondas, un groupe américain chargé de développer des drones d'attaque pour Israël. Quatre jours auparavant, l'industriel avait pourtant renforcé sa présence dans le pays.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception",
@@ -197,34 +232,6 @@
       "pubDate": "2026-12-13T05:00:16.000Z",
       "description": "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérieure à ce qui est observé dans la guerre terrestre.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens",
-      "link": "https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/",
-      "pubDate": "2026-12-12T14:51:14.000Z",
-      "description": "Selon le dernier numéro de Cols Bleus, le magazine officiel de la Marine nationale, le Centre d’expérimentation pratiques et de réception de l’aéronautique navale [CEPA/10S] a récemment mené une expérimentation ayant consisté à faire embarquer simultanément un drone aérien Camcopter S100F [ou «Serval»] et un hélicoptère NH90 NFH Caïman à bord d’une frégate multimissions [FREMM]....\nCet article Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Défense opérationnelle du territoire : La Gendarmerie nationale a besoin de 50 blindés Centaure supplémentaires",
-      "link": "https://www.opex360.com/2026/12/12/defense-operationnelle-du-territoire-la-gendarmerie-nationale-a-besoin-de-50-blindes-centaure-supplementaires/",
-      "pubDate": "2026-12-12T12:11:40.000Z",
-      "description": "Comme le rappelle régulièrement le général Hubert Bonneau, son directeur, la Gendarmerie nationale, force militaire, aura évidemment un rôle à tenir dans la Défense opérationnelle du territoire [DOT], laquelle pourrait être activée dans le cas d’un engagement majeur des forces françaises sur le flanc oriental de l’Europe. «Si nous avons un engagement majeur à l’Est,...\nCet article Défense opérationnelle du territoire : La Gendarmerie nationale a besoin de 50 blindés Centaure supplémentaires est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Venant d’effectuer son premier vol, l’hélicoptère Tigre rénové ne sera pas opérationnel au sein de l’ALAT avant 2034",
-      "link": "https://www.opex360.com/2026/12/12/venant-deffectuer-son-premier-vol-lhelicoptere-tigre-renove-ne-sera-pas-operationnel-au-sein-de-lalat-avant-2034/",
-      "pubDate": "2026-12-12T11:08:45.000Z",
-      "description": "Malgré les tergiversations de l’Allemagne qui finira par faire faux bond quelques mois plus tard, le contrat portant sur la rénovation à mi-vie [RMV ou standard 3] de l’hélicoptère de reconnaissance et d’attaque EC665 Tigre fut notifié à Airbus Helicopters par l’Organisation conjointe de coopération en matière d’armement [OCCAr] au nom de la France et...\nCet article Venant d’effectuer son premier vol, l’hélicoptère Tigre rénové ne sera pas opérationnel au sein de l’ALAT avant 2034 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA",
-      "link": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/",
-      "pubDate": "2026-12-11T18:43:00.000Z",
-      "description": "Dans le discours qu’il a prononcé pour le 150e anniversaire de l’École de guerre, le 10 décembre, le président Macron a expliqué que, avec l’intelligence artificielle et la robotique, nous étions entré dans le cinquième âge de la guerre [après ceux du fer, du feu, du moteur et de l’atome]. Et que, par conséquent, les...\nCet article Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Un sursaut budgétaire nécessaire pour la défense opérationnelle du territoire",
@@ -386,13 +393,6 @@
       "pubDate": "2026-11-26T17:35:04.000Z",
       "description": "Le 30 octobre, sur la base d’Adazi, en Lettonie, a été organisée une simulation grandeur nature de défense du territoire de l’Alliance atlantique, intégralement coordonnée par l’intelligence artificielle du système américain Palantir. L’exercice a eu lieu dans le contexte d’une lutte impitoyable entre industriels de l’armement, licornes de l’intelligence artificielle et états-majors pour faire face à des changements majeurs sur le plan de la souveraineté et de la conduite de la guerre en Europe.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Un missile balistique « manoeuvrant » et « à coût raisonnable » dans le viseur de la DGA",
-      "link": "https://forcesoperations.com/un-missile-balistique-manoeuvrant-et-a-cout-raisonnable-dans-le-viseur-de-la-dga/",
-      "pubDate": "2026-11-26T10:51:29.000Z",
-      "description": "Une tête manoeuvrante, une ouverture aux partenariats et le tout à coût raisonnable. Quelques grandes lignes de force se font jour sur le missile balistique terrestre envisagé par les armées françaises, un programme pour lequel des études préliminaires doivent aboutir l'an prochain. \nThe post Un missile balistique « manoeuvrant » et « à coût raisonnable » dans le viseur de la DGA appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "L’armée américaine fait exploser des tonnes de matériel militaire vieillissant et toxique ; des habitants appelés à évacuer face aux risques de pollution",
