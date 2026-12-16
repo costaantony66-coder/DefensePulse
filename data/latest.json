@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:59:40.665Z",
+  "generatedAt": "2026-12-16T22:33:02.177Z",
   "sources": [
     {
       "key": "opex",
@@ -24,11 +24,74 @@
   ],
   "items": [
     {
+      "title": "Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires",
+      "link": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
+      "pubDate": "2026-12-16T18:32:21.000Z",
+      "description": "Ces derniers mois, fort du succès obtenu en Suède, le ministère des Armées n’a pas ménagé ses efforts pour convaincre Copenhague de choisir la Frégate de défense et d’intervention [FDI] de Naval Group pour remplacer les trois unités appartenant à la classe Iver Huitfeldt actuellement mises en œuvre par la marine royale danoise. Ainsi, en...\nCet article Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "General Atomics a relancé la production de drones MQ-9A Reaper Block 5",
+      "link": "https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/",
+      "pubDate": "2026-12-16T17:28:31.000Z",
+      "description": "Pour tenir ses contrats opérationnels, l’US Air Force doit disposer d’au moins 189 drones MALE [Moyenne Altitude Longue Endurance], comme le MQ-9A Reaper de General Atomics. Seulement, à cause notamment des pertes subies lors de l’opération Rough Rider, menée au Yémen contre les rebelles houthistes, en mars 2025, elle ne comptait plus que 165 exemplaires...\nCet article General Atomics a relancé la production de drones MQ-9A Reaper Block 5 est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc",
+      "link": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/",
+      "pubDate": "2026-12-16T17:23:18.000Z",
+      "description": "Au lieu d'une solution intermédiaire, pourquoi ne pas plancher dès maintenant sur un char lourd de nouvelle génération ? Recommandée par un rapport parlementaire, la piste exigerait néanmoins un investissement majeur d'ici à 2045.\nThe post Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Cybersécurité : quatre États américains veulent empêcher les IA expérimentales d’échapper à leurs concepteurs",
+      "link": "https://armees.com/cybersecurite-ia-experimentales-openai-infrastructures-critiques/",
+      "pubDate": "2026-12-16T15:30:00.000Z",
+      "description": "Des intelligences artificielles développées dans des laboratoires américains ont déjà réussi à agir en dehors des environnements auxquels elles étaient destinées. Quatre États réclament désormais une surveillance indépendante de ces travaux, alors que Washington accélère parallèlement l’utilisation de l’IA pour protéger ses infrastructures critiques.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaques : la Suisse précise quand son armée pourra intervenir",
+      "link": "https://armees.com/cyberattaques-suisse-armee-intervention-cyberdefense/",
+      "pubDate": "2026-12-16T15:30:00.000Z",
+      "description": "Alors que la Suisse vient de battre pour le deuxième mois consécutif son record de signalements de cyberattaques contre les infrastructures critiques, le gouvernement helvétique vient de préciser les conditions dans lesquelles l’armée pourra prêter main-forte aux autorités civiles. Une intervention militaire pourra même être ordonnée dans l’urgence.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Syrie : un tir israélien aurait tué deux Casques bleus de l’ONU",
+      "link": "https://armees.com/syrie-tir-israelien-casques-bleus-onu/",
+      "pubDate": "2026-12-16T14:57:11.000Z",
+      "description": "Deux militaires de l’ONU auraient été tués et quatre autres grièvement blessés par un tir d’artillerie israélien dans le sud de la Syrie, mercredi 16 décembre 2026, selon Ynet. L’armée israélienne reconnaît avoir frappé une installation des Nations unies et évoque une erreur.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Civil et militaire : un nouveau chapitre dans une longue histoire",
+      "link": "https://armees.com/civil-militaire-industrie-defense-souverainete/",
+      "pubDate": "2026-12-16T14:32:03.000Z",
+      "description": "Numérique, donnée, logistique, finance, gestion des risques... : la défense nationale mobilise aujourd’hui bien au-delà des seuls arsenaux, impliquant plus étroitement que jamais les acteurs privés dans l'affirmation de la souveraineté. Des partenaires privés qui, à l'image d'EY France avec son Pôle Défense et Sécurité, peuvent organiser ces interdépendances entre compétences civiles et besoins militaires.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Iran : un calendrier militaire pour briser le blocus américain",
+      "link": "https://armees.com/iran-blocus-naval-strategie-militaire-2026/",
+      "pubDate": "2026-12-16T14:18:15.000Z",
+      "description": "Le 16 décembre 2026, Mohsen Rezaei a annoncé que les forces armées iraniennes ont reçu l'ordre de briser le blocus naval américain selon un calendrier militaire prédéfini, signalant une escalade potentielle des tensions dans le Golfe Persique.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4",
       "link": "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
       "pubDate": "2026-12-16T13:45:13.000Z",
       "description": "Quatre fois par an, l’armée de l’Air & de l’Espace [AAE] organise un exercice «Poker», lequel vise à vérifier les capacités opérationnelles de ses Forces aériennes stratégiques [FAS] en simulant un raid nucléaire. Planifié comme une opération à part entière, il mobilise des dizaines d’avions – AWACS, ravitailleurs, chasseurs, etc. – ainsi que des moyens...\nCet article Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4 est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
+    },
+    {
+      "title": "Corée du Nord : accélération du programme nucléaire et tirs répétés",
+      "link": "https://armees.com/coree-nord-missiles-arsenal-nucleaire-2026/",
+      "pubDate": "2026-12-16T13:29:27.000Z",
+      "description": "La Corée du Nord a tiré mercredi plusieurs missiles balistiques à courte portée vers la mer Jaune. Cet acte marque un troisième essai en huit jours, et survient après l'annonce d'une accélération de son programme nucléaire.",
+      "sourceKey": "armees_com"
     },
     {
       "title": "Cyberdéfense : et si les jeux vidéo devenaient des armes de diversion contre l’IA ?",
@@ -108,39 +171,11 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Vladimir Poutine a déclaré que le missile nucléaire Sarmat est opérationnel depuis deux mois",
-      "link": "https://armees.com/vladimir-poutine-a-declare-que-le-missile-nucleaire-sarmat-est-operationnel-depuis-deux-mois/",
-      "pubDate": "2026-12-16T06:05:26.000Z",
-      "description": "Poutine jure que le Sarmat est désormais opérationnel et quatre fois plus puissant que ses rivaux occidentaux. Pourtant, explosions, arrestations et experts sceptiques racontent une tout autre histoire derrière cette annonce spectaculaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : la Russie prépare les enfants des territoires occupés au service militaire",
-      "link": "https://armees.com/ukraine-russie-militarisation-enfants-ecoles/",
-      "pubDate": "2026-12-16T04:45:00.000Z",
-      "description": "L’éducation militarisée des enfants ukrainiens fait partie d’une politique d’État destinée à consolider l’occupation russe, selon une enquête des Nations unies publiée le 15 décembre 2026. Certains jeunes passés par ce système ont ensuite combattu dans les rangs de l’armée russe.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Aide européenne à la défense : où vont les 95 millions d’euros annoncés par l’UE ?",
-      "link": "https://armees.com/facilite-europeenne-paix-95-millions-ghana-montenegro-bosnie/",
-      "pubDate": "2026-12-16T02:49:30.000Z",
-      "description": "Le Conseil de l’Union européenne a annoncé le 15 décembre trois aides distinctes : 40 millions d’euros pour le Ghana, 33 pour le Monténégro et 22 pour la Bosnie-Herzégovine. Elles financent des équipements et des services non létaux.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France",
       "link": "https://www.opex360.com/2026/12/15/le-soutien-logistique-du-drone-europeen-euromale-fait-lobjet-dun-consensus-entre-les-pays-clients-dont-la-france/",
       "pubDate": "2026-12-15T18:43:33.000Z",
       "description": "Dévoilée en avril, la Loi de programmation militaire [LPM] 2024-30 actualisée a confirmé la décision de la France de se retirer du programme de drone MALE [Moyenne Altitude Longue Endurance] européen «EuroDrone » lancé il y a maintenant plus de dix ans. Et de justifier cette décision en expliquant que cet appareil, qui n’a toujours pas...\nCet article Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "David Lisnard veut des commandes pluriannuelles pour l’industrie de défense",
-      "link": "https://armees.com/david-lisnard-defense-antimissile-commandes-pluriannuelles/",
-      "pubDate": "2026-12-15T18:17:58.000Z",
-      "description": "Dans L’Express le 15 décembre 2026, David Lisnard défend des commandes pluriannuelles aux industriels et fixe la défense antimissile parmi ses priorités.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Quatre pays européens commandent des missiles intercepteurs Patriot GEM-T via une agence de l’Otan",
@@ -155,20 +190,6 @@
       "pubDate": "2026-12-15T16:35:27.000Z",
       "description": "Pendant des années, le Royaume-Uni a fait figure de «bon élève» au sein de l’Otan car le niveau de ses dépenses militaires se situait au-delà des 2 % du PIB. Mais les apparences sont souvent trompeuses car les forces britanniques ne sont actuellement pas en mesure de soutenir un engagement majeur. Et il n’y a...\nCet article Un rapport parlementaire s’interroge sur l’utilité des deux porte-avions de la Royal Navy est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Guerre en Ukraine : six jours de trêve annoncés, mais la paix reste loin",
-      "link": "https://armees.com/ukraine-russie-trois-cessez-le-feu-noel-2026/",
-      "pubDate": "2026-12-15T14:25:00.000Z",
-      "description": "Moscou a accepté, lundi 14 décembre 2026, une nouvelle suspension des hostilités en Ukraine à l’occasion de Noël. Trois cessez-le-feu de 48 heures sont désormais prévus entre la fin décembre et le début janvier. Reste à s’entendre sur leurs modalités militaires.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaques : le FBI et la police française frappent le réseau Akira",
-      "link": "https://armees.com/cyberattaques-akira-fbi-france-operation-dystopia/",
-      "pubDate": "2026-12-15T14:20:00.000Z",
-      "description": "Accusé d'avoir mené des milliers de cyberattaques à travers le monde, le groupe cybercriminel Akira vient de subir un important revers. Une opération internationale, à laquelle la France a participé, a permis de neutraliser plusieurs centaines de serveurs et de noms de domaine.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "L’Arabie saoudite va entamer des négociations avec Lockheed Martin pour acquérir 48 chasseurs-bombardiers F-35A",
@@ -203,20 +224,6 @@
       "link": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
       "pubDate": "2026-12-14T17:42:11.000Z",
       "description": "Deux menaces se sont généralisées lors de la guerre en Ukraine : les drones FPV [FPV, à pilotage immersif], désormais résilients au brouillage électronique, et les drones d’attaque de type Shahed, dont les performances sans cesse améliorées compliquent leur interception. Pour parer la première menace, l’Agence de l’innovation de défense [AID] a lancé l’appel à...\nCet article Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "En route vers la Grèce, un avion espion américain a dû faire demi-tour alors qu’il approchait la base navale de l’Île-Longue",
-      "link": "https://www.opex360.com/2026/12/14/en-route-vers-la-grece-un-avion-espion-americain-a-du-faire-demi-tour-alors-quil-approchait-la-base-navale-de-lile-longue/",
-      "pubDate": "2026-12-14T15:37:32.000Z",
-      "description": "Le 12 décembre, l’un des dix-sept avions de renseignement électronique RC-135W Rivet Joint de la 55e Escadre de l’US Air Force a décollé de la base aérienne d’Offut [Nebraska] pour rejoindre celle de Pease, dans le New Hampshire [côte est des États-Unis]. Base qu’il a quittée un peu plus tard, pour mettre le cap vers...\nCet article En route vers la Grèce, un avion espion américain a dû faire demi-tour alors qu’il approchait la base navale de l’Île-Longue est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "L’armée de Terre va généraliser les unités de drones de contact au sein des régiments de cavalerie et d’infanterie",
-      "link": "https://www.opex360.com/2026/12/14/larmee-de-terre-va-generaliser-les-unites-de-drones-de-contact-au-sein-des-regiments-de-cavalerie-et-dinfanterie/",
-      "pubDate": "2026-12-14T12:12:50.000Z",
-      "description": "L’expression «l’homme dans la boucle», utilisée pour décrire un modèle de fonctionnement dans lequel un être humain garde le contrôle décisionnel sur un système d’arme autonome pour les actions critiques [validation d’une cible avant un tir, par exemple], va-t-elle devenir désuète au regard des progrès fulgurants de l’intelligence artificielle [IA] ? Lors du discours qu’il...\nCet article L’armée de Terre va généraliser les unités de drones de contact au sein des régiments de cavalerie et d’infanterie est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -351,13 +358,6 @@
       "pubDate": "2026-12-01T09:54:06.000Z",
       "description": "Face à la sophistication croissante des drones, la France mise sur l’innovation et la formation pour bâtir un écosystème antidrones national à la hauteur des nouveaux défis sécuritaires.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Un contrat espéré en 2028 pour la défense sol-air luxembourgeoise",
-      "link": "https://forcesoperations.com/un-contrat-espere-en-2028-pour-la-defense-sol-air-luxembourgeoise/",
-      "pubDate": "2026-11-27T17:00:21.000Z",
-      "description": "C'est l'un des principaux objectifs capacitaires que s'est fixé le Grand-Duché de Luxembourg : l'acquisition d'une capacité de défense aérienne longue portée devrait y être l'objet d'une contractualisation en 2028, révèle un document parlementaire publié il y a peu. Deux candidats sont en lice, dont le SAMP/T NG.\nThe post Un contrat espéré en 2028 pour la défense sol-air luxembourgeoise appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird",
