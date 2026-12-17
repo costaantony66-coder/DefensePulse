@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:13:10.541Z",
+  "generatedAt": "2026-12-17T23:39:38.576Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
+      "link": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html",
+      "pubDate": "2026-12-17T21:06:38.000Z",
+      "description": "Le chef d’état-major cubain, Roberto Legra Sotolongo, a fait état, devant le Parlement de l’île, d’« un niveau accru d’activités de reconnaissance de toutes sortes contre Cuba » par les Etats-Unis depuis février 2026, en particulier à l’aide de drones et d’avions espions.",
+      "sourceKey": "geo"
+    },
     {
       "title": "Le futur système européen de défense aérienne s’appuiera sur le missile hypersonique AQUILA de MBDA",
       "link": "https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/",
@@ -68,7 +75,7 @@
     {
       "title": "Avec « Poker », un exercice de raid nucléaire avec l’Allemagne, la France poursuit pas à pas la construction de sa « dissuasion avancée » avec ses partenaires européens",
       "link": "https://www.lemonde.fr/international/article/2026/12/17/avec-poker-un-exercice-de-raid-nucleaire-avec-l-allemagne-la-france-poursuit-pas-a-pas-la-construction-de-sa-dissuasion-avancee-avec-ses-partenaires-europeens_6822550_3210.html",
-      "pubDate": "2026-12-17T14:00:10.000Z",
+      "pubDate": "2026-12-17T14:00:09.000Z",
       "description": "Des représentants militaires de l’Allemagne ont pour la première fois assisté à la simulation d’un raid nucléaire des forces aériennes stratégiques françaises, mardi. A ce jour, 10 pays européens ont souhaité participer au projet présenté par Emmanuel Macron en mars.",
       "sourceKey": "geo"
     },
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/international/article/2026/11/25/l-armee-americaine-fait-exploser-des-tonnes-de-materiel-militaire-vieillissant-et-toxique_6815143_3210.html",
       "pubDate": "2026-11-25T16:37:30.000Z",
       "description": "Donald Trump avait tenté de repousser l’explosion en raison du tollé suscité, mais elle a bien eu lieu, malgré les risques d’exposition au plomb.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "« La défense de l’Ukraine et le réarmement de la France ne sont pas deux causes rivales : c’est un même défi industriel et financier »",
-      "link": "https://www.lemonde.fr/idees/article/2026/11/25/la-defense-de-l-ukraine-et-le-rearmement-de-la-france-ne-sont-pas-deux-causes-rivales-c-est-un-meme-defi-industriel-et-financier_6815119_3232.html",
-      "pubDate": "2026-11-25T15:00:08.000Z",
-      "description": "Un collectif de sénateurs, d’intellectuels et de spécialistes des enjeux de sécurité propose, dans une tribune au « Monde », quatre mesures à l’Etat français pour s’engager davantage dans la défense de l’Ukraine qui serviront aussi à consolider les chaînes de production militaires françaises.",
       "sourceKey": "geo"
     }
   ]
