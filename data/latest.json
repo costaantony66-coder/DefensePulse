@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:45:14.275Z",
+  "generatedAt": "2026-12-17T09:07:53.608Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,55 @@
     }
   ],
   "items": [
+    {
+      "title": "En Ukraine, les robots humanoïdes soutenus par Trump font déjà peur aux armées",
+      "link": "https://armees.com/en-ukraine-les-robots-humanoides-soutenus-par-trump-font-deja-peur-aux-armees/",
+      "pubDate": "2026-12-17T07:05:30.000Z",
+      "description": "Sans visage, insensible aux radiations, capable de semer une terreur viscérale chez l'ennemi : le robot humanoïde Phantom MK-1 teste déjà le front ukrainien. Et Foundation en prévoit 500 000 exemplaires.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "AI-Hulud : une nouvelle menace pour la sécurité des logiciels de défense",
+      "link": "https://armees.com/ai-hulud-cybersecurite-logiciels-defense/",
+      "pubDate": "2026-12-17T06:43:00.000Z",
+      "description": "Des cybercriminels sont parvenus à compromettre plusieurs centaines de dépôts informatiques en piégeant les fichiers utilisés par les assistants de programmation. Cette nouvelle méthode d’intrusion soulève des questions pour les armées et les industriels de la défense, qui investissent dans l’intelligence artificielle.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi l’Union européenne a-t-elle interdit l’accès à son espace aérien aux B-1B américains, une décision surprenante d’un pays allié de l’OTAN",
+      "link": "https://armees.com/pourquoi-lunion-europeenne-a-t-elle-interdit-lacces-a-son-espace-aerien-aux-b-1b-americains-une-decision-surprenante-dun-pays-allie-de-lotan/",
+      "pubDate": "2026-12-17T06:35:32.000Z",
+      "description": "Tous les bombardiers B-1 américains quittent discrètement le Royaume-Uni après une libération de suspects qui a visiblement agacé Washington. Entre tensions diplomatiques et soupçons liés à l'Iran, voici ce qui se cache derrière ce retrait surprise.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "États-Unis : la loi de défense rejetée, que risquent de perdre les militaires américains ?",
+      "link": "https://armees.com/etats-unis-loi-defense-2027-solde-primes-militaires/",
+      "pubDate": "2026-12-17T06:30:00.000Z",
+      "description": "La Chambre des représentants a rejeté le projet de loi de défense des États-Unis le 16 décembre 2026. Si le texte n'est pas adopté à temps, certaines primes des militaires pourraient perdre leur base légale fin décembre. Les hausses de solde, en revanche, relèvent aussi d'une décision présidentielle déjà annoncée.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Tout dérape : ces 2 080 missiles immobilisent la flotte nucléaire américaine",
+      "link": "https://armees.com/tout-derape-ces-2-080-missiles-immobilisent-la-flotte-nucleaire-americaine/",
+      "pubDate": "2026-12-17T06:05:04.000Z",
+      "description": "L'US Navy perd 2 080 cellules de lancement avec le retrait de ses sous-marins SSGN. Trois Virginia et demi seraient nécessaires pour remplacer un seul bâtiment. La parade existe-t-elle vraiment ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le successeur du Leclerc risque de vieillir avant même d’entrer en service",
+      "link": "https://armees.com/char-leclerc-remplacement-capint-rapport-assemblee/",
+      "pubDate": "2026-12-17T05:38:56.000Z",
+      "description": "La France a prévu un char de transition pour prendre le relais du Leclerc avant l’arrivée de son remplaçant définitif. Un rapport parlementaire du 16 décembre 2026 conteste ce choix : l’armée de Terre pourrait se retrouver, dix ans plus tard, à devoir de nouveau remplacer ses chars.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaque : le Royaume-Uni se prépare à une paralysie de ses banques",
+      "link": "https://armees.com/cyberattaque-banques-royaume-uni-intelligence-artificielle-defense/",
+      "pubDate": "2026-12-17T05:12:00.000Z",
+      "description": "Le Premier ministre britannique redoute qu'une cyberattaque utilisant l'intelligence artificielle puisse empêcher les clients des banques d'accéder à leur argent. Un scénario que les autorités financières britanniques prennent suffisamment au sérieux pour préparer des exercices de crise à l'échelle du secteur.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires",
       "link": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
@@ -119,55 +168,6 @@
       "link": "https://armees.com/guerre-ukraine-recrutement-militaire-russe-intelligence-artificielle/",
       "pubDate": "2026-12-16T07:30:00.000Z",
       "description": "Un emploi de plombier, de chauffeur ou de technicien, un salaire de 2 500 dollars par mois et une prime de 15 000 dollars à la signature. Voilà ce que proposait une entreprise russe à des candidats étrangers. Sauf que, selon une enquête dévoilée le 15 décembre 2026 par Anthropic, OpenAI et Meta, c’est sur le front ukrainien que ces derniers devaient finalement se retrouver.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les craintes d’une troisième guerre mondiale s’intensifient alors que le MoD invite les vétérans de plus de 70 ans à ‘se préparer à la guerre’",
-      "link": "https://armees.com/les-craintes-dune-troisieme-guerre-mondiale-sintensifient-alors-que-le-mod-invite-les-veterans-de-plus-de-70-ans-a-se-preparer-a-la-guerre/",
-      "pubDate": "2026-12-16T07:05:00.000Z",
-      "description": "À 76 ans, un député britannique reçoit une lettre du ministère de la Défense lui demandant de se porter volontaire pour la guerre. Sa réponse, cinglante et hilarante, fait déjà le tour du Parlement.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Immobilier militaire : les Armées fusionnent deux services et veulent externaliser davantage",
-      "link": "https://armees.com/immobilier-militaire-armees-creation-d2id-externalisation/",
-      "pubDate": "2026-12-16T06:53:00.000Z",
-      "description": "Le ministère des Armées s'apprête à revoir en profondeur la manière dont il gère son patrimoine immobilier. Officialisée au Journal officiel du 16 décembre 2026, la création de la Direction de l'immobilier et de l'infrastructure de défense (D2ID) s'accompagnera d'une redistribution des effectifs et d'un recours accru aux prestataires extérieurs. Une perspective qui suscite déjà quelques inquiétudes chez les militaires.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Intelligence artificielle militaire : au G20, la crainte de perdre le contrôle humain",
-      "link": "https://armees.com/g20-intelligence-artificielle-militaire-controle-humain/",
-      "pubDate": "2026-12-16T06:50:00.000Z",
-      "description": "Alors que Donald Trump s'oppose à une réglementation mondiale de l'intelligence artificielle, la Première ministre italienne Giorgia Meloni a appelé, le 15 décembre 2026, à des engagements vérifiables concernant les applications les plus dangereuses de cette technologie. Les usages militaires figurent parmi ses préoccupations.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Iran : General Atomics mise 600 millions de dollars sur le retour du drone Reaper",
-      "link": "https://armees.com/guerre-iran-drone-reaper-general-atomics-production/",
-      "pubDate": "2026-12-16T06:44:00.000Z",
-      "description": "Après avoir fermé sa chaîne de production en 2025, General Atomics fait marche arrière. Les dizaines de drones américains perdus dans la guerre en Iran poussent l’industriel à relancer la fabrication du MQ-9A Reaper. Une décision à 600 millions de dollars, prise avant même que le Pentagone ne passe commande.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : « Il faudrait être fou pour ne pas ressentir la peur »… Alan est Français et combat la Russie",
-      "link": "https://armees.com/guerre-en-ukraine-il-faudrait-etre-fou-pour-ne-pas-ressentir-la-peur-alan-est-francais-et-combat-la-russie/",
-      "pubDate": "2026-12-16T06:35:00.000Z",
-      "description": "Un ex-militaire français perd sa jambe sur un drone piégé en Ukraine, mais révèle une guerre où les blindés n'approchent plus à 30 km du front. Son témoignage glace le sang.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Ukraine : Zelensky prêt à partir, mais à condition que la paix soit garantie",
-      "link": "https://armees.com/zelensky-garanties-securite-ukraine-otan-paix/",
-      "pubDate": "2026-12-16T06:26:00.000Z",
-      "description": "Le président ukrainien envisage de quitter ses fonctions si la Russie arrête la guerre et si Kyiv obtient des garanties de sécurité. Dans son entretien du 15 décembre 2026, il affirme aussi préférer l'adhésion à l'OTAN aux formules de protection qui exigeraient de l'Ukraine d'entretenir une armée plus nombreuse.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Nucléaire : Kim Jong-un veut accélérer le programme de la Corée du Nord",
-      "link": "https://armees.com/coree-nord-kim-jong-un-strategie-nucleaire-japon-usa/",
-      "pubDate": "2026-12-16T06:20:00.000Z",
-      "description": "La Corée du Nord entend revoir sa stratégie de dissuasion nucléaire face aux menaces qu’elle affirme subir de la part des États-Unis, de la Corée du Sud et du Japon. Kim Jong-un a lui-même fixé de nouveaux objectifs pour les prochaines années, à quelques jours d’une réunion décisive du Parti des travailleurs.",
       "sourceKey": "armees_com"
     },
     {
