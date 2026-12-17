@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:07:53.608Z",
+  "generatedAt": "2026-12-17T15:50:33.953Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,83 @@
     }
   ],
   "items": [
+    {
+      "title": "Le ministère des Armées a commandé le développement et la production d’une nouvelle version du missile de croisière SCALP",
+      "link": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/",
+      "pubDate": "2026-12-17T15:16:14.000Z",
+      "description": "Confiée à MBDA en 2017, la rénovation à mi-vie des missiles de croisière air-sol SCALP [Système de croisière autonome à longue portée] devait permettre d’attendre la mise en service de son successeur, à savoir le Stratus RS, développé dans le cadre d’une coopération franco-britannique. Selon le Projet annuel de performances du programme 146 «Équipement des...\nCet article Le ministère des Armées a commandé le développement et la production d’une nouvelle version du missile de croisière SCALP est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "La mobilité légère sous le sapin de l’armée de Terre",
+      "link": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/",
+      "pubDate": "2026-12-17T14:50:16.000Z",
+      "description": "Un nouveau marché est sur les rails dans les rangs de l'armée de Terre pour doter ses unités d'un éventail de véhicules tout-terrain, dont certains chenillés.  Véhicule légers tactiques, véhicules blindés pour la sécurité et la protection rapprochée, quads, buggys et autres « side by side vehicles » (SSV) : une dizaine de plateformes différentes sont dans […]\nThe post La mobilité légère sous le sapin de l’armée de Terre appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Si un fournisseur coupe l’accès à son IA, que reste-t-il aux armées ?",
+      "link": "https://armees.com/ia-defense-souverainete-armees-mistral-anthropic/",
+      "pubDate": "2026-12-17T14:40:00.000Z",
+      "description": "Alors que Jack Clark anticipe une accélération des progrès de l’IA en 2027, le cofondateur d’Anthropic reconnaît l’intérêt stratégique des modèles que les États peuvent exploiter eux-mêmes. La France a placé la maîtrise de ses dépendances au cœur de ses achats d’IA de défense.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Et si l’avenir de la sécurité intérieure se dessinait en mer ?",
+      "link": "https://armees.com/securite-interieure-drones-navals/",
+      "pubDate": "2026-12-17T14:30:00.000Z",
+      "description": "En 2025, le chef d’état-major de la Marine nationale déclarait : « Développer des drones de surface dotés d’une certaine endurance et faire naviguer très longtemps un bateau autonome en haute mer n’est pas encore complètement accessible. »",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Avec « Poker », un exercice de raid nucléaire avec l’Allemagne, la France poursuit pas à pas la construction de sa « dissuasion avancée » avec ses partenaires européens",
+      "link": "https://www.lemonde.fr/international/article/2026/12/17/avec-poker-un-exercice-de-raid-nucleaire-avec-l-allemagne-la-france-poursuit-pas-a-pas-la-construction-de-sa-dissuasion-avancee-avec-ses-partenaires-europeens_6822550_3210.html",
+      "pubDate": "2026-12-17T14:00:10.000Z",
+      "description": "Des représentants militaires de l’Allemagne ont pour la première fois assisté à la simulation d’un raid nucléaire des forces aériennes stratégiques françaises, mardi. A ce jour, 10 pays européens ont souhaité participer au projet présenté par Emmanuel Macron en mars.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Parcoursup 2027 : comment candidater aux écoles de santé des armées ?",
+      "link": "https://armees.com/parcoursup-2027-esa-eppa-sante-militaire/",
+      "pubDate": "2026-12-17T13:53:00.000Z",
+      "description": "Le catalogue s’ouvre ce 17 décembre. Pour les lycéens qui visent la médecine ou les soins infirmiers dans les armées, le dossier Parcoursup remplace les écrits de sélection. L’entretien, lui, reste.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un plongeur de la Marine nationale a accidentellement perdu la vie lors d’un entraînement au large de la Corse",
+      "link": "https://www.opex360.com/2026/12/17/un-plongeur-de-la-marine-nationale-a-accidentellement-perdu-la-vie-lors-dun-entrainement-au-large-de-la-corse/",
+      "pubDate": "2026-12-17T11:55:03.000Z",
+      "description": "Le 16 décembre au matin, deux plongeurs du Bâtiment de soutien et d’assistance métropolitain [BSAM] Loire ont été victimes d’un accident de plongée lors d’un entraînement mené à l’ouest des bouches de Bonifacio [Corse du Sud]. Immédiatement alerté, le Centre régional opérationnel de surveillance et de sauvetage de Méditerranée [CROSS MED] en Corse a coordonné...\nCet article Un plongeur de la Marine nationale a accidentellement perdu la vie lors d’un entraînement au large de la Corse est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Failles critiques de PHP : un nouveau défi pour la cyberdéfense française",
+      "link": "https://armees.com/failles-critiques-php-cyberdefense-industrie-armement/",
+      "pubDate": "2026-12-17T10:05:00.000Z",
+      "description": "Plusieurs vulnérabilités de sécurité affectent l’ensemble des versions encore maintenues de PHP. Alors que les correctifs sont annoncés pour ce jeudi 17 décembre 2026, les administrations et les industriels de la défense utilisant ce langage informatique doivent également vérifier leurs infrastructures exposées sur Internet.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : la Russie accusée de recruter des adolescentes pour assassiner des soldats",
+      "link": "https://armees.com/guerre-ukraine-russie-adolescentes-assassinats-soldats/",
+      "pubDate": "2026-12-17T10:04:35.000Z",
+      "description": "Une adolescente de 14 ans, un rendez-vous amoureux et un militaire retrouvé mort. En Ukraine, les services de renseignement russes sont accusés d'exploiter la vulnérabilité de jeunes filles pour éliminer des soldats loin du front. Une enquête de la BBC, publiée le 17 décembre 2026, dévoile les ressorts de cette campagne d'assassinats. Depuis le début de l'année, la police ukrainienne a recensé 60 militaires morts à la suite d'empoisonnements.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Xenia Fedorova et l’influence russe : la stratégie française face aux opérations de propagande",
+      "link": "https://armees.com/influence-russe-france-hatvp-defense-informationnelle/",
+      "pubDate": "2026-12-17T08:50:19.000Z",
+      "description": "Xenia Fedorova, ex-chroniqueuse de CNews et ancienne dirigeante de RT France, est au cœur d'une enquête préliminaire en France pour non-déclaration d'activités d'influence étrangère. Cette affaire souligne les efforts accrus de la France pour contrer les opérations d'influence russe, trois ans après l'invasion de l'Ukraine.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Fausse conversation Macron-Burnham : la DGSE remonte jusqu’aux services secrets russes",
+      "link": "https://armees.com/macron-burnham-dgse-services-russes-desinformation/",
+      "pubDate": "2026-12-17T08:22:41.000Z",
+      "description": "Les renseignements extérieurs russes auraient piloté la diffusion d’une fausse conversation entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, selon les révélations de Mediapart. Les services français soupçonnent le Kremlin d’avoir commandité l’opération.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "En Ukraine, les robots humanoïdes soutenus par Trump font déjà peur aux armées",
       "link": "https://armees.com/en-ukraine-les-robots-humanoides-soutenus-par-trump-font-deja-peur-aux-armees/",
@@ -108,27 +185,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Syrie : un tir israélien aurait tué deux Casques bleus de l’ONU",
-      "link": "https://armees.com/syrie-tir-israelien-casques-bleus-onu/",
-      "pubDate": "2026-12-16T14:57:11.000Z",
-      "description": "Deux militaires de l’ONU auraient été tués et quatre autres grièvement blessés par un tir d’artillerie israélien dans le sud de la Syrie, mercredi 16 décembre 2026, selon Ynet. L’armée israélienne reconnaît avoir frappé une installation des Nations unies et évoque une erreur.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Civil et militaire : un nouveau chapitre dans une longue histoire",
-      "link": "https://armees.com/civil-militaire-industrie-defense-souverainete/",
-      "pubDate": "2026-12-16T14:32:03.000Z",
-      "description": "Numérique, donnée, logistique, finance, gestion des risques... : la défense nationale mobilise aujourd’hui bien au-delà des seuls arsenaux, impliquant plus étroitement que jamais les acteurs privés dans l'affirmation de la souveraineté. Des partenaires privés qui, à l'image d'EY France avec son Pôle Défense et Sécurité, peuvent organiser ces interdépendances entre compétences civiles et besoins militaires.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Iran : un calendrier militaire pour briser le blocus américain",
-      "link": "https://armees.com/iran-blocus-naval-strategie-militaire-2026/",
-      "pubDate": "2026-12-16T14:18:15.000Z",
-      "description": "Le 16 décembre 2026, Mohsen Rezaei a annoncé que les forces armées iraniennes ont reçu l'ordre de briser le blocus naval américain selon un calendrier militaire prédéfini, signalant une escalade potentielle des tensions dans le Golfe Persique.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4",
       "link": "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
       "pubDate": "2026-12-16T13:45:13.000Z",
@@ -136,39 +192,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Corée du Nord : accélération du programme nucléaire et tirs répétés",
-      "link": "https://armees.com/coree-nord-missiles-arsenal-nucleaire-2026/",
-      "pubDate": "2026-12-16T13:29:27.000Z",
-      "description": "La Corée du Nord a tiré mercredi plusieurs missiles balistiques à courte portée vers la mer Jaune. Cet acte marque un troisième essai en huit jours, et survient après l'annonce d'une accélération de son programme nucléaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberdéfense : et si les jeux vidéo devenaient des armes de diversion contre l’IA ?",
-      "link": "https://armees.com/cyberdefense-ia-jeux-video-leurres/",
-      "pubDate": "2026-12-16T12:30:00.000Z",
-      "description": "Des chercheurs ont réussi à ralentir des intelligences artificielles chargées de mener des cyberattaques en leur proposant des jeux vidéo. Une expérience insolite qui pourrait inspirer de nouvelles techniques de défense des systèmes informatiques stratégiques.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La marine espagnole refuse la livraison du sous-marin S-82 «Narciso Monturiol» sans aucune explication",
       "link": "https://www.opex360.com/2026/12/16/la-marine-espagnole-refuse-la-livraison-du-sous-marin-s-82-narciso-monturiol-sans-aucune-explication/",
       "pubDate": "2026-12-16T11:32:47.000Z",
       "description": "Livré à la marine espagnole [Armada española] par Navantia avec huit ans de retard, le sous-marin S-81 Isaac Peral a récemment fait parler de lui lors d’un exercice de type «SINKEX», au cours duquel il a coulé l’ex-patrouilleur Infanta Elena en lançant une seule torpille. Quelques semaines plus tôt, il avait navigué de conserve avec...\nCet article La marine espagnole refuse la livraison du sous-marin S-82 «Narciso Monturiol» sans aucune explication est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Sûreté maritime : le Conseil de l’UE demande un nouveau bilan dans trois ans",
-      "link": "https://armees.com/surete-maritime-ue-conclusions-conseil-bilan-trois-ans-2026/",
-      "pubDate": "2026-12-16T08:50:57.000Z",
-      "description": "Le 15 décembre, le Conseil de l’Union européenne a demandé à la Commission et à la haute représentante de dresser un nouveau bilan dans trois ans. Le rapport devra dire s’il faut revoir la stratégie maritime, pas préparer une révision déjà décidée.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : comment la Russie a utilisé l’IA pour recruter des soldats à leur insu",
-      "link": "https://armees.com/guerre-ukraine-recrutement-militaire-russe-intelligence-artificielle/",
-      "pubDate": "2026-12-16T07:30:00.000Z",
-      "description": "Un emploi de plombier, de chauffeur ou de technicien, un salaire de 2 500 dollars par mois et une prime de 15 000 dollars à la signature. Voilà ce que proposait une entreprise russe à des candidats étrangers. Sauf que, selon une enquête dévoilée le 15 décembre 2026 par Anthropic, OpenAI et Meta, c’est sur le front ukrainien que ces derniers devaient finalement se retrouver.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France",
@@ -211,20 +239,6 @@
       "pubDate": "2026-12-15T05:00:19.000Z",
       "description": "Dans un entretien au « Monde », le chercheur à l’Institut français des relations internationales souligne les fragilités des forces armées britanniques et les risques qui en découlent pour la défense de l’Europe.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX",
-      "link": "https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/",
-      "pubDate": "2026-12-14T18:24:32.000Z",
-      "description": "Selon des documents budgétaires récemment publiés par le gouvernement suédois, la France devrait acquérir jusqu’à vingt vedettes rapides CV90 dans le cadre d’une procédure de gré à gré. Ce qui signifie que ces embarcations seront commandées à Saab par l’Administration suédoise du matériel de défense [FMV] avant d’être ensuite remises à la Direction générale de...\nCet article Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur",
-      "link": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
-      "pubDate": "2026-12-14T17:42:11.000Z",
-      "description": "Deux menaces se sont généralisées lors de la guerre en Ukraine : les drones FPV [FPV, à pilotage immersif], désormais résilients au brouillage électronique, et les drones d’attaque de type Shahed, dont les performances sans cesse améliorées compliquent leur interception. Pour parer la première menace, l’Agence de l’innovation de défense [AID] a lancé l’appel à...\nCet article Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Le Tigre fait peau neuve",
@@ -339,13 +353,6 @@
       "sourceKey": "geo"
     },
     {
-      "title": "Des nouvelles du HIL",
-      "link": "https://forcesoperations.com/des-nouvelles-du-hil/",
-      "pubDate": "2026-12-01T16:39:32.000Z",
-      "description": "Et de trois. Le troisième prototype d'hélicoptère interarmées léger (HIL) Guépard est en phase d'assemblage à Marignane. À deux ans d'une première livraison à l'armée de Terre, point d'étape sur ce programme au calendrier de livraison quelque peu décalé mais néanmoins prêt à décoller. \nThe post Des nouvelles du HIL appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
-    },
-    {
       "title": "Les armées françaises, un modèle menacé d’obsolescence et en « surchauffe budgétaire »",
       "link": "https://www.lemonde.fr/politique/article/2026/12/01/les-armees-francaises-un-modele-menace-d-obsolescence-et-en-surchauffe-budgetaire_6817199_823448.html",
       "pubDate": "2026-12-01T12:30:01.000Z",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/idees/article/2026/11/25/la-defense-de-l-ukraine-et-le-rearmement-de-la-france-ne-sont-pas-deux-causes-rivales-c-est-un-meme-defi-industriel-et-financier_6815119_3232.html",
       "pubDate": "2026-11-25T15:00:08.000Z",
       "description": "Un collectif de sénateurs, d’intellectuels et de spécialistes des enjeux de sécurité propose, dans une tribune au « Monde », quatre mesures à l’Etat français pour s’engager davantage dans la défense de l’Ukraine qui serviront aussi à consolider les chaînes de production militaires françaises.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "La difficile quête de souveraineté de la filière drones, dépendante de composants critiques chinois",
-      "link": "https://www.lemonde.fr/economie/article/2026/11/24/la-difficile-quete-de-souverainete-de-la-filiere-drones-dependante-de-composants-critiques-chinois_6814731_3234.html",
-      "pubDate": "2026-11-24T09:30:05.000Z",
-      "description": "Moteurs, batteries, hélices… De nombreux appareils, y compris destinés à des usages militaires, ne peuvent pas voler sans ces pièces produites en Chine. Les industriels cherchent à développer une filière européenne pour viser l’indépendance.",
       "sourceKey": "geo"
     }
   ]
