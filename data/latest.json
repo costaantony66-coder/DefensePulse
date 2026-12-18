@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:47:57.015Z",
+  "generatedAt": "2026-12-18T20:15:34.655Z",
   "sources": [
     {
       "key": "opex",
@@ -24,10 +24,24 @@
   ],
   "items": [
     {
-      "title": "Défense aérienne : Le Danemark commande des systèmes de SAMP/T NG supplémentaires et va produire des missiles ASTER 30",
+      "title": "L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR",
+      "link": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
+      "pubDate": "2026-12-18T18:42:50.000Z",
+      "description": "En 2016, conformément à la Loi de programmation militaire [LPM] 2014-19, la Direction générale de l’armement [DGA] commanda trois Avions légers de surveillance et de renseignement [ALSR] à un tandem formé par Thales et Sabena Technics afin de compléter les drones MALE [Moyenne Altitude Longue Endurance] MQ-9A Reaper ainsi que les deux avions de guerre...\nCet article L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée",
+      "link": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
+      "pubDate": "2026-12-18T17:23:01.000Z",
+      "description": "Récemment validé par la commission des achats militaires de la Chambre des représentants, le projet visant à commander onze chasseurs-bombardiers F-35A supplémentaires au profit de la force aérienne belge risque de ne pas se concrétiser de sitôt. En effet, ayant remis sa démission sur fond de crise budgétaire, le gouvernement dirigé par Bart de Wever...\nCet article La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30",
       "link": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/",
       "pubDate": "2026-12-18T15:33:45.000Z",
-      "description": "En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de systèmes de défense aérienne SAMP/T NG [Sol-Air Moyenne Portée / Terrestre de Nouvelle Génération] par le Danemark venait d’entrer en vigueur… Mais sans préciser le nombre d’exemplaires commandés. Pour rappel, décidé à rebâtir une capacité...\nCet article Défense aérienne : Le Danemark commande des systèmes de SAMP/T NG supplémentaires et va produire des missiles ASTER 30 est apparu en premier sur Zone Militaire.",
+      "description": "En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de systèmes de défense aérienne SAMP/T NG [Sol-Air Moyenne Portée / Terrestre de Nouvelle Génération] par le Danemark venait d’entrer en vigueur… Mais sans préciser le nombre d’exemplaires commandés. Pour rappel, décidé à rebâtir une capacité...\nCet article Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30 est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -232,20 +246,6 @@
       "pubDate": "2026-12-16T17:23:18.000Z",
       "description": "Au lieu d'une solution intermédiaire, pourquoi ne pas plancher dès maintenant sur un char lourd de nouvelle génération ? Recommandée par un rapport parlementaire, la piste exigerait néanmoins un investissement majeur d'ici à 2045.\nThe post Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4",
-      "link": "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
-      "pubDate": "2026-12-16T13:45:13.000Z",
-      "description": "Quatre fois par an, l’armée de l’Air & de l’Espace [AAE] organise un exercice «Poker», lequel vise à vérifier les capacités opérationnelles de ses Forces aériennes stratégiques [FAS] en simulant un raid nucléaire. Planifié comme une opération à part entière, il mobilise des dizaines d’avions – AWACS, ravitailleurs, chasseurs, etc. – ainsi que des moyens...\nCet article Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "La marine espagnole refuse la livraison du sous-marin S-82 «Narciso Monturiol» sans aucune explication",
-      "link": "https://www.opex360.com/2026/12/16/la-marine-espagnole-refuse-la-livraison-du-sous-marin-s-82-narciso-monturiol-sans-aucune-explication/",
-      "pubDate": "2026-12-16T11:32:47.000Z",
-      "description": "Livré à la marine espagnole [Armada española] par Navantia avec huit ans de retard, le sous-marin S-81 Isaac Peral a récemment fait parler de lui lors d’un exercice de type «SINKEX», au cours duquel il a coulé l’ex-patrouilleur Infanta Elena en lançant une seule torpille. Quelques semaines plus tôt, il avait navigué de conserve avec...\nCet article La marine espagnole refuse la livraison du sous-marin S-82 «Narciso Monturiol» sans aucune explication est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "L’armée de Terre déjà à pied d’oeuvre sur le drone AR3 EVO",
