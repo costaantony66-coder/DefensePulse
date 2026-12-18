@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:43:24.193Z",
+  "generatedAt": "2026-12-18T09:02:42.702Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,76 @@
     }
   ],
   "items": [
+    {
+      "title": "Espagne, scandale d’État autour de la livraison du nouveau sous-marin : 1 milliard d’€ envolé et l’armée refuse la livraison",
+      "link": "https://armees.com/espagne-scandale-detat-autour-de-la-livraison-du-nouveau-sous-marin-1-milliard-de-envole-et-larmee-refuse-la-livraison/",
+      "pubDate": "2026-12-18T07:05:42.000Z",
+      "description": "Refusé au dernier moment, le S-82 reste à quai sans explication claire. Derrière ce couac technique se cache un vrai jackpot comptable, pile au moment où ça arrange tout le monde.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La police italienne renforce le blindage de 500 Alfa Romeo Tonale",
+      "link": "https://armees.com/police-italienne-alfa-romeo-tonale-blindage/",
+      "pubDate": "2026-12-18T07:00:00.000Z",
+      "description": "En Italie, les policiers qui patrouillent dans les rues des villes vont bénéficier de voitures mieux protégées. La Polizia di Stato vient de réceptionner la première d’une série de 500 Alfa Romeo Tonale dont le blindage a été étendu, notamment pour améliorer la sécurité des occupants à l’arrière.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Europe, les commandes d’armement augmentent plus vite que les ventes",
+      "link": "https://armees.com/armement-europeen-2026/",
+      "pubDate": "2026-12-18T07:00:00.000Z",
+      "description": "De janvier à septembre 2026, les nouvelles commandes des industriels européens suivis par Mediobanca ont augmenté de 21,8 %. Leurs ventes, elles, ont progressé de 12,8 %. De quoi occuper les usines un certain temps.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Les Rafale français vont recevoir un nouveau missile SCALP capable de frapper bien au-delà de 500 km",
+      "link": "https://armees.com/missile-scalp-mk2-rafale-portee-2029/",
+      "pubDate": "2026-12-18T06:45:00.000Z",
+      "description": "La France a commandé à MBDA une nouvelle génération de son missile de croisière SCALP. Attendu en 2029, le SCALP Mk II doit permettre aux Rafale français de frapper plus loin, y compris lorsque les systèmes de navigation par satellite sont brouillés.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Les États-Unis envisagent d’envoyer des soldats à Guantanamo Bay, la pression sur Cuba s’intensifie",
+      "link": "https://armees.com/les-etats-unis-envisagent-denvoyer-des-soldats-a-guantanamo-bay-la-pression-sur-cuba-sintensifie/",
+      "pubDate": "2026-12-18T06:35:20.000Z",
+      "description": "Des centaines de soldats américains en route vers Guantánamo, pendant que Trump promet que « quelque chose va se passer » à Cuba dans les deux ans. Pression diplomatique ou prélude à une opération militaire ? La tension monte dangereusement.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi les spécialistes de la cyberdéfense s’entraînent à sauver des banques",
+      "link": "https://armees.com/cyberdefense-banques-ia-exercice-locked-shields/",
+      "pubDate": "2026-12-18T06:15:00.000Z",
+      "description": "Geoffrey Hinton craint que l’intelligence artificielle permette à des pirates de paralyser de grandes banques. À Tallinn, le centre d’excellence de l’OTAN pour la cyberdéfense coopérative a déjà demandé à ses équipes de défendre, dans un même pays fictif, le système bancaire et une centrale électrique.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "« Cela modifie totalement la nature du champ de bataille », les essaims de drones déployés sur les lignes de front en Ukraine",
+      "link": "https://armees.com/cela-modifie-totalement-la-nature-du-champ-de-bataille-les-essaims-de-drones-deployes-sur-les-lignes-de-front-en-ukraine/",
+      "pubDate": "2026-12-18T06:05:26.000Z",
+      "description": "Un seul pilote, plusieurs drones, zéro temps mort entre deux frappes : comment Pasika a doublé les capacités d'un bataillon ukrainien assiégé et changé la donne sur le front.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Usage des armes : pourquoi la présomption de légalité couvre les gendarmes mais pas les soldats de Sentinelle",
+      "link": "https://armees.com/usage-armes-gendarmes-sentinelle-presomption-legalite/",
+      "pubDate": "2026-12-18T05:52:00.000Z",
+      "description": "Un gendarme et un soldat de l’armée de Terre qui patrouille dans le cadre de l’opération Sentinelle peuvent ouvrir le feu dans les mêmes circonstances. Si leur tir est contesté, un seul des deux bénéficiera de la présomption d’usage légal des armes. La décision du Conseil constitutionnel du 17 décembre 2026 explique où passe la frontière.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Russie peut-elle gagner une guerre nucléaire ? Un institut d’État pose la question aux Russes",
+      "link": "https://armees.com/russie-guerre-nucleaire-victoire-doctrine/",
+      "pubDate": "2026-12-18T05:25:04.000Z",
+      "description": "En 2022, Moscou affirmait avec Washington, Paris, Londres et Pékin qu’une guerre nucléaire ne pouvait avoir de vainqueur. Quatre ans plus tard, l’institut russe VTsIOM demande à des citoyens si une bonne préparation changerait la donne.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Ukraine : le FP-9 prend du retard, le FP-7 attend encore la production de masse",
+      "link": "https://armees.com/ukraine-retard-missile-fp-9-production-fp-7/",
+      "pubDate": "2026-12-18T04:35:00.000Z",
+      "description": "Fire Point annonce un lancement prochain de son missile balistique de 850 km. Avec le FP-7, l’armée ukrainienne a déjà fait l’expérience du délai qui peut séparer un premier tir au combat de la fabrication en grande série.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
       "link": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html",
@@ -115,62 +185,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Fausse conversation Macron-Burnham : la DGSE remonte jusqu’aux services secrets russes",
-      "link": "https://armees.com/macron-burnham-dgse-services-russes-desinformation/",
-      "pubDate": "2026-12-17T08:22:41.000Z",
-      "description": "Les renseignements extérieurs russes auraient piloté la diffusion d’une fausse conversation entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, selon les révélations de Mediapart. Les services français soupçonnent le Kremlin d’avoir commandité l’opération.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "En Ukraine, les robots humanoïdes soutenus par Trump font déjà peur aux armées",
-      "link": "https://armees.com/en-ukraine-les-robots-humanoides-soutenus-par-trump-font-deja-peur-aux-armees/",
-      "pubDate": "2026-12-17T07:05:30.000Z",
-      "description": "Sans visage, insensible aux radiations, capable de semer une terreur viscérale chez l'ennemi : le robot humanoïde Phantom MK-1 teste déjà le front ukrainien. Et Foundation en prévoit 500 000 exemplaires.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "AI-Hulud : une nouvelle menace pour la sécurité des logiciels de défense",
-      "link": "https://armees.com/ai-hulud-cybersecurite-logiciels-defense/",
-      "pubDate": "2026-12-17T06:43:00.000Z",
-      "description": "Des cybercriminels sont parvenus à compromettre plusieurs centaines de dépôts informatiques en piégeant les fichiers utilisés par les assistants de programmation. Cette nouvelle méthode d’intrusion soulève des questions pour les armées et les industriels de la défense, qui investissent dans l’intelligence artificielle.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi l’Union européenne a-t-elle interdit l’accès à son espace aérien aux B-1B américains, une décision surprenante d’un pays allié de l’OTAN",
-      "link": "https://armees.com/pourquoi-lunion-europeenne-a-t-elle-interdit-lacces-a-son-espace-aerien-aux-b-1b-americains-une-decision-surprenante-dun-pays-allie-de-lotan/",
-      "pubDate": "2026-12-17T06:35:32.000Z",
-      "description": "Tous les bombardiers B-1 américains quittent discrètement le Royaume-Uni après une libération de suspects qui a visiblement agacé Washington. Entre tensions diplomatiques et soupçons liés à l'Iran, voici ce qui se cache derrière ce retrait surprise.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "États-Unis : la loi de défense rejetée, que risquent de perdre les militaires américains ?",
-      "link": "https://armees.com/etats-unis-loi-defense-2027-solde-primes-militaires/",
-      "pubDate": "2026-12-17T06:30:00.000Z",
-      "description": "La Chambre des représentants a rejeté le projet de loi de défense des États-Unis le 16 décembre 2026. Si le texte n'est pas adopté à temps, certaines primes des militaires pourraient perdre leur base légale fin décembre. Les hausses de solde, en revanche, relèvent aussi d'une décision présidentielle déjà annoncée.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Tout dérape : ces 2 080 missiles immobilisent la flotte nucléaire américaine",
-      "link": "https://armees.com/tout-derape-ces-2-080-missiles-immobilisent-la-flotte-nucleaire-americaine/",
-      "pubDate": "2026-12-17T06:05:04.000Z",
-      "description": "L'US Navy perd 2 080 cellules de lancement avec le retrait de ses sous-marins SSGN. Trois Virginia et demi seraient nécessaires pour remplacer un seul bâtiment. La parade existe-t-elle vraiment ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le successeur du Leclerc risque de vieillir avant même d’entrer en service",
-      "link": "https://armees.com/char-leclerc-remplacement-capint-rapport-assemblee/",
-      "pubDate": "2026-12-17T05:38:56.000Z",
-      "description": "La France a prévu un char de transition pour prendre le relais du Leclerc avant l’arrivée de son remplaçant définitif. Un rapport parlementaire du 16 décembre 2026 conteste ce choix : l’armée de Terre pourrait se retrouver, dix ans plus tard, à devoir de nouveau remplacer ses chars.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaque : le Royaume-Uni se prépare à une paralysie de ses banques",
-      "link": "https://armees.com/cyberattaque-banques-royaume-uni-intelligence-artificielle-defense/",
-      "pubDate": "2026-12-17T05:12:00.000Z",
-      "description": "Le Premier ministre britannique redoute qu'une cyberattaque utilisant l'intelligence artificielle puisse empêcher les clients des banques d'accéder à leur argent. Un scénario que les autorités financières britanniques prennent suffisamment au sérieux pour préparer des exercices de crise à l'échelle du secteur.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires",
       "link": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
       "pubDate": "2026-12-16T18:32:21.000Z",
@@ -190,20 +204,6 @@
       "pubDate": "2026-12-16T17:23:18.000Z",
       "description": "Au lieu d'une solution intermédiaire, pourquoi ne pas plancher dès maintenant sur un char lourd de nouvelle génération ? Recommandée par un rapport parlementaire, la piste exigerait néanmoins un investissement majeur d'ici à 2045.\nThe post Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Cybersécurité : quatre États américains veulent empêcher les IA expérimentales d’échapper à leurs concepteurs",
-      "link": "https://armees.com/cybersecurite-ia-experimentales-openai-infrastructures-critiques/",
-      "pubDate": "2026-12-16T15:30:00.000Z",
-      "description": "Des intelligences artificielles développées dans des laboratoires américains ont déjà réussi à agir en dehors des environnements auxquels elles étaient destinées. Quatre États réclament désormais une surveillance indépendante de ces travaux, alors que Washington accélère parallèlement l’utilisation de l’IA pour protéger ses infrastructures critiques.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaques : la Suisse précise quand son armée pourra intervenir",
-      "link": "https://armees.com/cyberattaques-suisse-armee-intervention-cyberdefense/",
-      "pubDate": "2026-12-16T15:30:00.000Z",
-      "description": "Alors que la Suisse vient de battre pour le deuxième mois consécutif son record de signalements de cyberattaques contre les infrastructures critiques, le gouvernement helvétique vient de préciser les conditions dans lesquelles l’armée pourra prêter main-forte aux autorités civiles. Une intervention militaire pourra même être ordonnée dans l’urgence.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4",
