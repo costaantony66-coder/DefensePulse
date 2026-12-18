@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:15:34.655Z",
+  "generatedAt": "2026-12-18T23:44:25.854Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Gabriel Attal propose un livre blanc de la défense en 2027, avec les enseignements de la guerre en Ukraine",
+      "link": "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/",
+      "pubDate": "2026-12-18T20:19:17.000Z",
+      "description": "Depuis Kyiv, le candidat à la présidentielle Gabriel Attal a proposé sur BFMTV, le 18 décembre 2026, de revoir les programmes militaires français et de placer l’innovation au cœur du réarmement. Il soutient aussi le développement d’une capacité antibalistique ukraino-européenne.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR",
       "link": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
@@ -168,13 +175,6 @@
       "link": "https://armees.com/cyberdefense-banques-ia-exercice-locked-shields/",
       "pubDate": "2026-12-18T06:15:00.000Z",
       "description": "Geoffrey Hinton craint que l’intelligence artificielle permette à des pirates de paralyser de grandes banques. À Tallinn, le centre d’excellence de l’OTAN pour la cyberdéfense coopérative a déjà demandé à ses équipes de défendre, dans un même pays fictif, le système bancaire et une centrale électrique.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "« Cela modifie totalement la nature du champ de bataille », les essaims de drones déployés sur les lignes de front en Ukraine",
-      "link": "https://armees.com/cela-modifie-totalement-la-nature-du-champ-de-bataille-les-essaims-de-drones-deployes-sur-les-lignes-de-front-en-ukraine/",
-      "pubDate": "2026-12-18T06:05:26.000Z",
-      "description": "Un seul pilote, plusieurs drones, zéro temps mort entre deux frappes : comment Pasika a doublé les capacités d'un bataillon ukrainien assiégé et changé la donne sur le front.",
       "sourceKey": "armees_com"
     },
     {
