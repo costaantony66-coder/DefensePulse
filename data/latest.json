@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:09:07.010Z",
+  "generatedAt": "2026-12-19T19:07:57.320Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "title": "KNDS : la France et l’Allemagne détiennent désormais chacune la moitié du groupe",
+      "link": "https://armees.com/knds-france-allemagne-parite-effective-kfw-decembre-2026/",
+      "pubDate": "2026-12-19T16:51:32.000Z",
+      "description": "La KfW a acquis 50 % de KNDS pour le compte de l’État allemand. La parité entre Paris et Berlin devient effective ; l’introduction en Bourse reste un objectif pour 2027.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre du Liban : les mémoires d’un volontaire français",
+      "link": "https://armees.com/guerre-liban-thibaut-la-tocnaye-memoires-volontaire-francais/",
+      "pubDate": "2026-12-19T16:35:16.000Z",
+      "description": "Deux ans dans les Forces libanaises, puis des décennies à suivre le pays du Cèdre : les mémoires de Thibaut de La Tocnaye donnent une lecture de la guerre à hauteur d’homme.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS",
       "link": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
@@ -196,20 +210,6 @@
       "link": "https://armees.com/cyberattaques-canada-villes-infrastructures-militaires-ia/",
       "pubDate": "2026-12-18T08:30:00.000Z",
       "description": "Une cyberattaque contre un opérateur téléphonique pourrait priver des millions de personnes de leurs moyens de communication. Elle pourrait également perturber les communications de l’armée canadienne. Cette dépendance aux infrastructures civiles préoccupe particulièrement les services de renseignement du pays, alors que Mark Carney appelle la population à se préparer à d’éventuelles interruptions des services essentiels.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Jusqu’à 3 000 dollars pour une habilitation secret-défense : le scandale qui éclabousse l’US Navy",
-      "link": "https://armees.com/us-navy-trafic-habilitations-securite-top-secret/",
-      "pubDate": "2026-12-18T08:20:00.000Z",
-      "description": "Aux États-Unis, cinq personnes ont été arrêtées le 17 décembre 2026 pour avoir organisé un trafic présumé d’habilitations de sécurité. Deux employés de la marine américaine auraient permis à plus d’un millier de personnes d’obtenir des autorisations auxquelles elles n’auraient normalement pas pu prétendre.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pont de Crimée : Ukraine frappe de nouveau, Moscou confrontée à l’impasse logistique",
-      "link": "https://armees.com/pont-crimee-attaque-logistique-russe-18-decembre/",
-      "pubDate": "2026-12-18T08:16:37.000Z",
-      "description": "L'Ukraine a frappé le pont de Crimée vendredi 18 décembre, selon Sergueï Aksionov. Quatre semaines après les frappes de novembre, les dégâts restent inconnus, mais la Russie doit gérer une interruption logistique majeure.",
       "sourceKey": "armees_com"
     },
     {
