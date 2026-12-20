@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:26:57.210Z",
+  "generatedAt": "2026-12-20T12:49:17.688Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,41 @@
     }
   ],
   "items": [
+    {
+      "title": "Pour le combat décentralisée et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers",
+      "link": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+      "pubDate": "2026-12-20T12:28:02.000Z",
+      "description": "Avec l’omniprésence des drones et de capteurs divers et variés, le champ de bataille est désormais quasiment «transparent». Ce qui, avec le raccourcissement de la boucle OODA [Observer, S’orienter, Décider, Agir], conjugué à la précision et à l’allongement de la portée des feux, rend hasardeux toute concentration de troupes et de matériels. En clair, une...\nCet article Pour le combat décentralisée et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone",
+      "link": "https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/",
+      "pubDate": "2026-12-20T11:29:56.000Z",
+      "description": "Outre le renouvellement des blindés médians de l’armée de Terre, le programme SCORPION [Synergie du contact renforcée par la polyvalence et l’infovalorisation] vise à établir un nouveau standard en matière de combat collaboratif, infocentré et infovalorisé. Et cela grâce à la Vétronique commune SCORPION [VCS], c’est à dire l’électronique embarquée à bord des engins Griffon,...\nCet article L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Avec ses Rafale, l’armée de l’air française ne pourrait pas résister plus de trois jours dans un conflit très intense",
+      "link": "https://armees.com/avec-ses-rafale-larmee-de-lair-francaise-ne-pourrait-pas-resister-plus-de-trois-jours-dans-un-conflit-tres-intense/",
+      "pubDate": "2026-12-20T07:05:25.000Z",
+      "description": "Trois jours. C'est tout ce que tiendraient nos forces aériennes face à un conflit de haute intensité, selon un rapport glaçant de l'Ifri. Stocks insuffisants, avions dépassés face aux chasseurs furtifs : la France jouerait-elle en deuxième division ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Des neurones humains cultivés en laboratoire pilotent un chien robot, les débuts de l’informatique biologique",
+      "link": "https://armees.com/des-neurones-humains-cultives-en-laboratoire-pilotent-un-chien-robot-les-debuts-de-linformatique-biologique/",
+      "pubDate": "2026-12-20T06:35:09.000Z",
+      "description": "Des neurones humains cultivés sur puce ont déjà guidé un robot vers sa cible. 4 000 heures d'entraînement plus tard, la frontière entre biologie et machine n'a jamais semblé aussi fine.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pour surpasser le Rafale, l’Allemagne s’associe à l’Espagne et à la Suède : ce trio remet en cause l’indépendance militaire française",
+      "link": "https://armees.com/pour-surpasser-le-rafale-lallemagne-sassocie-a-lespagne-et-a-la-suede-ce-trio-remet-en-cause-lindependance-militaire-francaise/",
+      "pubDate": "2026-12-20T06:05:13.000Z",
+      "description": "Dassault et Airbus claquent la porte du même programme : la France se retrouve seule, pendant que Berlin et Madrid filent vers un chasseur sans elle. Et la Suède pourrait tout changer.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
       "link": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html",
@@ -199,27 +234,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "France–Moldavie : le Parlement autorise l’approbation de l’accord de défense",
-      "link": "https://armees.com/accord-defense-france-moldova-vote-senat-entree-vigueur/",
-      "pubDate": "2026-12-18T08:53:17.000Z",
-      "description": "Le vote définitif du Sénat le 16 décembre achève l’examen parlementaire français. Il ne met pas l’accord en vigueur et n’instaure pas de garantie de défense mutuelle.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Égypte : formation d’une police civile à Gaza",
-      "link": "https://armees.com/police-civile-gaza-demilitarisation-egypte-2027/",
-      "pubDate": "2026-12-18T08:36:07.000Z",
-      "description": "Le 18 décembre 2026, un accord a été signé pour former une nouvelle police civile palestinienne en Égypte. Ce programme, débutant en janvier 2027, vise à stabiliser Gaza post-conflit. 300 000 Palestiniens ont postulé, témoignant d’un fort intérêt pour la sécurité et la reconstruction civile.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaques : le Canada redoute que des villes entières soient coupées du monde",
-      "link": "https://armees.com/cyberattaques-canada-villes-infrastructures-militaires-ia/",
-      "pubDate": "2026-12-18T08:30:00.000Z",
-      "description": "Une cyberattaque contre un opérateur téléphonique pourrait priver des millions de personnes de leurs moyens de communication. Elle pourrait également perturber les communications de l’armée canadienne. Cette dépendance aux infrastructures civiles préoccupe particulièrement les services de renseignement du pays, alors que Mark Carney appelle la population à se préparer à d’éventuelles interruptions des services essentiels.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
       "link": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html",
       "pubDate": "2026-12-17T21:06:38.000Z",
@@ -231,20 +245,6 @@
       "link": "https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/",
       "pubDate": "2026-12-17T18:41:19.000Z",
       "description": "En juillet 2022, à la surprise générale, la Commission européenne désigna le groupe espagnol SENER Aeroespacial pour coordonner le projet d’intercepteur d’armes hypersoniques EU HYDEF [pour European Hypersonic Defence Interceptor] qui, financé par le Fonds européen de défense [FEDef], était soutenu par l’Espagne, l’Allemagne [avec Diehl Defence], la Belgique, la Pologne, la République tchèque, la...\nCet article Le futur système européen de défense aérienne s’appuiera sur le missile hypersonique AQUILA de MBDA est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS",
-      "link": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
-      "pubDate": "2026-12-17T17:42:01.000Z",
-      "description": "En décembre 2022, l’israélien Elbit Systems fit part de son intention de nouer un partenariat avec KNDS Deutschland afin de proposer une version européanisée de son lance-roquettes multiple PULS [Multi-Purpose Universal Launching System ou système de lancement universel polyvalent], appelée «EuroPULS». Cette annonce a sans doute incité le ministère allemand de la Défense à commander...\nCet article L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le ministère des Armées a commandé le développement et la production d’une nouvelle version du missile de croisière SCALP",
-      "link": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/",
-      "pubDate": "2026-12-17T15:16:14.000Z",
-      "description": "Confiée à MBDA en 2017, la rénovation à mi-vie des missiles de croisière air-sol SCALP [Système de croisière autonome à longue portée] devait permettre d’attendre la mise en service de son successeur, à savoir le Stratus RS, développé dans le cadre d’une coopération franco-britannique. Selon le Projet annuel de performances du programme 146 «Équipement des...\nCet article Le ministère des Armées a commandé le développement et la production d’une nouvelle version du missile de croisière SCALP est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
