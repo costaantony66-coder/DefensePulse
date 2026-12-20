@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:03:00.068Z",
+  "generatedAt": "2026-12-20T06:26:57.210Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
+      "link": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html",
+      "pubDate": "2026-12-20T05:00:47.000Z",
+      "description": "Après la militarisation de l’espace, enjeu de rivalité entre grandes puissances au XXᵉ siècle, vient l’heure de son arsenalisation : engins capables d’approcher, d’espionner ou de brouiller les satellites adverses. Indispensables aux opérations militaires, les satellites deviennent à la fois des atouts à défendre et des cibles à neutraliser.",
+      "sourceKey": "geo"
+    },
     {
       "title": "KNDS : la France et l’Allemagne détiennent désormais chacune la moitié du groupe",
       "link": "https://armees.com/knds-france-allemagne-parite-effective-kfw-decembre-2026/",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/international/article/2026/11/27/en-pologne-l-armee-choisit-l-ia-de-palantir-pour-l-aide-a-la-decision_6815890_3210.html",
       "pubDate": "2026-11-27T15:43:40.000Z",
       "description": "La firme américaine n’aura accès ni au système ni aux informations qu’il contiendra, a souligné le ministre de la défense polonais, parlant d’un « moment historique ».",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "En Suisse, une industrie du drone de défense bridée par la neutralité",
-      "link": "https://www.lemonde.fr/economie/article/2026/11/27/en-suisse-une-industrie-du-drone-de-defense-bridee-par-la-neutralite_6815811_3234.html",
-      "pubDate": "2026-11-27T06:30:10.000Z",
-      "description": "Les électeurs de la Confédération doivent se prononcer dimanche sur un assouplissement de la loi sur le matériel de guerre qui limite les exportations. L’issue du scrutin intéresse particulièrement les 80 start-up helvétiques actives dans le secteur des drones, en plein développement depuis l’invasion russe en Ukraine.",
       "sourceKey": "geo"
     }
   ]
