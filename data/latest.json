@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:49:17.688Z",
+  "generatedAt": "2026-12-20T17:34:42.683Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Saint-Cyr : trois années de formation racontées en images",
+      "link": "https://armees.com/saint-cyr-hommage-pierre-joubert-album-illustre/",
+      "pubDate": "2026-12-20T15:30:01.000Z",
+      "description": "Paru le 19 décembre aux Éditions Craal, un album de Jean-Baptiste Giraud suit la formation d’une promotion de l’École spéciale militaire de Saint-Cyr pendant trois ans, de la première chambrée ...",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Pour le combat décentralisée et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers",
       "link": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
@@ -225,13 +232,6 @@
       "pubDate": "2026-12-18T11:04:23.000Z",
       "description": "Le Danemark va s'offrir des systèmes SAMP/T NG supplémentaires, a annoncé son ministère de la Défense en marge d'une visite de la ministre des Armées, Catherine Vautrin. La coopération entre les deux pays devrait aussi s'élargir à la production de missiles Aster en territoire danois.  Voilà ce qui s'appelle renouveler sa confiance. Le Danemark va […]\nThe post SAMP/T NG supplémentaires et projet de localisation pour le Danemark appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Cuba se prépare à des frappes américaines et multiplie les exercices militaires",
-      "link": "https://armees.com/cuba-defense-militaire-frappes-americaines/",
-      "pubDate": "2026-12-18T09:45:47.000Z",
-      "description": "L’armée cubaine a organisé 1 762 exercices de défense territoriale en 2026 et revu ses plans d’évacuation des populations civiles. Devant le Parlement, le chef d’état-major cubain a également accusé les États-Unis d’avoir intensifié leurs opérations de renseignement autour de l’île.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
