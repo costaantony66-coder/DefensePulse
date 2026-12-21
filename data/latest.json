@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:57:40.721Z",
+  "generatedAt": "2026-12-21T21:57:26.056Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,76 @@
     }
   ],
   "items": [
+    {
+      "title": "Défense européenne : ce que financent les 61,2 millions d’euros du programme EDIP",
+      "link": "https://armees.com/edip-commission-61-millions-premiers-achats-communs-defense-2026/",
+      "pubDate": "2026-12-21T20:55:02.000Z",
+      "description": "La Commission européenne a sélectionné cinq premiers projets d’achats communs au titre de l’EDIP le 21 décembre. Les subventions seront versées à mesure que les projets franchiront des étapes prédéfinies : l’enveloppe ne correspond pas au montant total des futurs achats.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G",
+      "link": "https://www.opex360.com/2026/12/21/larmee-de-lair-de-lespace-se-dote-de-simulateurs-de-manoeuvres-anti-g/",
+      "pubDate": "2026-12-21T18:38:03.000Z",
+      "description": "Lors d’un combat aérien, un pilote de chasse est soumis à de fortes accélérations susceptibles de l’exposer à un risque de voile noir, de voile gris, voire de perte de conscience [G-LOC pour G Loss Of Consciousness et A-LOC pour Almost Lost of Consciousness]. Aussi, ils suivent une instruction «aéromédicale» qui, en France, est assurée...\nCet article L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Un nouvel avion de combat «furtif» a fait son apparition en  Chine",
+      "link": "https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/",
+      "pubDate": "2026-12-21T17:39:24.000Z",
+      "description": "Étant donné que, en Chine, les réseaux sociaux sont étroitement surveillés, si ce n’est contrôlés, chaque diffusion d’images ou de vidéos suggérant l’existence d’un nouvel équipement militaire en cours de développement n’est jamais fortuite. Ce procédé de communication permet à Pékin de nourrir une certaine ambiguïté sur l’avancement réel de ses programmes d’armement tout en...\nCet article Un nouvel avion de combat «furtif» a fait son apparition en  Chine est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Russie et OTAN : Gérard Longuet alerte sur le risque d’escalade militaire en Europe",
+      "link": "https://armees.com/russie-otan-gerard-longuet-risque-escalade-militaire-europe/",
+      "pubDate": "2026-12-21T17:24:42.000Z",
+      "description": "Sur LCI, Gérard Longuet évoque le risque d’une escalade militaire en Europe, la pression russe sur les démocraties et la cohésion de l’Alliance atlantique.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le Brésil commande seize avions de combat Gripen E/F de plus",
+      "link": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
+      "pubDate": "2026-12-21T15:26:03.000Z",
+      "description": "Fin 2025, la force aérienne brésilienne [Força Aérea Brasileira – FAB] alignait douze avions de combat JAS-39 Gripen E/F – ou F-39 selon l’appellation locale – sur les trente-six commandés auprès de Saab en 2014, à l’issue de l’appel d’offres FX-2, lequel mettait l’accent sur de vastes transferts industriels et technologiques. Seulement, dès 2022, la...\nCet article Le Brésil commande seize avions de combat Gripen E/F de plus est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Cyberattaques : la France a simulé une paralysie de ses grandes banques",
+      "link": "https://armees.com/cyberattaques-france-exercice-banques-intelligence-artificielle/",
+      "pubDate": "2026-12-21T14:40:00.000Z",
+      "description": "Alors que les cyberattaques se multiplient contre les établissements financiers français, Bercy et la Banque de France tirent la sonnette d’alarme. Un mois auparavant, plus de 1 600 personnes avaient participé à un exercice simulant une crise informatique majeure, aggravée par l’intelligence artificielle et des opérations de désinformation.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
+      "pubDate": "2026-12-21T14:30:02.000Z",
+      "description": "Dans une tribune au « Monde », le chercheur Paul Wohrer exhorte les candidats à la présidentielle à faire de la sécurité spatiale une priorité du prochain quinquennat.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Guerre hybride : la Pologne accuse le Centre 16 du FSB d’avoir tenté de saboter ses infrastructures énergétiques",
+      "link": "https://armees.com/pologne-centre-16-fsb-sabotage-infrastructures-energetiques/",
+      "pubDate": "2026-12-21T14:30:00.000Z",
+      "description": "Varsovie et Londres ont désigné une même unité du renseignement russe comme responsable de deux opérations cyber offensives contre leurs secteurs énergétiques respectifs. Le Centre 16 du FSB, jusqu’ici essentiellement connu pour ses activités de cyberespionnage, fait désormais l’objet de nouvelles sanctions britanniques.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Iran : une mystérieuse explosion près de Téhéran ravive les soupçons d’assassinat ciblé",
+      "link": "https://armees.com/iran-assassinat-cible-explosion-teheran-scientifique/",
+      "pubDate": "2026-12-21T14:00:00.000Z",
+      "description": "Un responsable d’une entreprise technologique et son chauffeur ont été tués dimanche 20 décembre 2026 à l’ouest de Téhéran. Deux agences de presse proches des Gardiens de la révolution évoquent un assassinat ciblé. Les circonstances de leur mort rappellent plusieurs opérations menées contre des scientifiques iraniens ces quinze dernières années.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi le nouveau sous-marin nucléaire russe destiné au Pacifique se retrouve-t-il aux portes de l’OTAN ?",
+      "link": "https://armees.com/sous-marin-nucleaire-russe-perm-pacifique-arctique-otan/",
+      "pubDate": "2026-12-21T13:40:00.000Z",
+      "description": "Destiné à renforcer la flotte russe du Pacifique, le sous-marin nucléaire Perm vient de rejoindre une base militaire située à seulement 60 kilomètres de la Norvège. Ce détour géographique, déjà emprunté par plusieurs bâtiments de la marine russe, révèle le rôle central de l’Arctique dans la modernisation des forces sous-marines de Moscou.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Piratage de la carte de presse : une menace pour la sécurité des reporters de guerre",
       "link": "https://armees.com/piratage-carte-presse-securite-reporters-guerre/",
@@ -108,48 +178,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Sabotages en Pologne : la Russie accusée de recruter des « agents jetables »",
-      "link": "https://armees.com/sabotage-russie-pologne-agents-jetables/",
-      "pubDate": "2026-12-21T07:35:00.000Z",
-      "description": "Faire exploser une voie ferrée, incendier des infrastructures ou surveiller des installations militaires sans envoyer ses propres espions sur le terrain. Voilà la stratégie que les autorités polonaises attribuent aux services de renseignement russes. Plus de 50 opérations de sabotage et de déstabilisation auraient déjà été recensées dans le pays.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Turntag, la dixième cyberarme industrielle connue, fait son apparition aux États-Unis",
-      "link": "https://armees.com/turntag-cyberarme-industrielle-etats-unis-iran/",
-      "pubDate": "2026-12-21T07:20:00.000Z",
-      "description": "Seize ans après la découverte de Stuxnet, les spécialistes de la cybersécurité ont identifié une dixième famille de logiciels malveillants conçus pour intervenir sur des systèmes industriels. Utilisée contre des infrastructures américaines, Turntag illustre la diffusion de capacités de sabotage informatique dont l’origine exacte reste à déterminer.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Terrorisme : la DGSI confrontée à la menace du « nihilisme violent »",
-      "link": "https://armees.com/nihilisme-violent-dgsi-menace-terroriste/",
-      "pubDate": "2026-12-21T07:15:00.000Z",
-      "description": "L’interpellation de deux jeunes hommes de 17 et 18 ans, soupçonnés de préparer plusieurs attaques terroristes en France, illustre l’émergence d’une menace particulièrement difficile à caractériser pour les services de renseignement. Entre références néonazies, fascination pour le djihadisme et radicalisation numérique, les frontières idéologiques traditionnelles du terrorisme se brouillent.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Allemagne achète 400 missiles Patriot destinés à son armée, à l’OTAN et à l’Ukraine",
-      "link": "https://armees.com/lallemagne-achete-400-missiles-patriot-destines-a-son-armee-a-lotan-et-a-lukraine/",
-      "pubDate": "2026-12-21T07:05:44.000Z",
-      "description": "Deux milliards d'euros, 400 missiles, et une tension jusqu'à la dernière heure avant signature. Derrière ce contrat Patriot se cache un bras de fer budgétaire qui menace déjà les prochaines commandes d'armement allemandes.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Chine : un mystérieux avion de chasse apparaît en vol, le F-35B américain a-t-il trouvé son rival ?",
-      "link": "https://armees.com/chine-mysterieux-avion-chasse-furtif-rival-f35b/",
-      "pubDate": "2026-12-21T07:00:00.000Z",
-      "description": "Moins de deux ans après les premières images de ses deux chasseurs de sixième génération, la Chine intrigue une nouvelle fois les spécialistes de l’aviation militaire. Un avion de combat monoréacteur jusqu’ici inconnu aurait été photographié en vol dans le sud-ouest du pays. Et l’une des hypothèses avancées aurait de quoi intéresser tout particulièrement la marine américaine.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "De petits dinosaures fossiles en Chine reconnus comme des bébés ankylosaures",
-      "link": "https://armees.com/de-petits-dinosaures-fossiles-en-chine-reconnus-comme-des-bebes-ankylosaures/",
-      "pubDate": "2026-12-21T06:35:46.000Z",
-      "description": "Pendant vingt ans, ces fossiles minuscules passaient pour une espèce naine d'ankylosaure. La vérité révélée par leurs os raconte une tout autre histoire, celle d'un bébé disparu juste après l'éclosion.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
       "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
       "pubDate": "2026-12-21T05:41:24.000Z",
@@ -220,32 +248,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée",
-      "link": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
-      "pubDate": "2026-12-18T17:23:01.000Z",
-      "description": "Récemment validé par la commission des achats militaires de la Chambre des représentants, le projet visant à commander onze chasseurs-bombardiers F-35A supplémentaires au profit de la force aérienne belge risque de ne pas se concrétiser de sitôt. En effet, ayant remis sa démission sur fond de crise budgétaire, le gouvernement dirigé par Bart de Wever...\nCet article La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30",
-      "link": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/",
-      "pubDate": "2026-12-18T15:33:45.000Z",
-      "description": "En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de systèmes de défense aérienne SAMP/T NG [Sol-Air Moyenne Portée / Terrestre de Nouvelle Génération] par le Danemark venait d’entrer en vigueur… Mais sans préciser le nombre d’exemplaires commandés. Pour rappel, décidé à rebâtir une capacité...\nCet article Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Le Danemark investit plus d’un milliard d’euros dans des systèmes de défense antiaérienne franco-italiens",
       "link": "https://www.lemonde.fr/international/article/2026/12/18/le-danemark-investit-plus-d-un-milliard-d-euros-dans-des-systemes-de-defense-antiaerienne-franco-italiens_6822817_3210.html",
       "pubDate": "2026-12-18T11:51:45.000Z",
       "description": "Présenté comme une alternative à l’américain Patriot, le nouveau système franco-italien de défense antiaérienne SAMP/T NG est conçu pour contrer les missiles balistiques.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "La Finlande choisit l’obusier israélien ATMOS aux dépens du CAESAr pour moderniser sa défense côtière",
-      "link": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/",
-      "pubDate": "2026-12-18T11:46:52.000Z",
-      "description": "Depuis les années 1980, la marine finlandaise arme des batteries côtières 130 53 TK, dotées chacune d’un canon de 130 mm ayant une portée comprise en 27 et 40 km pour une cadence de tir de six coups par minute. Selon les données publiques, une quinzaine d’unités seraient encore en service. Même si elles sont...\nCet article La Finlande choisit l’obusier israélien ATMOS aux dépens du CAESAr pour moderniser sa défense côtière est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "SAMP/T NG supplémentaires et projet de localisation pour le Danemark",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/economie/article/2026/12/01/lutte-contre-les-drones-la-france-veut-proteger-ses-sites-sensibles-d-ici-a-2030_6817172_3234.html",
       "pubDate": "2026-12-01T09:54:06.000Z",
       "description": "Face à la sophistication croissante des drones, la France mise sur l’innovation et la formation pour bâtir un écosystème antidrones national à la hauteur des nouveaux défis sécuritaires.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Thales confirme son statut de nouvel ogre de l’industrie française de défense en rachetant Lumibird",
-      "link": "https://www.lemonde.fr/economie/article/2026/11/27/thales-confirme-son-statut-de-nouvel-ogre-de-l-industrie-francaise-de-defense-en-rachetant-lumibird_6815892_3234.html",
-      "pubDate": "2026-11-27T15:45:04.000Z",
-      "description": "Quatre mois après avoir mis la main sur le fabricant de drones navals Exail, le groupe va s’emparer du spécialiste hexagonal des lasers. Une façon de réinvestir ses bénéfices et de rester dans la course aux technologies militaires.",
       "sourceKey": "geo"
     }
   ]
