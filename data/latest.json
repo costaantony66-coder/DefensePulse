@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:46:54.372Z",
+  "generatedAt": "2026-12-21T13:57:40.721Z",
   "sources": [
     {
       "key": "opex",
@@ -24,53 +24,137 @@
   ],
   "items": [
     {
-      "title": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
+      "title": "Piratage de la carte de presse : une menace pour la sécurité des reporters de guerre",
+      "link": "https://armees.com/piratage-carte-presse-securite-reporters-guerre/",
+      "pubDate": "2026-12-21T13:35:00.000Z",
+      "description": "Des journalistes prennent soin d’effacer leurs traces numériques avant de rejoindre une zone de conflit. Mais que se passe-t-il lorsque leurs coordonnées personnelles, leurs photographies et leurs pseudonymes se retrouvent dans un fichier diffusé sur Internet ? C’est le risque que fait peser une revendication de piratage visant la Commission de la carte de presse.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Défense américaine : le Sénat bloque la loi qui devait débloquer 28,5 milliards de dollars de travaux",
+      "link": "https://armees.com/budget-militaire-americain-senat-travaux-pentagone/",
+      "pubDate": "2026-12-21T12:45:00.000Z",
+      "description": "Les États-Unis ont voté les crédits pour construire des casernes, des logements militaires et des écoles. Reste à obtenir l’autorisation de les dépenser. En bloquant la loi annuelle de défense, dimanche 20 décembre 2026, le Sénat américain vient de compliquer sérieusement les affaires du Pentagone.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»",
+      "link": "https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/",
+      "pubDate": "2026-12-21T12:12:56.000Z",
+      "description": "Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 1948 au profit d’un Conseil nordique, tenu éloigné des questions militaires. En outre, l’adhésion d’Oslo et de Copenhague...\nCet article Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power» est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "L’aventure européenne continue pour HYDIS et Aquila",
+      "link": "https://forcesoperations.com/laventure-europeenne-continue-pour-hydis-et-aquila/",
+      "pubDate": "2026-12-21T11:23:50.000Z",
+      "description": "Ce sera donc HYDIS2DP. Retenue face au consortium germano-espagnol HYDEF2, l'équipe emmenée par MBDA poursuivra le développement d'une capacité d'interception des menaces hypersoniques et balistiques avec l'appui financier de l'Europe. Focus sur une solution dont l'envol est prévu pour la fin de la décennie. \nThe post L’aventure européenne continue pour HYDIS et Aquila appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "L’Italie commande un navire espion de 8 300 tonnes pour surveiller les mers",
+      "link": "https://armees.com/italie-navire-espion-clara-renseignement-marine/",
+      "pubDate": "2026-12-21T09:42:23.000Z",
+      "description": "La marine italienne disposera en 2034 d’un nouveau bâtiment de renseignement capable de coordonner des drones aériens, navals et sous-marins. Baptisé Clara selon la presse spécialisée italienne, il pourrait être rejoint dès l’année suivante par un deuxième exemplaire.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Mirage 2000, missiles SCALP : Éric Coquerel précise la ligne de LFI sur l’aide militaire à l’Ukraine",
+      "link": "https://armees.com/ukraine-mirage-2000-scalp-eric-coquerel-aide-militaire/",
+      "pubDate": "2026-12-21T09:37:17.000Z",
+      "description": "Sur France Inter le 21 décembre 2026, Éric Coquerel soutient la poursuite des livraisons d'armes permettant à l'Ukraine de protéger son territoire, notamment les Mirage 2000. Il réitère en revanche l'opposition de LFI aux frappes de longue portée en Russie.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Gaza : Jean-Noël Barrot franchit une frontière interdite aux ministres étrangers depuis trois ans",
+      "link": "https://armees.com/gaza-jean-noel-barrot-visite-historique-frontiere-israel/",
+      "pubDate": "2026-12-21T09:22:18.000Z",
+      "description": "Il aura fallu attendre plus de trois ans après les attaques du Hamas contre Israël pour qu’un ministre étranger des Affaires étrangères entre dans la bande de Gaza. Ce lundi 21 décembre 2026, c’est le Français Jean-Noël Barrot qui a franchi le point de passage de Kerem Shalom, accompagné de responsables israéliens. Une visite aussi brève qu’historique.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cuba : les démocrates veulent empêcher Trump d’intervenir sans l’accord du Congrès",
+      "link": "https://armees.com/cuba-trump-intervention-militaire-congres/",
+      "pubDate": "2026-12-21T09:10:00.000Z",
+      "description": "Alors que le Pentagone étudie les modalités d’une possible opération militaire à Cuba, les démocrates américains entendent reprendre la main sur les pouvoirs de guerre du président. Leur retour aux commandes du Congrès en janvier 2027 pourrait modifier le rapport de force avec la Maison-Blanche.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Explosion de Beyrouth : l’ancien chef de l’armée devant le juge, onze ans après la demande d’analyse du nitrate",
+      "link": "https://armees.com/explosion-beyrouth-armee-libanaise-kahwagi-nitrate/",
+      "pubDate": "2026-12-21T08:56:46.000Z",
+      "description": "Dès 2015, l’état-major libanais demandait une analyse du nitrate d’ammonium entreposé au port de Beyrouth. Ce 21 décembre, Jean Kahwagi et l’ancien directeur du renseignement militaire Camille Daher se sont présentés au palais de justice.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Russie réactive une ancienne base soviétique face aux drones ukrainiens",
+      "link": "https://armees.com/russie-base-militaire-sovietique-baltique-drones/",
+      "pubDate": "2026-12-21T08:10:00.000Z",
+      "description": "Deux plateformes pour hélicoptères, de nouveaux bâtiments et un port en cours de rénovation. Dans le golfe de Finlande, la Russie transforme une ancienne position de la marine soviétique. Les attaques ukrainiennes contre ses infrastructures pétrolières pourraient expliquer ce regain d'activité militaire.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Ukraine : jusqu’à 40 semaines pour réparer les F-16, les Pays-Bas veulent reprendre la main",
+      "link": "https://armees.com/ukraine-f16-maintenance-retards-belgique-pays-bas/",
+      "pubDate": "2026-12-21T07:45:00.000Z",
+      "description": "Sur les 43 avions de combat livrés par les Pays-Bas et le Danemark à l’Ukraine, moins de dix seraient aujourd’hui opérationnels. Alors que les chasseurs américains sont de plus en plus sollicités pour intercepter les drones russes, les délais de maintenance s’allongent en Belgique. La Haye envisage de rouvrir des ateliers auxquels elle avait renoncé en passant au F-35.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Israël : 43 policiers blessés, les forces de l’ordre face aux partisans de Netanyahou",
+      "link": "https://armees.com/israel-police-manifestations-netanyahou-violences/",
+      "pubDate": "2026-12-21T07:39:15.000Z",
+      "description": "Des pierres, des barres de fer, des incendies et des policiers contraints de demander des renforts. La manifestation organisée samedi 19 décembre 2026 à Tel-Aviv contre le nouveau gouvernement israélien a dégénéré. Pour les forces de sécurité, la situation se complique d’autant plus que leur ancien ministre appelle désormais les fonctionnaires à désobéir à certains ordres.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Sabotages en Pologne : la Russie accusée de recruter des « agents jetables »",
+      "link": "https://armees.com/sabotage-russie-pologne-agents-jetables/",
+      "pubDate": "2026-12-21T07:35:00.000Z",
+      "description": "Faire exploser une voie ferrée, incendier des infrastructures ou surveiller des installations militaires sans envoyer ses propres espions sur le terrain. Voilà la stratégie que les autorités polonaises attribuent aux services de renseignement russes. Plus de 50 opérations de sabotage et de déstabilisation auraient déjà été recensées dans le pays.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Turntag, la dixième cyberarme industrielle connue, fait son apparition aux États-Unis",
+      "link": "https://armees.com/turntag-cyberarme-industrielle-etats-unis-iran/",
+      "pubDate": "2026-12-21T07:20:00.000Z",
+      "description": "Seize ans après la découverte de Stuxnet, les spécialistes de la cybersécurité ont identifié une dixième famille de logiciels malveillants conçus pour intervenir sur des systèmes industriels. Utilisée contre des infrastructures américaines, Turntag illustre la diffusion de capacités de sabotage informatique dont l’origine exacte reste à déterminer.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Terrorisme : la DGSI confrontée à la menace du « nihilisme violent »",
+      "link": "https://armees.com/nihilisme-violent-dgsi-menace-terroriste/",
+      "pubDate": "2026-12-21T07:15:00.000Z",
+      "description": "L’interpellation de deux jeunes hommes de 17 et 18 ans, soupçonnés de préparer plusieurs attaques terroristes en France, illustre l’émergence d’une menace particulièrement difficile à caractériser pour les services de renseignement. Entre références néonazies, fascination pour le djihadisme et radicalisation numérique, les frontières idéologiques traditionnelles du terrorisme se brouillent.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’Allemagne achète 400 missiles Patriot destinés à son armée, à l’OTAN et à l’Ukraine",
+      "link": "https://armees.com/lallemagne-achete-400-missiles-patriot-destines-a-son-armee-a-lotan-et-a-lukraine/",
+      "pubDate": "2026-12-21T07:05:44.000Z",
+      "description": "Deux milliards d'euros, 400 missiles, et une tension jusqu'à la dernière heure avant signature. Derrière ce contrat Patriot se cache un bras de fer budgétaire qui menace déjà les prochaines commandes d'armement allemandes.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Chine : un mystérieux avion de chasse apparaît en vol, le F-35B américain a-t-il trouvé son rival ?",
+      "link": "https://armees.com/chine-mysterieux-avion-chasse-furtif-rival-f35b/",
+      "pubDate": "2026-12-21T07:00:00.000Z",
+      "description": "Moins de deux ans après les premières images de ses deux chasseurs de sixième génération, la Chine intrigue une nouvelle fois les spécialistes de l’aviation militaire. Un avion de combat monoréacteur jusqu’ici inconnu aurait été photographié en vol dans le sud-ouest du pays. Et l’une des hypothèses avancées aurait de quoi intéresser tout particulièrement la marine américaine.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "De petits dinosaures fossiles en Chine reconnus comme des bébés ankylosaures",
+      "link": "https://armees.com/de-petits-dinosaures-fossiles-en-chine-reconnus-comme-des-bebes-ankylosaures/",
+      "pubDate": "2026-12-21T06:35:46.000Z",
+      "description": "Pendant vingt ans, ces fossiles minuscules passaient pour une espèce naine d'ankylosaure. La vérité révélée par leurs os raconte une tout autre histoire, celle d'un bébé disparu juste après l'éclosion.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
       "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
-      "pubDate": "2026-12-21T05:41:26.000Z",
-      "description": "L’arrivée officielle de l’Allemagne, le 18 décembre, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
+      "pubDate": "2026-12-21T05:41:24.000Z",
+      "description": "L’arrivée officielle de l’Etat allemand, vendredi, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Pont de Crimée : l’Ukraine revendique plus de 20 frappes et paralyse le trafic ferroviaire",
-      "link": "https://armees.com/pont-crimee-frappes-ukraine-trafic-ferroviaire/",
-      "pubDate": "2026-12-21T05:35:00.000Z",
-      "description": "Après avoir détruit une partie du tablier routier en novembre, l’Ukraine s’est attaquée à la liaison ferroviaire du pont de Kertch. Une nouvelle offensive menée dans la nuit du 19 au 20 décembre 2026 a contraint les autorités russes à suspendre la circulation des trains. Kiev affirme avoir rendu l’infrastructure inutilisable.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’usine serbe que la Russie est soupçonnée d’avoir fait exploser fournissait aussi KNDS France",
-      "link": "https://armees.com/explosion-usine-serbie-russie-gru-explosifs-knds-france/",
-      "pubDate": "2026-12-21T05:15:00.000Z",
-      "description": "Deux jours avant l’expédition prévue de 16 tonnes d’explosifs à un industriel tchèque qui fournit l’Ukraine, l’usine serbe Prva Iskra a été dévastée par une série d’explosions. Les renseignements américains soupçonnent désormais les services secrets militaires russes. Parmi les clients de l’entreprise serbe figurait également le fabricant français du canon Caesar.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaque contre Leclerc : pourquoi les fichiers clients intéressent autant les pirates",
-      "link": "https://armees.com/cyberattaque-leclerc-donnees-personnelles-ingenierie-sociale/",
-      "pubDate": "2026-12-21T05:05:00.000Z",
-      "description": "Des noms, des adresses, des dates de naissance et des numéros de téléphone. La cyberattaque qui vient de frapper E.Leclerc rappelle combien les fichiers de la grande distribution constituent une ressource précieuse pour les cybercriminels. Leur exploitation peut se poursuivre bien après la fermeture des accès frauduleux.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaque contre le Crédit Mutuel Arkéa : neuf mises en examen pour un casse à 220 millions d’euros",
-      "link": "https://armees.com/cyberattaque-credit-mutuel-arkea-neuf-mises-examen/",
-      "pubDate": "2026-12-21T04:45:00.000Z",
-      "description": "Le piratage du Crédit Mutuel Arkéa, révélé début novembre, pourrait avoir occasionné un préjudice de 220 millions d’euros. Neuf personnes ont été mises en examen dans cette affaire qui illustre les capacités offensives de la cybercriminalité organisée face aux infrastructures financières françaises.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Starship : SpaceX veut récupérer sa fusée en deux temps, à 22 heures d’intervalle",
-      "link": "https://armees.com/starship-spacex-double-recuperation-lanceur-orbital/",
-      "pubDate": "2026-12-21T04:30:00.000Z",
-      "description": "Le seizième vol d’essai de Starship, reporté dimanche 20 décembre 2026 à la suite d’un incident technique au sol, doit permettre à SpaceX de démontrer sa capacité à récupérer les deux étages d’un lanceur orbital. Une opération particulièrement complexe qui mobilisera notamment trois satellites chargés de surveiller l’état du vaisseau depuis l’espace.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Saint-Cyr : trois années de formation racontées en images",
-      "link": "https://armees.com/saint-cyr-hommage-pierre-joubert-album-illustre/",
-      "pubDate": "2026-12-20T15:30:01.000Z",
-      "description": "Paru le 19 décembre aux Éditions Craal, un album de Jean-Baptiste Giraud suit la formation d’une promotion de l’École spéciale militaire de Saint-Cyr pendant trois ans, de la première chambrée ...",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Pour le combat décentralisé et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers",
@@ -87,27 +171,6 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Avec ses Rafale, l’armée de l’air française ne pourrait pas résister plus de trois jours dans un conflit très intense",
-      "link": "https://armees.com/avec-ses-rafale-larmee-de-lair-francaise-ne-pourrait-pas-resister-plus-de-trois-jours-dans-un-conflit-tres-intense/",
-      "pubDate": "2026-12-20T07:05:25.000Z",
-      "description": "Trois jours. C'est tout ce que tiendraient nos forces aériennes face à un conflit de haute intensité, selon un rapport glaçant de l'Ifri. Stocks insuffisants, avions dépassés face aux chasseurs furtifs : la France jouerait-elle en deuxième division ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Des neurones humains cultivés en laboratoire pilotent un chien robot, les débuts de l’informatique biologique",
-      "link": "https://armees.com/des-neurones-humains-cultives-en-laboratoire-pilotent-un-chien-robot-les-debuts-de-linformatique-biologique/",
-      "pubDate": "2026-12-20T06:35:09.000Z",
-      "description": "Des neurones humains cultivés sur puce ont déjà guidé un robot vers sa cible. 4 000 heures d'entraînement plus tard, la frontière entre biologie et machine n'a jamais semblé aussi fine.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pour surpasser le Rafale, l’Allemagne s’associe à l’Espagne et à la Suède : ce trio remet en cause l’indépendance militaire française",
-      "link": "https://armees.com/pour-surpasser-le-rafale-lallemagne-sassocie-a-lespagne-et-a-la-suede-ce-trio-remet-en-cause-lindependance-militaire-francaise/",
-      "pubDate": "2026-12-20T06:05:13.000Z",
-      "description": "Dassault et Airbus claquent la porte du même programme : la France se retrouve seule, pendant que Berlin et Madrid filent vers un chasseur sans elle. Et la Suède pourrait tout changer.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
       "link": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html",
       "pubDate": "2026-12-20T05:00:47.000Z",
@@ -115,32 +178,11 @@
       "sourceKey": "geo"
     },
     {
-      "title": "KNDS : la France et l’Allemagne détiennent désormais chacune la moitié du groupe",
-      "link": "https://armees.com/knds-france-allemagne-parite-effective-kfw-decembre-2026/",
-      "pubDate": "2026-12-19T16:51:32.000Z",
-      "description": "La KfW a acquis 50 % de KNDS pour le compte de l’État allemand. La parité entre Paris et Berlin devient effective ; l’introduction en Bourse reste un objectif pour 2027.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre du Liban : les mémoires d’un volontaire français",
-      "link": "https://armees.com/guerre-liban-thibaut-la-tocnaye-memoires-volontaire-francais/",
-      "pubDate": "2026-12-19T16:35:16.000Z",
-      "description": "Deux ans dans les Forces libanaises, puis des décennies à suivre le pays du Cèdre : les mémoires de Thibaut de La Tocnaye donnent une lecture de la guerre à hauteur d’homme.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS",
       "link": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
       "pubDate": "2026-12-19T14:32:13.000Z",
       "description": "L’introduction en Bourse de KNDS attendra, malgré l’accord trouvé en juin dernier par Paris et Berlin sur la «gouvernance et la stratégie» du spécialiste franco-allemand de l’armement terrestre. Afin de permettre à la famille Bode-Wegmann, de se désengager du capital de KNDS, il fut convenu que le gouvernement fédéral allemand allait acquérir 40 % des...\nCet article Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Cap sur 2027 : prédictions de sécurité et perspectives sur les menaces",
-      "link": "https://armees.com/cybersecurite-2027-predictions-fortinet/",
-      "pubDate": "2026-12-19T12:30:00.000Z",
-      "description": "En 2027, les assaillants comme les systèmes d’entreprise opéreront à la vitesse de la machine, et les décideurs se heurteront à un arbitrage délicat : tirer pleinement parti de l’intelligence ...",
-      "sourceKey": "armees_com"
     },
     {
       "title": "La construction des infrastructures dédiées à un 6e escadron de Rafale a commencé sur la base aérienne d’Orange",
@@ -164,39 +206,11 @@
       "sourceKey": "geo"
     },
     {
-      "title": "Macédoine du Nord : l’UE approuve 20 millions d’euros d’aide, portant le total à 58 millions",
-      "link": "https://armees.com/macedoine-nord-aide-ue-20-millions-facilite-paix-decembre-2026/",
-      "pubDate": "2026-12-19T08:48:13.000Z",
-      "description": "Le Conseil de l’Union européenne a approuvé le 18 décembre une quatrième aide bilatérale à la Macédoine du Nord au titre de la Facilité européenne pour la paix. Elle porte le soutien annoncé à 58 millions d’euros depuis 2023.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
       "link": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
       "pubDate": "2026-12-19T08:40:24.000Z",
       "description": "« En faisant entrer l’Etat fédéral au capital de KNDS, nous assurons les capacités de défense de l’Allemagne sur le plan stratégique », a salué la ministre de l’économie, Katherina Reiche.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Comment retrouver l’application officielle d’Armées.com sur iPhone et Android",
-      "link": "https://armees.com/installer-application-officielle-armees-iphone-android/",
-      "pubDate": "2026-12-19T07:39:50.000Z",
-      "description": "Les liens officiels pour installer gratuitement l’application Armées.com depuis votre iPhone ou votre téléphone Android.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Ukraine reçoit de nouveaux intercepteurs pour neutraliser les drones Shahed à moteur à réaction de la Russie",
-      "link": "https://armees.com/lukraine-recoit-de-nouveaux-intercepteurs-pour-neutraliser-les-drones-shahed-a-moteur-a-reaction-de-la-russie/",
-      "pubDate": "2026-12-19T07:05:00.000Z",
-      "description": "De nouveaux drones intercepteurs arrivent en Ukraine pour contrer les Shahed russes, mais les Patriot promis dès septembre se font toujours attendre. Zelensky hausse le ton face aux retards qui mettent plusieurs régions en danger.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un OVNI mystérieux observé par la NASA réalise une manœuvre déconcertante à proximité du soleil",
-      "link": "https://armees.com/un-ovni-mysterieux-observe-par-la-nasa-realise-une-manoeuvre-deconcertante-a-proximite-du-soleil/",
-      "pubDate": "2026-12-19T06:35:32.000Z",
-      "description": "Un objet mystère frôle le Soleil, disparaît, puis revient trois jours plus tard au même endroit. Débris, Mercure ou autre chose ? Même les experts hésitent encore.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR",
@@ -246,13 +260,6 @@
       "pubDate": "2026-12-17T21:06:38.000Z",
       "description": "Le chef d’état-major cubain, Roberto Legra Sotolongo, a fait état, devant le Parlement de l’île, d’« un niveau accru d’activités de reconnaissance de toutes sortes contre Cuba » par les Etats-Unis depuis février 2026, en particulier à l’aide de drones et d’avions espions.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Le futur système européen de défense aérienne s’appuiera sur le missile hypersonique AQUILA de MBDA",
-      "link": "https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/",
-      "pubDate": "2026-12-17T18:41:19.000Z",
-      "description": "En juillet 2022, à la surprise générale, la Commission européenne désigna le groupe espagnol SENER Aeroespacial pour coordonner le projet d’intercepteur d’armes hypersoniques EU HYDEF [pour European Hypersonic Defence Interceptor] qui, financé par le Fonds européen de défense [FEDef], était soutenu par l’Espagne, l’Allemagne [avec Diehl Defence], la Belgique, la Pologne, la République tchèque, la...\nCet article Le futur système européen de défense aérienne s’appuiera sur le missile hypersonique AQUILA de MBDA est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "La mobilité légère sous le sapin de l’armée de Terre",
@@ -379,13 +386,6 @@
       "pubDate": "2026-12-03T10:00:15.000Z",
       "description": "La course à l’optronique est un marqueur important de la compétition à laquelle se livrent les deux géants français de la défense, constate Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Arquus à la charge sur le successeur du Leclerc",
-      "link": "https://forcesoperations.com/arquus-a-la-charge-sur-le-successeur-du-leclerc/",
-      "pubDate": "2026-12-03T08:28:56.000Z",
-      "description": "Et si Arquus était la clef pour motoriser cette capacité de char intermédiaire recherchée par l'armée de Terre ? Allié à un grand groupe français, l'industriel pousse aujourd'hui une solution plus souveraine pour un char plus compact.  Le feuilleton « CAPINT » continue. Après le positionnement ministériel, au tour dArquus de dévoiler en partie son jeu. Véhiculier […]\nThe post Arquus à la charge sur le successeur du Leclerc appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
