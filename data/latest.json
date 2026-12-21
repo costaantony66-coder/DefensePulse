@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:04:34.301Z",
+  "generatedAt": "2026-12-21T05:46:54.372Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,48 @@
     }
   ],
   "items": [
+    {
+      "title": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
+      "pubDate": "2026-12-21T05:41:26.000Z",
+      "description": "L’arrivée officielle de l’Allemagne, le 18 décembre, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Pont de Crimée : l’Ukraine revendique plus de 20 frappes et paralyse le trafic ferroviaire",
+      "link": "https://armees.com/pont-crimee-frappes-ukraine-trafic-ferroviaire/",
+      "pubDate": "2026-12-21T05:35:00.000Z",
+      "description": "Après avoir détruit une partie du tablier routier en novembre, l’Ukraine s’est attaquée à la liaison ferroviaire du pont de Kertch. Une nouvelle offensive menée dans la nuit du 19 au 20 décembre 2026 a contraint les autorités russes à suspendre la circulation des trains. Kiev affirme avoir rendu l’infrastructure inutilisable.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’usine serbe que la Russie est soupçonnée d’avoir fait exploser fournissait aussi KNDS France",
+      "link": "https://armees.com/explosion-usine-serbie-russie-gru-explosifs-knds-france/",
+      "pubDate": "2026-12-21T05:15:00.000Z",
+      "description": "Deux jours avant l’expédition prévue de 16 tonnes d’explosifs à un industriel tchèque qui fournit l’Ukraine, l’usine serbe Prva Iskra a été dévastée par une série d’explosions. Les renseignements américains soupçonnent désormais les services secrets militaires russes. Parmi les clients de l’entreprise serbe figurait également le fabricant français du canon Caesar.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaque contre Leclerc : pourquoi les fichiers clients intéressent autant les pirates",
+      "link": "https://armees.com/cyberattaque-leclerc-donnees-personnelles-ingenierie-sociale/",
+      "pubDate": "2026-12-21T05:05:00.000Z",
+      "description": "Des noms, des adresses, des dates de naissance et des numéros de téléphone. La cyberattaque qui vient de frapper E.Leclerc rappelle combien les fichiers de la grande distribution constituent une ressource précieuse pour les cybercriminels. Leur exploitation peut se poursuivre bien après la fermeture des accès frauduleux.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaque contre le Crédit Mutuel Arkéa : neuf mises en examen pour un casse à 220 millions d’euros",
+      "link": "https://armees.com/cyberattaque-credit-mutuel-arkea-neuf-mises-examen/",
+      "pubDate": "2026-12-21T04:45:00.000Z",
+      "description": "Le piratage du Crédit Mutuel Arkéa, révélé début novembre, pourrait avoir occasionné un préjudice de 220 millions d’euros. Neuf personnes ont été mises en examen dans cette affaire qui illustre les capacités offensives de la cybercriminalité organisée face aux infrastructures financières françaises.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Starship : SpaceX veut récupérer sa fusée en deux temps, à 22 heures d’intervalle",
+      "link": "https://armees.com/starship-spacex-double-recuperation-lanceur-orbital/",
+      "pubDate": "2026-12-21T04:30:00.000Z",
+      "description": "Le seizième vol d’essai de Starship, reporté dimanche 20 décembre 2026 à la suite d’un incident technique au sol, doit permettre à SpaceX de démontrer sa capacité à récupérer les deux étages d’un lanceur orbital. Une opération particulièrement complexe qui mobilisera notamment trois satellites chargés de surveiller l’état du vaisseau depuis l’espace.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Saint-Cyr : trois années de formation racontées en images",
       "link": "https://armees.com/saint-cyr-hommage-pierre-joubert-album-illustre/",
@@ -157,27 +199,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "L’Ukraine touche le pont stratégique de Poutine lors d’une attaque plusieurs semaines après son effondrement",
-      "link": "https://armees.com/lukraine-touche-le-pont-strategique-de-poutine-lors-dune-attaque-plusieurs-semaines-apres-son-effondrement/",
-      "pubDate": "2026-12-19T06:05:41.000Z",
-      "description": "Six impacts, des missiles Neptune, une arche touchée : le pont de Crimée encaisse une nouvelle attaque nocturne. Circulation coupée un mois entier, trafic ferroviaire suspendu. Poutine avait pourtant promis sa reconstruction... Kyiv semble loin d'avoir dit son dernier mot.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Liban : après la FINUL, ce que le Conseil de sécurité doit encore décider",
-      "link": "https://armees.com/liban-finul-resolution-2844-decision-soutien-mars-2027/",
-      "pubDate": "2026-12-19T04:50:57.000Z",
-      "description": "Le Conseil de sécurité de l’ONU a adopté le 18 décembre la résolution 2844 sans prolonger le mandat de la FINUL. Le texte encadre la transition et fixe au 31 mars 2027 l’échéance pour une décision sur le futur soutien international au Liban.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Gabriel Attal propose un livre blanc de la défense en 2027, avec les enseignements de la guerre en Ukraine",
-      "link": "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/",
-      "pubDate": "2026-12-18T20:19:17.000Z",
-      "description": "Depuis Kyiv, le candidat à la présidentielle Gabriel Attal a proposé sur BFMTV, le 18 décembre 2026, de revoir les programmes militaires français et de placer l’innovation au cœur du réarmement. Il soutient aussi le développement d’une capacité antibalistique ukraino-européenne.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR",
       "link": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
       "pubDate": "2026-12-18T18:42:50.000Z",
@@ -197,20 +218,6 @@
       "pubDate": "2026-12-18T15:33:45.000Z",
       "description": "En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de systèmes de défense aérienne SAMP/T NG [Sol-Air Moyenne Portée / Terrestre de Nouvelle Génération] par le Danemark venait d’entrer en vigueur… Mais sans préciser le nombre d’exemplaires commandés. Pour rappel, décidé à rebâtir une capacité...\nCet article Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30 est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Russie : Poutine aurait encore augmenté les effectifs de son armée, pour la cinquième fois en 2026",
-      "link": "https://armees.com/russie-poutine-augmentation-effectifs-armee-decembre/",
-      "pubDate": "2026-12-18T14:03:34.000Z",
-      "description": "Les forces armées russes pourraient bientôt compter 1 552 700 postes militaires, pour un effectif total de plus de 2,44 millions de personnes. Une nouvelle hausse, relativement modeste au regard des précédentes décisions de Vladimir Poutine, qui reste à confirmer officiellement.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Flotte fantôme russe : la Marine espagnole contrôle un pétrolier sans nationalité dans le golfe d’Aden",
-      "link": "https://armees.com/flotte-fantome-russe-marine-espagnole-md-miranda/",
-      "pubDate": "2026-12-18T12:12:39.000Z",
-      "description": "Les militaires espagnols de l’opération européenne Atalanta sont montés à bord du MD Miranda, un pétrolier sous sanctions européennes soupçonné d’appartenir à la flotte fantôme russe. Le contrôle a confirmé que le navire naviguait sans pavillon valide. Ce qui ne l’a pas empêché de poursuivre sa route.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le Danemark investit plus d’un milliard d’euros dans des systèmes de défense antiaérienne franco-italiens",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/economie/article/2026/11/27/thales-confirme-son-statut-de-nouvel-ogre-de-l-industrie-francaise-de-defense-en-rachetant-lumibird_6815892_3234.html",
       "pubDate": "2026-11-27T15:45:04.000Z",
       "description": "Quatre mois après avoir mis la main sur le fabricant de drones navals Exail, le groupe va s’emparer du spécialiste hexagonal des lasers. Une façon de réinvestir ses bénéfices et de rester dans la course aux technologies militaires.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Pologne : l’armée annonce qu’elle utilisera l’IA de l’entreprise américaine Palantir",
-      "link": "https://www.lemonde.fr/international/article/2026/11/27/en-pologne-l-armee-choisit-l-ia-de-palantir-pour-l-aide-a-la-decision_6815890_3210.html",
-      "pubDate": "2026-11-27T15:43:40.000Z",
-      "description": "La firme américaine n’aura accès ni au système ni aux informations qu’il contiendra, a souligné le ministre de la défense polonais, parlant d’un « moment historique ».",
       "sourceKey": "geo"
     }
   ]
