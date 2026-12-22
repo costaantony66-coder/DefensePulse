@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:00:23.874Z",
+  "generatedAt": "2026-12-22T09:58:43.663Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,104 @@
     }
   ],
   "items": [
+    {
+      "title": "Le chimiste tué près de Téhéran dirigeait le programme d’armes chimiques iranien, selon Axios",
+      "link": "https://armees.com/iran-reza-shahrabi-farahani-armes-chimiques-axios/",
+      "pubDate": "2026-12-22T09:10:25.000Z",
+      "description": "Reza Shahrabi Farahani et son chauffeur ont été tués dimanche 20 décembre à Safadasht. Trois sources interrogées par le média américain attribuent au chercheur la direction d’un programme militaire dont Téhéran conteste l’existence.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La visite d’Emmanuel Macron au Liban clôt dix ans de règne",
+      "link": "https://armees.com/macron-liban-finul-retrait-mission-multinationale-2026/",
+      "pubDate": "2026-12-22T09:00:00.000Z",
+      "description": "Emmanuel Macron a conclu son dernier Noël avec les troupes françaises en Liban, appelant à une nouvelle mission multinationale pour éviter un vide sécuritaire après le retrait de la Finul.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La NASA veut que l’armée américaine protège ses astronautes jusqu’à la Lune",
+      "link": "https://armees.com/nasa-space-force-protection-astronautes-lune/",
+      "pubDate": "2026-12-22T08:30:00.000Z",
+      "description": "Les astronautes américains qui retourneront sur la Lune pourront-ils compter sur une protection militaire ? Pour Jared Isaacman, le patron de la NASA, celle-ci est désormais indispensable. Et la Space Force américaine a déjà commencé à travailler sur la question.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un AirTag dans les toilettes du HMS Prince of Wales ? La Royal Navy enquête",
+      "link": "https://armees.com/airtag-hms-prince-of-wales-enquete/",
+      "pubDate": "2026-12-22T08:27:00.000Z",
+      "description": "Deux humoristes australiens invités à bord disent avoir laissé une balise Apple sur le porte-avions britannique. La marine a annoncé le 21 décembre qu’elle n’en avait trouvé aucune trace. La visite, elle, remonte à juillet 2025.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’Ukraine reçoit un 12e système IRIS-T allemand",
+      "link": "https://armees.com/iris-t-slm-defense-aerienne-ukraine-capacites-tactiques/",
+      "pubDate": "2026-12-22T08:15:00.000Z",
+      "description": "L'Ukraine renforce sa défense aérienne avec la livraison du 12e système IRIS-T SLM, alors que la Russie déploie son radar Kholm. Ce soutien allemand, crucial dans un contexte de pénurie de munitions pour les systèmes Patriot et NASAMS, marque un tournant stratégique pour Kiev.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Renseignement : cette police anti-IA peut-elle protéger les informations sensibles des militaires ?",
+      "link": "https://armees.com/sans-ai-renseignement-osint-protection-informations-militaires/",
+      "pubDate": "2026-12-22T07:45:00.000Z",
+      "description": "Une police d'écriture conçue pour empêcher la collecte automatisée des textes vient d'être lancée en Australie. Sur le papier, Sans AI présente un intérêt évident face au développement des outils de renseignement en sources ouvertes. Ses premières mises à l'épreuve révèlent toutefois une limite fondamentale dès lors qu'un renseignement intéresse particulièrement celui qui le recherche.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : Abramovitch aurait soutenu le réseau qui finance les achats russes à l’étranger",
+      "link": "https://armees.com/guerre-ukraine-abramovitch-a7-financement-industrie-militaire-russe/",
+      "pubDate": "2026-12-22T07:33:00.000Z",
+      "description": "Derrière les importations de composants indispensables à l’effort de guerre russe se trouve une infrastructure financière capable de fonctionner malgré les sanctions occidentales. Baptisée A7, elle aurait bénéficié du soutien personnel de Roman Abramovitch auprès de Vladimir Poutine, selon une enquête du Financial Times.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un sous-marin allemand refait surface après 106 ans sous l’eau, déclenchant une polémique",
+      "link": "https://armees.com/un-sous-marin-allemand-refait-surface-apres-106-ans-sous-leau-declenchant-une-polemique/",
+      "pubDate": "2026-12-22T07:05:06.000Z",
+      "description": "Deux musées allemands, un sous-marin centenaire, et près de 200 000 euros de factures qui ne s'accordent pas. Entre pièce historique démontée et accusations croisées, l'affaire du U 16 pourrait finir devant un tribunal.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Irak, une frappe américaine tue trois Iraniens sur la route de Bagdad",
+      "link": "https://armees.com/irak-frappe-americaine-drone-trois-iraniens/",
+      "pubDate": "2026-12-22T06:50:00.000Z",
+      "description": "L’armée américaine a frappé un véhicule circulant dans le sud de l’Irak, lundi 21 décembre 2026. Trois ressortissants iraniens ont été tués dans cette opération qui aurait visé des responsables de groupes armés soutenus par Téhéran.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Des images satellites dévoilent l’activité russe sur une petite île du golfe de Finlande, suscitant des inquiétudes quant à des opérations de drones ou de brouillage électronique aux portes de l’Otan",
+      "link": "https://armees.com/des-images-satellites-devoilent-lactivite-russe-sur-une-petite-ile-du-golfe-de-finlande-suscitant-des-inquietudes-quant-a-des-operations-de-drones-ou-de-brouillage-electronique-aux-portes-de-lota/",
+      "pubDate": "2026-12-22T06:35:54.000Z",
+      "description": "Une île oubliée depuis 80 ans, des héliports qui sortent de terre, et des pays de l'OTAN juste en face. Que prépare vraiment Moscou sur ce bout de terre grand comme un mouchoir de poche ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "ONU : les grandes puissances incapables de s’entendre, une ancienne responsable des opérations de paix appelée en renfort",
+      "link": "https://armees.com/onu-conseil-securite-blocage-guterres-catherine-pollard/",
+      "pubDate": "2026-12-22T06:30:00.000Z",
+      "description": "Après onze tentatives infructueuses pour désigner le successeur d’António Guterres, les cinq membres permanents du Conseil de sécurité ont fini par trouver un terrain d’entente. Catherine Pollard, qui a notamment travaillé au financement des opérations de maintien de la paix, pourrait prendre la direction des Nations unies pour deux mois. Le désaccord entre les grandes puissances reste entier.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Intelligence artificielle : Anthropic impose à Claude de vérifier les ordres reçus",
+      "link": "https://armees.com/anthropic-claude-ia-militaire-chaine-commandement/",
+      "pubDate": "2026-12-22T06:10:00.000Z",
+      "description": "Une intelligence artificielle qui transmet un ordre ne dispose pas nécessairement du pouvoir de le donner. Anthropic vient d’inscrire ce principe dans la nouvelle constitution de Claude. Le groupe américain précise également les opérations auxquelles son modèle doit refuser de participer, alors que l’autonomie croissante des systèmes d’intelligence artificielle intéresse directement les armées.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un astéroïde va bientôt passer à proximité de la Terre et on connait la date exacte",
+      "link": "https://armees.com/un-asteroide-va-bientot-passer-a-proximite-de-la-terre-et-on-connait-la-date-exacte/",
+      "pubDate": "2026-12-22T06:05:41.000Z",
+      "description": "Un astéroïde grand comme la tour Eiffel frôlera la Terre en 2029, plus près que certains satellites. Un événement visible à l'œil nu depuis la France, qui ne se reproduira pas avant des millénaires.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Groenland : le gouvernement avait prévu de se disperser si les États-Unis enlevaient son Premier ministre",
+      "link": "https://armees.com/groenland-enlevement-premier-ministre-armee-americaine/",
+      "pubDate": "2026-12-22T04:40:00.000Z",
+      "description": "Comment continuer à gouverner un pays dont le dirigeant aurait été capturé par une armée étrangère ? Au Groenland, la question s’est très sérieusement posée en janvier 2026. Et les membres du gouvernement avaient reçu une consigne pour le moins inhabituelle.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Ukraine : Zaloujny a remis sa démission, mais qui décide de son départ de Londres ?",
       "link": "https://armees.com/ukraine-zaloujny-ambassade-londres-demission-decret/",
@@ -52,13 +150,6 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Russie et OTAN : Gérard Longuet alerte sur le risque d’escalade militaire en Europe",
-      "link": "https://armees.com/russie-otan-gerard-longuet-risque-escalade-militaire-europe/",
-      "pubDate": "2026-12-21T17:24:42.000Z",
-      "description": "Sur LCI, Gérard Longuet évoque le risque d’une escalade militaire en Europe, la pression russe sur les démocraties et la cohésion de l’Alliance atlantique.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le Brésil commande seize avions de combat Gripen E/F de plus",
       "link": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
       "pubDate": "2026-12-21T15:26:03.000Z",
@@ -66,53 +157,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Cyberattaques : la France a simulé une paralysie de ses grandes banques",
-      "link": "https://armees.com/cyberattaques-france-exercice-banques-intelligence-artificielle/",
-      "pubDate": "2026-12-21T14:40:00.000Z",
-      "description": "Alors que les cyberattaques se multiplient contre les établissements financiers français, Bercy et la Banque de France tirent la sonnette d’alarme. Un mois auparavant, plus de 1 600 personnes avaient participé à un exercice simulant une crise informatique majeure, aggravée par l’intelligence artificielle et des opérations de désinformation.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
       "link": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
       "pubDate": "2026-12-21T14:30:02.000Z",
       "description": "Dans une tribune au « Monde », le chercheur Paul Wohrer exhorte les candidats à la présidentielle à faire de la sécurité spatiale une priorité du prochain quinquennat.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Guerre hybride : la Pologne accuse le Centre 16 du FSB d’avoir tenté de saboter ses infrastructures énergétiques",
-      "link": "https://armees.com/pologne-centre-16-fsb-sabotage-infrastructures-energetiques/",
-      "pubDate": "2026-12-21T14:30:00.000Z",
-      "description": "Varsovie et Londres ont désigné une même unité du renseignement russe comme responsable de deux opérations cyber offensives contre leurs secteurs énergétiques respectifs. Le Centre 16 du FSB, jusqu’ici essentiellement connu pour ses activités de cyberespionnage, fait désormais l’objet de nouvelles sanctions britanniques.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Iran : une mystérieuse explosion près de Téhéran ravive les soupçons d’assassinat ciblé",
-      "link": "https://armees.com/iran-assassinat-cible-explosion-teheran-scientifique/",
-      "pubDate": "2026-12-21T14:00:00.000Z",
-      "description": "Un responsable d’une entreprise technologique et son chauffeur ont été tués dimanche 20 décembre 2026 à l’ouest de Téhéran. Deux agences de presse proches des Gardiens de la révolution évoquent un assassinat ciblé. Les circonstances de leur mort rappellent plusieurs opérations menées contre des scientifiques iraniens ces quinze dernières années.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi le nouveau sous-marin nucléaire russe destiné au Pacifique se retrouve-t-il aux portes de l’OTAN ?",
-      "link": "https://armees.com/sous-marin-nucleaire-russe-perm-pacifique-arctique-otan/",
-      "pubDate": "2026-12-21T13:40:00.000Z",
-      "description": "Destiné à renforcer la flotte russe du Pacifique, le sous-marin nucléaire Perm vient de rejoindre une base militaire située à seulement 60 kilomètres de la Norvège. Ce détour géographique, déjà emprunté par plusieurs bâtiments de la marine russe, révèle le rôle central de l’Arctique dans la modernisation des forces sous-marines de Moscou.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Piratage de la carte de presse : une menace pour la sécurité des reporters de guerre",
-      "link": "https://armees.com/piratage-carte-presse-securite-reporters-guerre/",
-      "pubDate": "2026-12-21T13:35:00.000Z",
-      "description": "Des journalistes prennent soin d’effacer leurs traces numériques avant de rejoindre une zone de conflit. Mais que se passe-t-il lorsque leurs coordonnées personnelles, leurs photographies et leurs pseudonymes se retrouvent dans un fichier diffusé sur Internet ? C’est le risque que fait peser une revendication de piratage visant la Commission de la carte de presse.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Défense américaine : le Sénat bloque la loi qui devait débloquer 28,5 milliards de dollars de travaux",
-      "link": "https://armees.com/budget-militaire-americain-senat-travaux-pentagone/",
-      "pubDate": "2026-12-21T12:45:00.000Z",
-      "description": "Les États-Unis ont voté les crédits pour construire des casernes, des logements militaires et des écoles. Reste à obtenir l’autorisation de les dépenser. En bloquant la loi annuelle de défense, dimanche 20 décembre 2026, le Sénat américain vient de compliquer sérieusement les affaires du Pentagone.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»",
@@ -127,55 +176,6 @@
       "pubDate": "2026-12-21T11:23:50.000Z",
       "description": "Ce sera donc HYDIS2DP. Retenue face au consortium germano-espagnol HYDEF2, l'équipe emmenée par MBDA poursuivra le développement d'une capacité d'interception des menaces hypersoniques et balistiques avec l'appui financier de l'Europe. Focus sur une solution dont l'envol est prévu pour la fin de la décennie. \nThe post L’aventure européenne continue pour HYDIS et Aquila appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "L’Italie commande un navire espion de 8 300 tonnes pour surveiller les mers",
-      "link": "https://armees.com/italie-navire-espion-clara-renseignement-marine/",
-      "pubDate": "2026-12-21T09:42:23.000Z",
-      "description": "La marine italienne disposera en 2034 d’un nouveau bâtiment de renseignement capable de coordonner des drones aériens, navals et sous-marins. Baptisé Clara selon la presse spécialisée italienne, il pourrait être rejoint dès l’année suivante par un deuxième exemplaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Mirage 2000, missiles SCALP : Éric Coquerel précise la ligne de LFI sur l’aide militaire à l’Ukraine",
-      "link": "https://armees.com/ukraine-mirage-2000-scalp-eric-coquerel-aide-militaire/",
-      "pubDate": "2026-12-21T09:37:17.000Z",
-      "description": "Sur France Inter le 21 décembre 2026, Éric Coquerel soutient la poursuite des livraisons d'armes permettant à l'Ukraine de protéger son territoire, notamment les Mirage 2000. Il réitère en revanche l'opposition de LFI aux frappes de longue portée en Russie.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Gaza : Jean-Noël Barrot franchit une frontière interdite aux ministres étrangers depuis trois ans",
-      "link": "https://armees.com/gaza-jean-noel-barrot-visite-historique-frontiere-israel/",
-      "pubDate": "2026-12-21T09:22:18.000Z",
-      "description": "Il aura fallu attendre plus de trois ans après les attaques du Hamas contre Israël pour qu’un ministre étranger des Affaires étrangères entre dans la bande de Gaza. Ce lundi 21 décembre 2026, c’est le Français Jean-Noël Barrot qui a franchi le point de passage de Kerem Shalom, accompagné de responsables israéliens. Une visite aussi brève qu’historique.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cuba : les démocrates veulent empêcher Trump d’intervenir sans l’accord du Congrès",
-      "link": "https://armees.com/cuba-trump-intervention-militaire-congres/",
-      "pubDate": "2026-12-21T09:10:00.000Z",
-      "description": "Alors que le Pentagone étudie les modalités d’une possible opération militaire à Cuba, les démocrates américains entendent reprendre la main sur les pouvoirs de guerre du président. Leur retour aux commandes du Congrès en janvier 2027 pourrait modifier le rapport de force avec la Maison-Blanche.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Explosion de Beyrouth : l’ancien chef de l’armée devant le juge, onze ans après la demande d’analyse du nitrate",
-      "link": "https://armees.com/explosion-beyrouth-armee-libanaise-kahwagi-nitrate/",
-      "pubDate": "2026-12-21T08:56:46.000Z",
-      "description": "Dès 2015, l’état-major libanais demandait une analyse du nitrate d’ammonium entreposé au port de Beyrouth. Ce 21 décembre, Jean Kahwagi et l’ancien directeur du renseignement militaire Camille Daher se sont présentés au palais de justice.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La Russie réactive une ancienne base soviétique face aux drones ukrainiens",
-      "link": "https://armees.com/russie-base-militaire-sovietique-baltique-drones/",
-      "pubDate": "2026-12-21T08:10:00.000Z",
-      "description": "Deux plateformes pour hélicoptères, de nouveaux bâtiments et un port en cours de rénovation. Dans le golfe de Finlande, la Russie transforme une ancienne position de la marine soviétique. Les attaques ukrainiennes contre ses infrastructures pétrolières pourraient expliquer ce regain d'activité militaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Ukraine : jusqu’à 40 semaines pour réparer les F-16, les Pays-Bas veulent reprendre la main",
-      "link": "https://armees.com/ukraine-f16-maintenance-retards-belgique-pays-bas/",
-      "pubDate": "2026-12-21T07:45:00.000Z",
-      "description": "Sur les 43 avions de combat livrés par les Pays-Bas et le Danemark à l’Ukraine, moins de dix seraient aujourd’hui opérationnels. Alors que les chasseurs américains sont de plus en plus sollicités pour intercepter les drones russes, les délais de maintenance s’allongent en Belgique. La Haye envisage de rouvrir des ateliers auxquels elle avait renoncé en passant au F-35.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
