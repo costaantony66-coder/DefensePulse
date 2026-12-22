@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:57:26.056Z",
+  "generatedAt": "2026-12-22T03:00:23.874Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Ukraine : Zaloujny a remis sa démission, mais qui décide de son départ de Londres ?",
+      "link": "https://armees.com/ukraine-zaloujny-ambassade-londres-demission-decret/",
+      "pubDate": "2026-12-21T22:49:28.000Z",
+      "description": "Le ministre ukrainien des Affaires étrangères a confirmé le 21 décembre que ses services avaient reçu la lettre de Valerii Zaloujny. La présidence avait dit trois jours plus tôt n’avoir reçu aucun courrier. Les deux déclarations ne portent pas sur le même destinataire.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Défense européenne : ce que financent les 61,2 millions d’euros du programme EDIP",
       "link": "https://armees.com/edip-commission-61-millions-premiers-achats-communs-defense-2026/",
@@ -168,13 +175,6 @@
       "link": "https://armees.com/ukraine-f16-maintenance-retards-belgique-pays-bas/",
       "pubDate": "2026-12-21T07:45:00.000Z",
       "description": "Sur les 43 avions de combat livrés par les Pays-Bas et le Danemark à l’Ukraine, moins de dix seraient aujourd’hui opérationnels. Alors que les chasseurs américains sont de plus en plus sollicités pour intercepter les drones russes, les délais de maintenance s’allongent en Belgique. La Haye envisage de rouvrir des ateliers auxquels elle avait renoncé en passant au F-35.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Israël : 43 policiers blessés, les forces de l’ordre face aux partisans de Netanyahou",
-      "link": "https://armees.com/israel-police-manifestations-netanyahou-violences/",
-      "pubDate": "2026-12-21T07:39:15.000Z",
-      "description": "Des pierres, des barres de fer, des incendies et des policiers contraints de demander des renforts. La manifestation organisée samedi 19 décembre 2026 à Tel-Aviv contre le nouveau gouvernement israélien a dégénéré. Pour les forces de sécurité, la situation se complique d’autant plus que leur ancien ministre appelle désormais les fonctionnaires à désobéir à certains ordres.",
       "sourceKey": "armees_com"
     },
     {
