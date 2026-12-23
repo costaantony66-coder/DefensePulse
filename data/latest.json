@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:27:14.199Z",
+  "generatedAt": "2026-12-23T16:50:34.650Z",
   "sources": [
     {
       "key": "opex",
@@ -24,11 +24,116 @@
   ],
   "items": [
     {
+      "title": "La Finlande a abattu un engin volant dans le centre du pays",
+      "link": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
+      "pubDate": "2026-12-23T15:24:40.000Z",
+      "description": "Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas",
+      "link": "https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/",
+      "pubDate": "2026-12-23T15:20:00.000Z",
+      "description": "Entre 2014 et 2021, sur fond de tensions engendrées par l’annexion de la Crimée, Helsinki a recensé, chaque année, entre une et trois violations de son espace aérien par des aéronefs d’État russes, principalement au-dessus du golfe de Finlande. Après le début de la guerre en Ukraine, si leur nombre est resté stable, ces incidents...\nCet article Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Quand un agent IA attaque, la CISA peut aussi aider les entreprises",
+      "link": "https://armees.com/cyberattaques-agents-ia-cisa-entreprises/",
+      "pubDate": "2026-12-23T14:57:00.000Z",
+      "description": "Une entreprise américaine victime d’une intrusion impliquant un agent autonome peut solliciter les spécialistes fédéraux de la cybersécurité. Dans sa note du 22 décembre 2026, la Maison-Blanche précise le rôle de l’agence civile CISA jusque dans les réseaux qui échappent à son autorité directe.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : Moscou menace de riposter massivement à la moindre violation de la trêve",
+      "link": "https://armees.com/ukraine-treve-noel-russie-riposte-mer-noire/",
+      "pubDate": "2026-12-23T14:10:00.000Z",
+      "description": "La Russie assure qu’elle respectera le cessez-le-feu de Noël. Mais le Kremlin prévient que ses militaires réagiront immédiatement à toute tentative ukrainienne de le rompre. Une menace qui concerne également les opérations en mer Noire.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+      "pubDate": "2026-12-23T13:00:09.000Z",
+      "description": "« La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Mais l’arrivée de nouvelles technologies, le retour des guerres et l’endettement du pays menacent ce modèle.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine",
+      "link": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
+      "pubDate": "2026-12-23T11:52:36.000Z",
+      "description": "Aligner plusieurs modèles d’avions de combat n’est sans doute pas pertinent au regard des contraintes en matière de logistique, de maintien en condition opérationnelle et de formation. Pourtant, ayant reçu l’assurance que seize JAS-39 Gripen C/D allaient lui être livrés au début de l’année 2027 alors qu’elle dispose déjà de plusieurs dizaines de F-16 et...\nCet article L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Pourquoi Lieberman veut une force internationale à la frontière entre le Liban et la Syrie",
+      "link": "https://armees.com/liban-lieberman-finul-frontiere-syrie/",
+      "pubDate": "2026-12-23T11:10:00.000Z",
+      "description": "Avigdor Lieberman accuse la FINUL de complicité avec le Hezbollah. Pour intercepter les armes destinées au mouvement, le ministre israélien de la Défense veut qu’une éventuelle nouvelle force internationale au Liban surveille la frontière avec la Syrie.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le futur USS Arkansas a déjà plongé, mais il lui reste des essais à passer",
+      "link": "https://armees.com/uss-arkansas-sous-marin-nucleaire-virginia-livraison/",
+      "pubDate": "2026-12-23T10:35:00.000Z",
+      "description": "La marine américaine a réceptionné son 27e sous-marin nucléaire d’attaque de la classe Virginia. Livré le 18 décembre 2026 par le chantier naval de Newport News, l’USS Arkansas devrait entrer en service au printemps 2027.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Commission européenne : 8,37 milliards pour l’armement ukrainien",
+      "link": "https://armees.com/ukraine-armement-837-milliards-drones-pac3-2027/",
+      "pubDate": "2026-12-23T10:31:35.000Z",
+      "description": "Le 22 décembre 2026, la Commission européenne a versé 9,82 milliards d'euros à l'Ukraine, dont 8,37 milliards pour la défense. Ce financement, dernier d'une série de dix tranches pour 2026, vise à renforcer les capacités militaires ukrainiennes face à l'escalade russe, marquée par une intensification des attaques de drones.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Iran : Donald Trump exclut une attaque immédiate",
+      "link": "https://armees.com/trump-eisenkot-strategie-iran-aide-militaire-israel/",
+      "pubDate": "2026-12-23T10:11:17.000Z",
+      "description": "Lors de sa première rencontre avec Gadi Eisenkot, Donald Trump a annoncé l'absence de plan immédiat contre l'Iran, tout en remettant en question l'aide militaire à Israël. Cette décision marque un tournant stratégique après deux offensives conjointes sous Netanyahu.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cyberattaque par IA aux États-Unis, le Kansas fait appel au chef de sa Garde nationale",
+      "link": "https://armees.com/cyberattaque-ia-kansas-garde-nationale-etats-unis/",
+      "pubDate": "2026-12-23T09:58:00.000Z",
+      "description": "Une cyberattaque contre l’assurance chômage du Kansas a conduit la gouverneure à déclencher son dispositif de réponse aux catastrophes. Le responsable de la Garde nationale de cet État américain est chargé de coordonner les moyens nécessaires à la gestion de la crise. Plus de trente autres États auraient également été ciblés.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Dès 2027, l’OTAN pourra participer à la surveillance du ciel finlandais",
+      "link": "https://armees.com/finlande-otan-surveillance-aerienne-aircom-2027/",
+      "pubDate": "2026-12-23T09:30:00.000Z",
+      "description": "La Finlande franchit une nouvelle étape dans son intégration militaire à l’Alliance atlantique. À compter du début de l’année 2027, elle participera au dispositif permanent de surveillance territoriale de la défense aérienne et antimissile intégrée de l’OTAN.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Un supplément de « Made in France » pour les artilleurs slovènes",
       "link": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/",
       "pubDate": "2026-12-23T09:13:57.000Z",
       "description": "Après les canons CAESAR, la Slovénie se tourne à nouveau vers l'industrie française pour poursuivre la modernisation de ses capacités d’appui-feu.\nThe post Un supplément de « Made in France » pour les artilleurs slovènes appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
+    },
+    {
+      "title": "Un colonel de la Space Force et un pilote de chasse canadien vont devoir réparer l’ISS",
+      "link": "https://armees.com/iss-panne-nasa-space-force-pilote-chasse-intervention/",
+      "pubDate": "2026-12-23T08:40:00.000Z",
+      "description": "L’un est médecin et colonel de l’US Space Force, l’autre pilote de chasse et pilote d’essai de l’Aviation royale canadienne. Le 24 décembre 2026, Anil Menon et Joshua Kutryk vont devoir intervenir à l’extérieur de la Station spatiale internationale, victime d’une défaillance de son système de refroidissement.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Royal Navy pourrait perdre ses cinq dernières frégates Type 23 dès 2028",
+      "link": "https://armees.com/royal-navy-fregates-type-23-retrait-2028/",
+      "pubDate": "2026-12-23T07:45:00.000Z",
+      "description": "La marine britannique pourrait devoir retirer ses dernières frégates Type 23 cinq ans avant l’échéance officielle. La corrosion des coques menace désormais la capacité du Royaume-Uni à surveiller les sous-marins russes dans l’Atlantique Nord et à protéger sa propre dissuasion nucléaire.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine, la Russie présente les premières images du Filin, un missile à haut pouvoir explosif coûtant moins de 150 000 euros",
+      "link": "https://armees.com/guerre-en-ukraine-la-russie-presente-les-premieres-images-du-filin-un-missile-a-haut-pouvoir-explosif-coutant-moins-de-150-000-euros/",
+      "pubDate": "2026-12-23T07:05:00.000Z",
+      "description": "Moins de 150 000 euros pièce, 81 composants étrangers malgré les sanctions : la Russie dévoile le Filin, missile low-cost déjà utilisé en secret depuis l'été 2026. Détails et zones d'ombre à explorer.",
+      "sourceKey": "armees_com"
     },
     {
       "title": "Noël et Nouvel An : les militaires de Sentinelle pourraient être appelés en renfort",
@@ -66,27 +171,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Armes de chasse : les règles de sécurité encore trop souvent enfreintes",
-      "link": "https://armees.com/armes-chasse-securite-controles-ofb-2026/",
-      "pubDate": "2026-12-23T06:00:00.000Z",
-      "description": "Près de 13 000 heures de contrôle ont été consacrées à la sécurité de la chasse lors d'une opération nationale de l'OFB. Les manquements constatés rappellent que la prévention des accidents liés aux armes à feu ne s'arrête pas à leur acquisition légale.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Starship : comment SpaceX a ramené sur son pas de tir un vaisseau lancé à 26 000 km/h",
-      "link": "https://armees.com/starship-retour-orbite-bouclier-thermique-spacex/",
-      "pubDate": "2026-12-23T05:50:00.000Z",
-      "description": "Trois des satellites envoyés dans l’espace lundi 21 décembre 2026 par SpaceX avaient une mission un peu particulière. Avant de fournir une connexion à Internet aux clients de Starlink, ils devaient aider les ingénieurs de l’entreprise américaine à s’assurer que la fusée qui venait de les mettre en orbite pouvait rentrer sur Terre.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Daech : une Française soupçonnée d’avoir recruté huit femmes pour le califat",
-      "link": "https://armees.com/daech-recrutement-femmes-margaux-dubreuil-syrie/",
-      "pubDate": "2026-12-23T05:10:00.000Z",
-      "description": "Le parquet national antiterroriste demande le renvoi aux assises de Margaux Dubreuil, rapatriée de Syrie en 2023. Les éléments réunis par les enquêteurs illustrent une dimension longtemps sous-estimée de la stratégie de Daech, celle du recrutement de femmes par d’autres femmes.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
       "link": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
       "pubDate": "2026-12-23T02:15:16.000Z",
@@ -115,67 +199,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Cyberdéfense : Kodak ressuscite le microfilm, un support toujours utilisé par les armées",
-      "link": "https://armees.com/kodak-microfilm-cyberdefense-archives-militaires/",
-      "pubDate": "2026-12-22T14:55:00.000Z",
-      "description": "Face aux risques de destruction et de manipulation des données numériques, Kodak relance la fabrication de microfilms. Une technologie qui conserve un intérêt stratégique pour les armées, dont certaines utilisent encore ces pellicules pour préserver leurs archives.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Renseignement italien : des archives clandestines découvertes au sein de l’AISI",
-      "link": "https://armees.com/renseignement-italien-aisi-archives-clandestines-serveurs/",
-      "pubDate": "2026-12-22T13:31:15.000Z",
-      "description": "Des fichiers, des notes et des interceptions auraient été stockés pendant des années sur des serveurs distincts des infrastructures officielles du renseignement intérieur italien. La découverte de ces archives parallèles soulève une question particulièrement sensible pour les services de renseignement, celle de la maîtrise des informations après leur collecte.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Au Koweït, l’Iran affirme avoir frappé un système Patriot américain",
-      "link": "https://armees.com/iran-frappe-patriot-americain-koweit/",
-      "pubDate": "2026-12-22T13:20:00.000Z",
-      "description": "Les Gardiens de la révolution iranienne ont revendiqué, mardi 22 décembre 2026, une attaque contre la défense antiaérienne américaine au Koweït. Les autorités koweïtiennes confirment avoir engagé leurs moyens d’interception, mais le sort du système Patriot reste inconnu.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS",
       "link": "https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/",
       "pubDate": "2026-12-22T11:57:41.000Z",
       "description": "Dans leur rapport sur l’avenir de l’Arme blindée cavalerie, les députés Michel Criaud [Horizons] et Romain Tonussi [RN] ont estimé que les 200 chars Leclerc XLR prévus par la Loi de programmation militaire 2024-30 actualisée sont insuffisants pour que la France puisse tenir son rang de nation-cadre de niveau corps d’armée. «Un nombre suffisant de...\nCet article L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Ces fausses applications Facebook rappellent pourquoi le téléphone personnel des militaires est aussi un enjeu de sécurité",
-      "link": "https://armees.com/piratage-facebook-muse-militaires-securite-smartphone/",
-      "pubDate": "2026-12-22T10:12:00.000Z",
-      "description": "Des applications distribuées sur l’App Store d’Apple pouvaient dérober des comptes Facebook malgré la double authentification. Une technique qui prend une dimension particulière lorsqu’elle concerne un militaire, un réserviste ou l’un de leurs proches. Les informations accessibles sur les réseaux sociaux peuvent alors intéresser bien davantage que les escrocs.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Ukraine revendique une première frappe réussie à 100 % avec son missile balistique FP-7",
-      "link": "https://armees.com/ukraine-missile-balistique-fp7-frappe-reussie/",
-      "pubDate": "2026-12-22T09:48:20.000Z",
-      "description": "Près de trois mois après avoir annoncé la première utilisation au combat de son missile balistique FP-7, Volodymyr Zelensky affirme que l’arme ukrainienne a pleinement atteint son objectif. Une première, selon le président ukrainien, pour une industrie de défense qui cherche encore à produire ces missiles en grande série.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le chimiste tué près de Téhéran dirigeait le programme d’armes chimiques iranien, selon Axios",
-      "link": "https://armees.com/iran-reza-shahrabi-farahani-armes-chimiques-axios/",
-      "pubDate": "2026-12-22T09:10:25.000Z",
-      "description": "Reza Shahrabi Farahani et son chauffeur ont été tués dimanche 20 décembre à Safadasht. Trois sources interrogées par le média américain attribuent au chercheur la direction d’un programme militaire dont Téhéran conteste l’existence.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La visite d’Emmanuel Macron au Liban clôt dix ans de règne",
-      "link": "https://armees.com/macron-liban-finul-retrait-mission-multinationale-2026/",
-      "pubDate": "2026-12-22T09:00:00.000Z",
-      "description": "Emmanuel Macron a conclu son dernier Noël avec les troupes françaises en Liban, appelant à une nouvelle mission multinationale pour éviter un vide sécuritaire après le retrait de la Finul.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La NASA veut que l’armée américaine protège ses astronautes jusqu’à la Lune",
-      "link": "https://armees.com/nasa-space-force-protection-astronautes-lune/",
-      "pubDate": "2026-12-22T08:30:00.000Z",
-      "description": "Les astronautes américains qui retourneront sur la Lune pourront-ils compter sur une protection militaire ? Pour Jared Isaacman, le patron de la NASA, celle-ci est désormais indispensable. Et la Space Force américaine a déjà commencé à travailler sur la question.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G",
@@ -225,20 +253,6 @@
       "pubDate": "2026-12-21T05:41:24.000Z",
       "description": "L’arrivée officielle de l’Etat allemand, vendredi, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Pour le combat décentralisé et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers",
-      "link": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
-      "pubDate": "2026-12-20T12:28:02.000Z",
-      "description": "Avec l’omniprésence des drones et de capteurs divers et variés, le champ de bataille est désormais quasiment «transparent». Ce qui, avec le raccourcissement de la boucle OODA [Observer, S’orienter, Décider, Agir], conjugué à la précision et à l’allongement de la portée des feux, rend hasardeux toute concentration de troupes et de matériels. En clair, une...\nCet article Pour le combat décentralisé et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone",
-      "link": "https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/",
-      "pubDate": "2026-12-20T11:29:56.000Z",
-      "description": "Outre le renouvellement des blindés médians de l’armée de Terre, le programme SCORPION [Synergie du contact renforcée par la polyvalence et l’infovalorisation] vise à établir un nouveau standard en matière de combat collaboratif, infocentré et infovalorisé. Et cela grâce à la Vétronique commune SCORPION [VCS], c’est à dire l’électronique embarquée à bord des engins Griffon,...\nCet article L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
@@ -399,20 +413,6 @@
       "link": "https://www.lemonde.fr/economie/article/2026/12/03/rachat-de-theon-par-safran-la-vision-nocturne-enjeu-majeur-du-champ-de-bataille-met-en-lumiere-la-rivalite-croissante-entre-thales-et-safran_6817856_3234.html",
       "pubDate": "2026-12-03T10:00:15.000Z",
       "description": "La course à l’optronique est un marqueur important de la compétition à laquelle se livrent les deux géants français de la défense, constate Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
-      "link": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
-      "pubDate": "2026-12-02T18:30:08.000Z",
-      "description": "Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée. Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer d’« armes de contrôle spatial en orbite ».",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Les armées françaises, un modèle menacé d’obsolescence et en « surchauffe budgétaire »",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/01/les-armees-francaises-un-modele-menace-d-obsolescence-et-en-surchauffe-budgetaire_6817199_823448.html",
-      "pubDate": "2026-12-01T12:30:01.000Z",
-      "description": "Malgré une hausse historique des crédits militaires depuis 2017, un rapport de la Cour des comptes souligne les retards de paiements et les « non-choix politiques » de ces dernières années. Un héritage qui obligera le futur président de la République à trancher entre coupes budgétaires ou refonte stratégique.",
       "sourceKey": "geo"
     }
   ]
