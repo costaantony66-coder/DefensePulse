@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:52:22.026Z",
+  "generatedAt": "2026-12-23T09:27:14.199Z",
   "sources": [
     {
       "key": "opex",
@@ -24,10 +24,73 @@
   ],
   "items": [
     {
+      "title": "Un supplément de « Made in France » pour les artilleurs slovènes",
+      "link": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/",
+      "pubDate": "2026-12-23T09:13:57.000Z",
+      "description": "Après les canons CAESAR, la Slovénie se tourne à nouveau vers l'industrie française pour poursuivre la modernisation de ses capacités d’appui-feu.\nThe post Un supplément de « Made in France » pour les artilleurs slovènes appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Noël et Nouvel An : les militaires de Sentinelle pourraient être appelés en renfort",
+      "link": "https://armees.com/operation-sentinelle-militaires-noel-nouvel-an-2026/",
+      "pubDate": "2026-12-23T06:50:00.000Z",
+      "description": "Le ministre de l’Intérieur envisage de faire appel aux militaires de l’opération Sentinelle pour sécuriser les fêtes de fin d’année. Onze ans après son lancement, le dispositif reste mobilisable face à la menace terroriste sur le territoire national.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pour la première fois depuis 65 ans, le Sénat américain refuse le budget de la Défense de 1 000 milliards de dollars proposé par Donald Trump",
+      "link": "https://armees.com/pour-la-premiere-fois-depuis-65-ans-le-senat-americain-refuse-le-budget-de-la-defense-de-1-000-milliards-de-dollars-propose-par-donald-trump/",
+      "pubDate": "2026-12-23T06:35:58.000Z",
+      "description": "65 ans d'adoption automatique, et puis soudain, plus rien. Pourquoi le Sénat américain a-t-il bloqué le budget du Pentagone, et quelles conséquences pour Hegseth et la guerre contre l'Iran ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Safran veut racheter un fournisseur américain du moteur militaire F404",
+      "link": "https://armees.com/safran-triumph-geared-solutions-propulsion-militaire/",
+      "pubDate": "2026-12-23T06:30:00.000Z",
+      "description": "Triumph Geared Solutions fabrique des transmissions mécaniques pour l’aéronautique et assure leur maintenance. L’accord signé avec Triumph Group vise deux sites de production aux États-Unis.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Il fait 115 mètres et est capable de tirer des missiles Tomahawk : un nouveau sous-marin d’attaque nucléaire livré à l’US Navy",
+      "link": "https://armees.com/il-fait-115-metres-et-est-capable-de-tirer-des-missiles-tomahawk-un-nouveau-sous-marin-dattaque-nucleaire-livre-a-lus-navy/",
+      "pubDate": "2026-12-23T06:05:31.000Z",
+      "description": "L'USS Arkansas rejoint la flotte américaine, 13 mois après le précédent sous-marin. Un rythme qui interroge : l'US Navy tiendra-t-elle la cadence face aux futurs Block V, bien plus puissants ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Des puces Nvidia retrouvées dans des drones iraniens qui ont attaqué les forces américaines",
+      "link": "https://armees.com/drones-iraniens-puces-nvidia-forces-americaines/",
+      "pubDate": "2026-12-23T06:00:00.000Z",
+      "description": "Des composants électroniques du géant américain Nvidia auraient été retrouvés dans des drones iraniens engagés contre les forces américaines au Moyen-Orient. Destinés à l'origine à la robotique, ces équipements permettent notamment de traiter des images directement à bord des appareils. Leur présence dans l'arsenal de Téhéran pose aussi la question de l'efficacité des sanctions américaines.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Armes de chasse : les règles de sécurité encore trop souvent enfreintes",
+      "link": "https://armees.com/armes-chasse-securite-controles-ofb-2026/",
+      "pubDate": "2026-12-23T06:00:00.000Z",
+      "description": "Près de 13 000 heures de contrôle ont été consacrées à la sécurité de la chasse lors d'une opération nationale de l'OFB. Les manquements constatés rappellent que la prévention des accidents liés aux armes à feu ne s'arrête pas à leur acquisition légale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Starship : comment SpaceX a ramené sur son pas de tir un vaisseau lancé à 26 000 km/h",
+      "link": "https://armees.com/starship-retour-orbite-bouclier-thermique-spacex/",
+      "pubDate": "2026-12-23T05:50:00.000Z",
+      "description": "Trois des satellites envoyés dans l’espace lundi 21 décembre 2026 par SpaceX avaient une mission un peu particulière. Avant de fournir une connexion à Internet aux clients de Starlink, ils devaient aider les ingénieurs de l’entreprise américaine à s’assurer que la fusée qui venait de les mettre en orbite pouvait rentrer sur Terre.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Daech : une Française soupçonnée d’avoir recruté huit femmes pour le califat",
+      "link": "https://armees.com/daech-recrutement-femmes-margaux-dubreuil-syrie/",
+      "pubDate": "2026-12-23T05:10:00.000Z",
+      "description": "Le parquet national antiterroriste demande le renvoi aux assises de Margaux Dubreuil, rapatriée de Syrie en 2023. Les éléments réunis par les enquêteurs illustrent une dimension longtemps sous-estimée de la stratégie de Daech, celle du recrutement de femmes par d’autres femmes.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
       "link": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
       "pubDate": "2026-12-23T02:15:16.000Z",
-      "description": "Tokyo a remanié, vendredi, sa stratégie de sécurité nationale, augmentant notamment fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région.",
+      "description": "Tokyo a révisé, vendredi, sa stratégie de sécurité nationale, notamment en augmentant fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région.",
       "sourceKey": "geo"
     },
     {
@@ -112,62 +175,6 @@
       "link": "https://armees.com/nasa-space-force-protection-astronautes-lune/",
       "pubDate": "2026-12-22T08:30:00.000Z",
       "description": "Les astronautes américains qui retourneront sur la Lune pourront-ils compter sur une protection militaire ? Pour Jared Isaacman, le patron de la NASA, celle-ci est désormais indispensable. Et la Space Force américaine a déjà commencé à travailler sur la question.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un AirTag dans les toilettes du HMS Prince of Wales ? La Royal Navy enquête",
-      "link": "https://armees.com/airtag-hms-prince-of-wales-enquete/",
-      "pubDate": "2026-12-22T08:27:00.000Z",
-      "description": "Deux humoristes australiens invités à bord disent avoir laissé une balise Apple sur le porte-avions britannique. La marine a annoncé le 21 décembre qu’elle n’en avait trouvé aucune trace. La visite, elle, remonte à juillet 2025.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Ukraine reçoit un 12e système IRIS-T allemand",
-      "link": "https://armees.com/iris-t-slm-defense-aerienne-ukraine-capacites-tactiques/",
-      "pubDate": "2026-12-22T08:15:00.000Z",
-      "description": "L'Ukraine renforce sa défense aérienne avec la livraison du 12e système IRIS-T SLM, alors que la Russie déploie son radar Kholm. Ce soutien allemand, crucial dans un contexte de pénurie de munitions pour les systèmes Patriot et NASAMS, marque un tournant stratégique pour Kiev.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Renseignement : cette police anti-IA peut-elle protéger les informations sensibles des militaires ?",
-      "link": "https://armees.com/sans-ai-renseignement-osint-protection-informations-militaires/",
-      "pubDate": "2026-12-22T07:45:00.000Z",
-      "description": "Une police d'écriture conçue pour empêcher la collecte automatisée des textes vient d'être lancée en Australie. Sur le papier, Sans AI présente un intérêt évident face au développement des outils de renseignement en sources ouvertes. Ses premières mises à l'épreuve révèlent toutefois une limite fondamentale dès lors qu'un renseignement intéresse particulièrement celui qui le recherche.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : Abramovitch aurait soutenu le réseau qui finance les achats russes à l’étranger",
-      "link": "https://armees.com/guerre-ukraine-abramovitch-a7-financement-industrie-militaire-russe/",
-      "pubDate": "2026-12-22T07:33:00.000Z",
-      "description": "Derrière les importations de composants indispensables à l’effort de guerre russe se trouve une infrastructure financière capable de fonctionner malgré les sanctions occidentales. Baptisée A7, elle aurait bénéficié du soutien personnel de Roman Abramovitch auprès de Vladimir Poutine, selon une enquête du Financial Times.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un sous-marin allemand refait surface après 106 ans sous l’eau, déclenchant une polémique",
-      "link": "https://armees.com/un-sous-marin-allemand-refait-surface-apres-106-ans-sous-leau-declenchant-une-polemique/",
-      "pubDate": "2026-12-22T07:05:06.000Z",
-      "description": "Deux musées allemands, un sous-marin centenaire, et près de 200 000 euros de factures qui ne s'accordent pas. Entre pièce historique démontée et accusations croisées, l'affaire du U 16 pourrait finir devant un tribunal.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "En Irak, une frappe américaine tue trois Iraniens sur la route de Bagdad",
-      "link": "https://armees.com/irak-frappe-americaine-drone-trois-iraniens/",
-      "pubDate": "2026-12-22T06:50:00.000Z",
-      "description": "L’armée américaine a frappé un véhicule circulant dans le sud de l’Irak, lundi 21 décembre 2026. Trois ressortissants iraniens ont été tués dans cette opération qui aurait visé des responsables de groupes armés soutenus par Téhéran.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Des images satellites dévoilent l’activité russe sur une petite île du golfe de Finlande, suscitant des inquiétudes quant à des opérations de drones ou de brouillage électronique aux portes de l’Otan",
-      "link": "https://armees.com/des-images-satellites-devoilent-lactivite-russe-sur-une-petite-ile-du-golfe-de-finlande-suscitant-des-inquietudes-quant-a-des-operations-de-drones-ou-de-brouillage-electronique-aux-portes-de-lota/",
-      "pubDate": "2026-12-22T06:35:54.000Z",
-      "description": "Une île oubliée depuis 80 ans, des héliports qui sortent de terre, et des pays de l'OTAN juste en face. Que prépare vraiment Moscou sur ce bout de terre grand comme un mouchoir de poche ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "ONU : les grandes puissances incapables de s’entendre, une ancienne responsable des opérations de paix appelée en renfort",
-      "link": "https://armees.com/onu-conseil-securite-blocage-guterres-catherine-pollard/",
-      "pubDate": "2026-12-22T06:30:00.000Z",
-      "description": "Après onze tentatives infructueuses pour désigner le successeur d’António Guterres, les cinq membres permanents du Conseil de sécurité ont fini par trouver un terrain d’entente. Catherine Pollard, qui a notamment travaillé au financement des opérations de maintien de la paix, pourrait prendre la direction des Nations unies pour deux mois. Le désaccord entre les grandes puissances reste entier.",
       "sourceKey": "armees_com"
     },
     {
@@ -365,13 +372,6 @@
       "pubDate": "2026-12-08T10:03:29.000Z",
       "description": "Les fabricants d’armes européens ont fait mieux que beaucoup de leurs concurrents internationaux, selon une étude du Sipri. Les industriels des pays nordiques, qui ont réévalué la menace russe depuis l’invasion en Ukraine, affichent les taux de croissance les plus soutenus, observe Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Fin d’année sur les chapeaux de roues pour le SAMP/T NG",
-      "link": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/",
-      "pubDate": "2026-12-05T08:48:34.000Z",
-      "description": "Encore lui. Après les négociations en cours au Grand-Duché de Luxembourg, le SAMP/T NG fait à nouveau parler de lui un peu partout en Europe. D'est en ouest, tour d'horizon d'une semaine bien chargée pour le système de défense sol-air d'EUROSAM. \nThe post Fin d’année sur les chapeaux de roues pour le SAMP/T NG appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
