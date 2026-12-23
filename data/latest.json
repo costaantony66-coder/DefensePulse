@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:50:34.650Z",
+  "generatedAt": "2026-12-23T21:46:12.630Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Objet volant abattu en Finlande : pourquoi Helsinki se garde d’accuser Moscou",
+      "link": "https://armees.com/finlande-objet-volant-abattu-enquete-responsabilite-russie/",
+      "pubDate": "2026-12-23T19:48:57.000Z",
+      "description": "La Finlande annonce avoir abattu un objet volant non identifié le 23 décembre 2026 après son entrée dans l’espace aérien national. Les garde-frontières ont ouvert une enquête, mais le franchissement de la frontière russe ne suffit pas à établir une responsabilité.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales",
+      "link": "https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/",
+      "pubDate": "2026-12-23T18:24:06.000Z",
+      "description": "Au début du mois de décembre, Lockheed Martin a fait savoir que le Pérou venait de lui commander un second lot de douze avions de combat F-16 Block 70/72 «Viper», portant à ainsi à vingt-quatre le nombre d’appareils à livrer à la force aérienne péruvienne [FAP – Fuerza Aérea del Perú] pour un montant total...\nCet article Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "La Suède s’associe à l’Allemagne pour développer et acquérir conjointement le futur missile Taurus NEO",
+      "link": "https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/",
+      "pubDate": "2026-12-23T17:13:02.000Z",
+      "description": "Ce n’est que très récemment que l’état-major suédois a décidé d’acquérir le missile de croisière air-sol à longue portée KEPD-350 Taurus, développé dans le cadre d’une coopération associant Saab à MBDA Deutschland, au sein de la coentreprise Taurus Systems GmbH. Ainsi, en 2024, l’Administration du matériel des armées [FMV – Försvarets materielverk] fut chargée de...\nCet article La Suède s’associe à l’Allemagne pour développer et acquérir conjointement le futur missile Taurus NEO est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
     {
       "title": "La Finlande a abattu un engin volant dans le centre du pays",
       "link": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
@@ -164,13 +185,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Des puces Nvidia retrouvées dans des drones iraniens qui ont attaqué les forces américaines",
-      "link": "https://armees.com/drones-iraniens-puces-nvidia-forces-americaines/",
-      "pubDate": "2026-12-23T06:00:00.000Z",
-      "description": "Des composants électroniques du géant américain Nvidia auraient été retrouvés dans des drones iraniens engagés contre les forces américaines au Moyen-Orient. Destinés à l'origine à la robotique, ces équipements permettent notamment de traiter des images directement à bord des appareils. Leur présence dans l'arsenal de Téhéran pose aussi la question de l'efficacité des sanctions américaines.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
       "link": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
       "pubDate": "2026-12-23T02:15:16.000Z",
@@ -220,25 +234,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Le Brésil commande seize avions de combat Gripen E/F de plus",
-      "link": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
-      "pubDate": "2026-12-21T15:26:03.000Z",
-      "description": "Fin 2025, la force aérienne brésilienne [Força Aérea Brasileira – FAB] alignait douze avions de combat JAS-39 Gripen E/F – ou F-39 selon l’appellation locale – sur les trente-six commandés auprès de Saab en 2014, à l’issue de l’appel d’offres FX-2, lequel mettait l’accent sur de vastes transferts industriels et technologiques. Seulement, dès 2022, la...\nCet article Le Brésil commande seize avions de combat Gripen E/F de plus est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
       "link": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
       "pubDate": "2026-12-21T14:30:02.000Z",
       "description": "Dans une tribune au « Monde », le chercheur Paul Wohrer exhorte les candidats à la présidentielle à faire de la sécurité spatiale une priorité du prochain quinquennat.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»",
-      "link": "https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/",
-      "pubDate": "2026-12-21T12:12:56.000Z",
-      "description": "Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union de défense scandinave» afin de faire face à la menace soviétique. Mais ce projet fut abandonné en 1948 au profit d’un Conseil nordique, tenu éloigné des questions militaires. En outre, l’adhésion d’Oslo et de Copenhague...\nCet article Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power» est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "L’aventure européenne continue pour HYDIS et Aquila",
