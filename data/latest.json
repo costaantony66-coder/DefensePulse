@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:24:37.025Z",
+  "generatedAt": "2026-12-23T02:52:22.026Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
+      "link": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
+      "pubDate": "2026-12-23T02:15:16.000Z",
+      "description": "Tokyo a remanié, vendredi, sa stratégie de sécurité nationale, augmentant notamment fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région.",
+      "sourceKey": "geo"
+    },
     {
       "title": "Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4",
       "link": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/politique/article/2026/12/01/les-armees-francaises-un-modele-menace-d-obsolescence-et-en-surchauffe-budgetaire_6817199_823448.html",
       "pubDate": "2026-12-01T12:30:01.000Z",
       "description": "Malgré une hausse historique des crédits militaires depuis 2017, un rapport de la Cour des comptes souligne les retards de paiements et les « non-choix politiques » de ces dernières années. Un héritage qui obligera le futur président de la République à trancher entre coupes budgétaires ou refonte stratégique.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Lutte contre les drones : la France veut protéger ses sites sensibles d’ici à 2030",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/01/lutte-contre-les-drones-la-france-veut-proteger-ses-sites-sensibles-d-ici-a-2030_6817172_3234.html",
-      "pubDate": "2026-12-01T09:54:06.000Z",
-      "description": "Face à la sophistication croissante des drones, la France mise sur l’innovation et la formation pour bâtir un écosystème antidrones national à la hauteur des nouveaux défis sécuritaires.",
       "sourceKey": "geo"
     }
   ]
