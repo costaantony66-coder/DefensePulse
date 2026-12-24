@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:08:57.131Z",
+  "generatedAt": "2026-12-24T08:55:47.127Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,111 @@
     }
   ],
   "items": [
+    {
+      "title": "L’appui à la formation initiale des pilotes d’hélicoptère potentiellement remis en jeu",
+      "link": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/",
+      "pubDate": "2026-12-24T08:53:05.000Z",
+      "description": "Vingt ans après avoir misé sur son externalisation, l'appui à la formation initiale des pilotes d'hélicoptères français devrait être remise en jeu prochainement, un projet pour l'instant au stade de la demande d'information. \nThe post L’appui à la formation initiale des pilotes d’hélicoptère potentiellement remis en jeu appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
+      "link": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
+      "pubDate": "2026-12-24T08:00:04.000Z",
+      "description": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge.",
+      "sourceKey": "geo"
+    },
+    {
+      "title": "Après le Swiftsure, la Royal Navy a encore 22 sous-marins nucléaires à démanteler",
+      "link": "https://armees.com/hms-swiftsure-demantelement-royal-navy/",
+      "pubDate": "2026-12-24T07:30:00.000Z",
+      "description": "Le HMS Swiftsure a passé dix-neuf ans en service et trente-quatre de plus à attendre la fin de son démantèlement. Pour ses successeurs, une bonne partie du travail se jouera à l’autre bout du pays, à Devonport.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le Paraguay mobilise ses forces armées pour 120 jours face aux inondations",
+      "link": "https://armees.com/paraguay-forces-armees-mobilisation-inondations/",
+      "pubDate": "2026-12-24T07:19:00.000Z",
+      "description": "Confronté à des inondations qui touchent plus de 200 000 personnes, le Paraguay autorise l’engagement de l’ensemble de ses moyens militaires. Un centre de coordination installé au commandement des forces armées doit organiser la réponse des différentes institutions.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : la Russie a recruté au moins 43 Thaïlandais, dont des volontaires",
+      "link": "https://armees.com/guerre-ukraine-recrutement-armee-russe-thailandais/",
+      "pubDate": "2026-12-24T07:10:00.000Z",
+      "description": "Certains pensaient trouver un emploi civil en Russie. D’autres savaient parfaitement qu’ils allaient faire la guerre. La Thaïlande reconnaît que plusieurs dizaines de ses ressortissants ont rejoint les rangs de l’armée russe. Et les sommes proposées aux candidats ont de quoi donner le vertige.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pologne, accumulation d’obstacles à la frontière russe face aux tensions grandissantes",
+      "link": "https://armees.com/pologne-accumulation-dobstacles-a-la-frontiere-russe-face-aux-tensions-grandissantes/",
+      "pubDate": "2026-12-24T07:05:39.000Z",
+      "description": "600 mines en 22 minutes : la Pologne dévoile son arsenal secret face à Kaliningrad. Tranchées, blocs de béton, mines automatisées... jusqu'où ira ce « bouclier de l'Est » attendu pour 2028 ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un Rafale neutralisé par la Chine, ce duel qui modifie tout",
+      "link": "https://armees.com/un-rafale-neutralise-par-la-chine-ce-duel-qui-modifie-tout/",
+      "pubDate": "2026-12-24T06:35:21.000Z",
+      "description": "Un missile chinois, un Rafale français abattu, et une guerre des versions entre l'Inde et le Pakistan. Pékin revendique, New Delhi se tait. Que s'est-il vraiment passé au-dessus du Cachemire ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "AB-24 Boréal : l’aéronef qui a troqué ses armes contre des cadeaux",
+      "link": "https://armees.com/ab-24-boreal-traineau-pere-noel/",
+      "pubDate": "2026-12-24T06:30:00.000Z",
+      "description": "Mitraillettes à chocolats, canons à jouets et stocks de bombes glacées : découvrez l’AB-24 Boréal, l’aéronef de Noël conçu pour faire la paix.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Disparu il y a 83 ans, ce sous-marin français réapparaît au large de l’Espagne",
+      "link": "https://armees.com/disparu-il-y-a-83-ans-ce-sous-marin-francais-reapparait-au-large-de-lespagne/",
+      "pubDate": "2026-12-24T06:05:39.000Z",
+      "description": "Quatre-vingt-quatre ans d'attente, et puis soudain, des images sorties des fonds marins percent le mystère. Carnets de bord, sabordage, équipage décimé : l'histoire du Tonnant refait surface, aussi troublante que l'eau de Cadix.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Allemagne, le renseignement redoute des attaques russes contre les dirigeants de l’armement",
+      "link": "https://armees.com/menace-russe-dirigeants-defense-allemagne/",
+      "pubDate": "2026-12-24T06:05:00.000Z",
+      "description": "Les entreprises qui fournissent l’Ukraine sont particulièrement exposées, estime le renseignement intérieur du Bade-Wurtemberg. Dans ce Land, la police vient de déjouer un projet d’incendie chez un fabricant de pièces pour drones. Elle cherche encore qui aurait donné l’ordre.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Serbie, des drones auraient frappé une usine militaire sur ordre de Moscou",
+      "link": "https://armees.com/serbie-drones-explosion-usine-militaire-russie/",
+      "pubDate": "2026-12-24T05:45:00.000Z",
+      "description": "Les explosions qui ont fait au moins 20 morts dans une usine d'explosifs militaires près de Belgrade pourraient avoir été provoquées par des drones armés. Selon des responsables occidentaux cités par le New York Times, les soupçons se portent sur le renseignement militaire russe. Les autorités serbes poursuivent leurs investigations.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Ces missiles japonais qui poussent la Corée du Nord à menacer tout l’archipel",
+      "link": "https://armees.com/japon-missiles-type-25-coree-nord-menaces/",
+      "pubDate": "2026-12-24T05:25:00.000Z",
+      "description": "Douze jours après le déploiement d’un nouveau système de missiles japonais sur l’île de Hokkaidō, la Corée du Nord a étendu ses menaces à l’ensemble du Japon. Au cœur des inquiétudes de Pyongyang, la capacité nouvelle de son voisin à frapper à longue distance.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Suisse commande 32 canons antiaériens pour protéger ses infrastructures des drones",
+      "link": "https://armees.com/suisse-skyranger-35-canons-defense-antiaerienne/",
+      "pubDate": "2026-12-24T05:20:00.000Z",
+      "description": "Pour défendre ses centrales électriques, ses aérodromes et ses installations militaires, la Suisse a choisi des canons montés sur camion. L’armée vient de commander huit unités de Skyranger 35 à Rheinmetall pour environ un demi-milliard de francs. Les premières livraisons sont attendues fin 2028.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’intérim de Catherine Pollard à l’ONU commence avec deux rapports sur Chypre",
+      "link": "https://armees.com/onu-interim-catherine-pollard-chypre-casques-bleus/",
+      "pubDate": "2026-12-24T04:48:00.000Z",
+      "description": "Le mandat des Casques bleus dans l’île expire en plein intérim à la tête de l’ONU. Avant de se prononcer, les quinze veulent notamment savoir ce que les contingents ont pu faire sur le terrain.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi SpaceX a choisi 129 km/h pour limiter Starlink sur les drones ukrainiens",
+      "link": "https://armees.com/starlink-ukraine-vitesse-drones-intercepteurs/",
+      "pubDate": "2026-12-24T04:00:00.000Z",
+      "description": "Le 23 décembre 2026, SpaceX a expliqué comment elle avait limité en octobre les communications des drones ukrainiens. Même après une amélioration signalée par leurs pilotes, certains intercepteurs peinaient à rattraper les Shahed russes à réaction.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Objet volant abattu en Finlande : pourquoi Helsinki se garde d’accuser Moscou",
       "link": "https://armees.com/finlande-objet-volant-abattu-enquete-responsabilite-russie/",
@@ -75,7 +180,7 @@
     {
       "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
       "link": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
-      "pubDate": "2026-12-23T13:00:09.000Z",
+      "pubDate": "2026-12-23T13:00:01.000Z",
       "description": "« La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Mais l’arrivée de nouvelles technologies, le retour des guerres et l’endettement du pays menacent ce modèle.",
       "sourceKey": "geo"
     },
@@ -87,102 +192,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Pourquoi Lieberman veut une force internationale à la frontière entre le Liban et la Syrie",
-      "link": "https://armees.com/liban-lieberman-finul-frontiere-syrie/",
-      "pubDate": "2026-12-23T11:10:00.000Z",
-      "description": "Avigdor Lieberman accuse la FINUL de complicité avec le Hezbollah. Pour intercepter les armes destinées au mouvement, le ministre israélien de la Défense veut qu’une éventuelle nouvelle force internationale au Liban surveille la frontière avec la Syrie.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le futur USS Arkansas a déjà plongé, mais il lui reste des essais à passer",
-      "link": "https://armees.com/uss-arkansas-sous-marin-nucleaire-virginia-livraison/",
-      "pubDate": "2026-12-23T10:35:00.000Z",
-      "description": "La marine américaine a réceptionné son 27e sous-marin nucléaire d’attaque de la classe Virginia. Livré le 18 décembre 2026 par le chantier naval de Newport News, l’USS Arkansas devrait entrer en service au printemps 2027.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Commission européenne : 8,37 milliards pour l’armement ukrainien",
-      "link": "https://armees.com/ukraine-armement-837-milliards-drones-pac3-2027/",
-      "pubDate": "2026-12-23T10:31:35.000Z",
-      "description": "Le 22 décembre 2026, la Commission européenne a versé 9,82 milliards d'euros à l'Ukraine, dont 8,37 milliards pour la défense. Ce financement, dernier d'une série de dix tranches pour 2026, vise à renforcer les capacités militaires ukrainiennes face à l'escalade russe, marquée par une intensification des attaques de drones.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Iran : Donald Trump exclut une attaque immédiate",
-      "link": "https://armees.com/trump-eisenkot-strategie-iran-aide-militaire-israel/",
-      "pubDate": "2026-12-23T10:11:17.000Z",
-      "description": "Lors de sa première rencontre avec Gadi Eisenkot, Donald Trump a annoncé l'absence de plan immédiat contre l'Iran, tout en remettant en question l'aide militaire à Israël. Cette décision marque un tournant stratégique après deux offensives conjointes sous Netanyahu.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cyberattaque par IA aux États-Unis, le Kansas fait appel au chef de sa Garde nationale",
-      "link": "https://armees.com/cyberattaque-ia-kansas-garde-nationale-etats-unis/",
-      "pubDate": "2026-12-23T09:58:00.000Z",
-      "description": "Une cyberattaque contre l’assurance chômage du Kansas a conduit la gouverneure à déclencher son dispositif de réponse aux catastrophes. Le responsable de la Garde nationale de cet État américain est chargé de coordonner les moyens nécessaires à la gestion de la crise. Plus de trente autres États auraient également été ciblés.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Dès 2027, l’OTAN pourra participer à la surveillance du ciel finlandais",
-      "link": "https://armees.com/finlande-otan-surveillance-aerienne-aircom-2027/",
-      "pubDate": "2026-12-23T09:30:00.000Z",
-      "description": "La Finlande franchit une nouvelle étape dans son intégration militaire à l’Alliance atlantique. À compter du début de l’année 2027, elle participera au dispositif permanent de surveillance territoriale de la défense aérienne et antimissile intégrée de l’OTAN.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Un supplément de « Made in France » pour les artilleurs slovènes",
       "link": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/",
       "pubDate": "2026-12-23T09:13:57.000Z",
       "description": "Après les canons CAESAR, la Slovénie se tourne à nouveau vers l'industrie française pour poursuivre la modernisation de ses capacités d’appui-feu.\nThe post Un supplément de « Made in France » pour les artilleurs slovènes appeared first on FOB - Forces Operations Blog.",
       "sourceKey": "fob"
-    },
-    {
-      "title": "Un colonel de la Space Force et un pilote de chasse canadien vont devoir réparer l’ISS",
-      "link": "https://armees.com/iss-panne-nasa-space-force-pilote-chasse-intervention/",
-      "pubDate": "2026-12-23T08:40:00.000Z",
-      "description": "L’un est médecin et colonel de l’US Space Force, l’autre pilote de chasse et pilote d’essai de l’Aviation royale canadienne. Le 24 décembre 2026, Anil Menon et Joshua Kutryk vont devoir intervenir à l’extérieur de la Station spatiale internationale, victime d’une défaillance de son système de refroidissement.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La Royal Navy pourrait perdre ses cinq dernières frégates Type 23 dès 2028",
-      "link": "https://armees.com/royal-navy-fregates-type-23-retrait-2028/",
-      "pubDate": "2026-12-23T07:45:00.000Z",
-      "description": "La marine britannique pourrait devoir retirer ses dernières frégates Type 23 cinq ans avant l’échéance officielle. La corrosion des coques menace désormais la capacité du Royaume-Uni à surveiller les sous-marins russes dans l’Atlantique Nord et à protéger sa propre dissuasion nucléaire.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine, la Russie présente les premières images du Filin, un missile à haut pouvoir explosif coûtant moins de 150 000 euros",
-      "link": "https://armees.com/guerre-en-ukraine-la-russie-presente-les-premieres-images-du-filin-un-missile-a-haut-pouvoir-explosif-coutant-moins-de-150-000-euros/",
-      "pubDate": "2026-12-23T07:05:00.000Z",
-      "description": "Moins de 150 000 euros pièce, 81 composants étrangers malgré les sanctions : la Russie dévoile le Filin, missile low-cost déjà utilisé en secret depuis l'été 2026. Détails et zones d'ombre à explorer.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Noël et Nouvel An : les militaires de Sentinelle pourraient être appelés en renfort",
-      "link": "https://armees.com/operation-sentinelle-militaires-noel-nouvel-an-2026/",
-      "pubDate": "2026-12-23T06:50:00.000Z",
-      "description": "Le ministre de l’Intérieur envisage de faire appel aux militaires de l’opération Sentinelle pour sécuriser les fêtes de fin d’année. Onze ans après son lancement, le dispositif reste mobilisable face à la menace terroriste sur le territoire national.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pour la première fois depuis 65 ans, le Sénat américain refuse le budget de la Défense de 1 000 milliards de dollars proposé par Donald Trump",
-      "link": "https://armees.com/pour-la-premiere-fois-depuis-65-ans-le-senat-americain-refuse-le-budget-de-la-defense-de-1-000-milliards-de-dollars-propose-par-donald-trump/",
-      "pubDate": "2026-12-23T06:35:58.000Z",
-      "description": "65 ans d'adoption automatique, et puis soudain, plus rien. Pourquoi le Sénat américain a-t-il bloqué le budget du Pentagone, et quelles conséquences pour Hegseth et la guerre contre l'Iran ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Safran veut racheter un fournisseur américain du moteur militaire F404",
-      "link": "https://armees.com/safran-triumph-geared-solutions-propulsion-militaire/",
-      "pubDate": "2026-12-23T06:30:00.000Z",
-      "description": "Triumph Geared Solutions fabrique des transmissions mécaniques pour l’aéronautique et assure leur maintenance. L’accord signé avec Triumph Group vise deux sites de production aux États-Unis.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Il fait 115 mètres et est capable de tirer des missiles Tomahawk : un nouveau sous-marin d’attaque nucléaire livré à l’US Navy",
-      "link": "https://armees.com/il-fait-115-metres-et-est-capable-de-tirer-des-missiles-tomahawk-un-nouveau-sous-marin-dattaque-nucleaire-livre-a-lus-navy/",
-      "pubDate": "2026-12-23T06:05:31.000Z",
-      "description": "L'USS Arkansas rejoint la flotte américaine, 13 mois après le précédent sous-marin. Un rythme qui interroge : l'US Navy tiendra-t-elle la cadence face aux futurs Block V, bien plus puissants ?",
-      "sourceKey": "armees_com"
     },
     {
       "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
@@ -374,13 +388,6 @@
       "sourceKey": "fob"
     },
     {
-      "title": "Le drone intercepteur de drones Blaze est désormais produit en France",
-      "link": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/",
-      "pubDate": "2026-12-08T16:09:16.000Z",
-      "description": "Ribeauvillé n’accueille pas qu’un marché de Noël atypique. C'est dans cette petite ville alsacienne que DSV produira, dès ce mois-ci, un drone intercepteur de drones au profit des armées françaises et en partenariat avec une entreprise locale. \nThe post Le drone intercepteur de drones Blaze est désormais produit en France appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
-    },
-    {
       "title": "« L’augmentation des dépenses militaires en Europe, encouragée par Donald Trump, profite avant tout aux entreprises du continent, ce qui n’était pas le but recherché par la Maison Blanche »",
       "link": "https://www.lemonde.fr/economie/article/2026/12/08/l-augmentation-des-depenses-militaires-en-europe-encouragee-par-donald-trump-profite-avant-tout-aux-entreprises-du-continent-ce-qui-n-etait-pas-le-but-recherche-par-la-maison-blanche_6819454_3234.html",
       "pubDate": "2026-12-08T10:03:29.000Z",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/international/article/2026/12/03/la-grece-va-construire-un-nouvel-abri-antiaerien-a-athenes-sur-un-ancien-site-olympique-le-premier-depuis-plus-de-quatre-vingts-ans_6817912_3210.html",
       "pubDate": "2026-12-03T16:15:09.000Z",
       "description": "La Grèce a procédé ces dernières années à une refonte de sa défense, et cette initiative s’inscrit, selon le ministre de la défense, dans la préparation préventive du pays, sans les associer à un scénario précis d’escalade militaire imminente. Ce nouvel abri doit être prêt d’ici 2030.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "Rachat de Theon par Safran : « La vision nocturne, enjeu majeur du champ de bataille, met en lumière la rivalité croissante entre Thales et Safran »",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/03/rachat-de-theon-par-safran-la-vision-nocturne-enjeu-majeur-du-champ-de-bataille-met-en-lumiere-la-rivalite-croissante-entre-thales-et-safran_6817856_3234.html",
-      "pubDate": "2026-12-03T10:00:15.000Z",
-      "description": "La course à l’optronique est un marqueur important de la compétition à laquelle se livrent les deux géants français de la défense, constate Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
       "sourceKey": "geo"
     }
   ]
