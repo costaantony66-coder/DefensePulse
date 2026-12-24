@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:55:47.127Z",
+  "generatedAt": "2026-12-24T16:03:39.815Z",
   "sources": [
     {
       "key": "opex",
@@ -24,6 +24,27 @@
   ],
   "items": [
     {
+      "title": "Cyberattaque à Beauvau, les téléphones opérationnels des gendarmes sont-ils menacés ?",
+      "link": "https://armees.com/cyberattaque-beauvau-gendarmerie-telephones-hesperis-neo/",
+      "pubDate": "2026-12-24T14:55:00.000Z",
+      "description": "Le ministère de l’Intérieur a suspendu son système de gestion des téléphones professionnels après une alerte de l’ANSSI. Beauvau assure que les moyens opérationnels des policiers et des gendarmes sont épargnés. Une précision particulièrement importante à l’heure où le smartphone permet aux militaires de la gendarmerie de consulter des fichiers sensibles directement sur le terrain.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Taïwan dépêche cinq navires pour surveiller une nouvelle opération chinoise",
+      "link": "https://armees.com/taiwan-navires-operation-maritime-chine-decembre-2026/",
+      "pubDate": "2026-12-24T09:20:00.000Z",
+      "description": "La Chine a lancé, mercredi 23 décembre 2026, une nouvelle opération de police maritime à l’est de Taïwan. Quatre bâtiments chinois ont été repérés par les autorités taïwanaises, qui ont envoyé cinq navires à leur rencontre. Pékin entend ainsi manifester son opposition aux négociations maritimes annoncées par le Japon et les Philippines.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Royaume-Uni : de nouvelles zones anti-drones pour protéger 199 sites",
+      "link": "https://armees.com/zones-anti-drones-royaume-uni-defense-militaire-2026/",
+      "pubDate": "2026-12-24T09:00:00.000Z",
+      "description": "Le Royaume-Uni a annoncé l'établissement de 155 nouvelles zones interdites de survol pour drones, totalisant 199 sites protégés. Cette mesure, visant à renforcer la sécurité des bases militaires, autorise la destruction immédiate de tout drone non autorisé.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "L’appui à la formation initiale des pilotes d’hélicoptère potentiellement remis en jeu",
       "link": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/",
       "pubDate": "2026-12-24T08:53:05.000Z",
@@ -31,11 +52,32 @@
       "sourceKey": "fob"
     },
     {
+      "title": "Ukraine : la trêve de Noël s’étend jusqu’en mer Noire",
+      "link": "https://armees.com/ukraine-treve-noel-ordres-armees-mer-noire/",
+      "pubDate": "2026-12-24T08:30:00.000Z",
+      "description": "Les canons doivent se taire sur le front et les frappes à longue portée cesser dans les villes ukrainiennes. L’état-major de Kyiv inclut aussi les eaux de la mer Noire dans le périmètre de la trêve de Noël. Pour les civils, la consigne en cas d’alerte aérienne reste la même.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
       "link": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
       "pubDate": "2026-12-24T08:00:04.000Z",
       "description": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge.",
       "sourceKey": "geo"
+    },
+    {
+      "title": "Face aux drones, les militaires britanniques pourront intervenir sans attendre la police",
+      "link": "https://armees.com/drones-bases-britanniques-intervention/",
+      "pubDate": "2026-12-24T08:00:00.000Z",
+      "description": "Le Royaume-Uni étend ce 24 décembre les interdictions de survol par drone à quelque 155 emplacements supplémentaires. Pour les soldats de garde, la possibilité de tirer sur un drone pose la question de l’équipement disponible dans chaque caserne.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Qui se cache derrière ShinyHunters depuis les arrestations en France ?",
+      "link": "https://armees.com/shinyhunters-attribution-attaques-arrestations/",
+      "pubDate": "2026-12-24T07:55:00.000Z",
+      "description": "À Seattle, les procureurs affirment qu’un Français avait prévu que d’autres puissent utiliser ses comptes après son arrestation. De quoi compliquer l’attribution des attaques revendiquées sous le nom de ShinyHunters, y compris celle qui a visé le FBI en septembre 2026.",
+      "sourceKey": "armees_com"
     },
     {
       "title": "Après le Swiftsure, la Royal Navy a encore 22 sous-marins nucléaires à démanteler",
@@ -108,34 +150,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "La Suisse commande 32 canons antiaériens pour protéger ses infrastructures des drones",
-      "link": "https://armees.com/suisse-skyranger-35-canons-defense-antiaerienne/",
-      "pubDate": "2026-12-24T05:20:00.000Z",
-      "description": "Pour défendre ses centrales électriques, ses aérodromes et ses installations militaires, la Suisse a choisi des canons montés sur camion. L’armée vient de commander huit unités de Skyranger 35 à Rheinmetall pour environ un demi-milliard de francs. Les premières livraisons sont attendues fin 2028.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’intérim de Catherine Pollard à l’ONU commence avec deux rapports sur Chypre",
-      "link": "https://armees.com/onu-interim-catherine-pollard-chypre-casques-bleus/",
-      "pubDate": "2026-12-24T04:48:00.000Z",
-      "description": "Le mandat des Casques bleus dans l’île expire en plein intérim à la tête de l’ONU. Avant de se prononcer, les quinze veulent notamment savoir ce que les contingents ont pu faire sur le terrain.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi SpaceX a choisi 129 km/h pour limiter Starlink sur les drones ukrainiens",
-      "link": "https://armees.com/starlink-ukraine-vitesse-drones-intercepteurs/",
-      "pubDate": "2026-12-24T04:00:00.000Z",
-      "description": "Le 23 décembre 2026, SpaceX a expliqué comment elle avait limité en octobre les communications des drones ukrainiens. Même après une amélioration signalée par leurs pilotes, certains intercepteurs peinaient à rattraper les Shahed russes à réaction.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Objet volant abattu en Finlande : pourquoi Helsinki se garde d’accuser Moscou",
-      "link": "https://armees.com/finlande-objet-volant-abattu-enquete-responsabilite-russie/",
-      "pubDate": "2026-12-23T19:48:57.000Z",
-      "description": "La Finlande annonce avoir abattu un objet volant non identifié le 23 décembre 2026 après son entrée dans l’espace aérien national. Les garde-frontières ont ouvert une enquête, mais le franchissement de la frontière russe ne suffit pas à établir une responsabilité.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales",
       "link": "https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/",
       "pubDate": "2026-12-23T18:24:06.000Z",
@@ -162,20 +176,6 @@
       "pubDate": "2026-12-23T15:20:00.000Z",
       "description": "Entre 2014 et 2021, sur fond de tensions engendrées par l’annexion de la Crimée, Helsinki a recensé, chaque année, entre une et trois violations de son espace aérien par des aéronefs d’État russes, principalement au-dessus du golfe de Finlande. Après le début de la guerre en Ukraine, si leur nombre est resté stable, ces incidents...\nCet article Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Quand un agent IA attaque, la CISA peut aussi aider les entreprises",
-      "link": "https://armees.com/cyberattaques-agents-ia-cisa-entreprises/",
-      "pubDate": "2026-12-23T14:57:00.000Z",
-      "description": "Une entreprise américaine victime d’une intrusion impliquant un agent autonome peut solliciter les spécialistes fédéraux de la cybersécurité. Dans sa note du 22 décembre 2026, la Maison-Blanche précise le rôle de l’agence civile CISA jusque dans les réseaux qui échappent à son autorité directe.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : Moscou menace de riposter massivement à la moindre violation de la trêve",
-      "link": "https://armees.com/ukraine-treve-noel-russie-riposte-mer-noire/",
-      "pubDate": "2026-12-23T14:10:00.000Z",
-      "description": "La Russie assure qu’elle respectera le cessez-le-feu de Noël. Mais le Kremlin prévient que ses militaires réagiront immédiatement à toute tentative ukrainienne de le rompre. Une menace qui concerne également les opérations en mer Noire.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
