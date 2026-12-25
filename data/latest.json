@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:27:40.604Z",
+  "generatedAt": "2026-12-25T08:02:43.932Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Poutine rompt le silence et prononce une phrase sur la menace russe en Europe : « Personne ne veut entendre ce que je vais dire »",
+      "link": "https://armees.com/poutine-rompt-le-silence-et-prononce-une-phrase-sur-la-menace-russe-en-europe-personne-ne-veut-entendre-ce-que-je-vais-dire/",
+      "pubDate": "2026-12-25T07:05:32.000Z",
+      "description": "Drones russes en Méditerranée, menaces sur la France, l'Italie et l'Espagne : Poutine dément tout en multipliant les avertissements. Entre paix affichée et pression sourde, que prépare vraiment le Kremlin ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Pologne achète 1600 chars et une bombe française que Moscou n’avait pas prévue : les généraux russes répondent",
+      "link": "https://armees.com/la-pologne-achete-1600-chars-et-une-bombe-francaise-que-moscou-navait-pas-prevue-les-generaux-russes-repondent/",
+      "pubDate": "2026-12-25T06:35:27.000Z",
+      "description": "1 600 chars d'ici 2032, plus que l'Allemagne, la France, l'Italie et le Royaume-Uni réunis. En coulisses, Varsovie négocie aussi une garantie nucléaire avec Paris et Londres. Pourquoi un tel chantier ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un essaim de drones d’attaque détruit en mer, l’opération militaire qui inquiète Londres",
+      "link": "https://armees.com/un-essaim-de-drones-dattaque-detruit-en-mer-loperation-militaire-qui-inquiete-londres/",
+      "pubDate": "2026-12-25T06:05:09.000Z",
+      "description": "Cinq drones abattus, deux navires coulés en trois jours : comment une frégate néerlandaise a testé ses limites face à des essaims simulés au large du Pays de Galles, avec l'appui de l'OTAN.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Défense : Bruxelles demande à l’ambassadeur américain de modérer ses propos",
       "link": "https://armees.com/belgique-washington-prevot-report-decision-defense/",
@@ -154,27 +175,6 @@
       "link": "https://armees.com/ab-24-boreal-traineau-pere-noel/",
       "pubDate": "2026-12-24T06:30:00.000Z",
       "description": "Mitraillettes à chocolats, canons à jouets et stocks de bombes glacées : découvrez l’AB-24 Boréal, l’aéronef de Noël conçu pour faire la paix.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Disparu il y a 83 ans, ce sous-marin français réapparaît au large de l’Espagne",
-      "link": "https://armees.com/disparu-il-y-a-83-ans-ce-sous-marin-francais-reapparait-au-large-de-lespagne/",
-      "pubDate": "2026-12-24T06:05:39.000Z",
-      "description": "Quatre-vingt-quatre ans d'attente, et puis soudain, des images sorties des fonds marins percent le mystère. Carnets de bord, sabordage, équipage décimé : l'histoire du Tonnant refait surface, aussi troublante que l'eau de Cadix.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "En Allemagne, le renseignement redoute des attaques russes contre les dirigeants de l’armement",
-      "link": "https://armees.com/menace-russe-dirigeants-defense-allemagne/",
-      "pubDate": "2026-12-24T06:05:00.000Z",
-      "description": "Les entreprises qui fournissent l’Ukraine sont particulièrement exposées, estime le renseignement intérieur du Bade-Wurtemberg. Dans ce Land, la police vient de déjouer un projet d’incendie chez un fabricant de pièces pour drones. Elle cherche encore qui aurait donné l’ordre.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "En Serbie, des drones auraient frappé une usine militaire sur ordre de Moscou",
-      "link": "https://armees.com/serbie-drones-explosion-usine-militaire-russie/",
-      "pubDate": "2026-12-24T05:45:00.000Z",
-      "description": "Les explosions qui ont fait au moins 20 morts dans une usine d'explosifs militaires près de Belgrade pourraient avoir été provoquées par des drones armés. Selon des responsables occidentaux cités par le New York Times, les soupçons se portent sur le renseignement militaire russe. Les autorités serbes poursuivent leurs investigations.",
       "sourceKey": "armees_com"
     },
     {
