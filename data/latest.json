@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:02:43.932Z",
+  "generatedAt": "2026-12-25T15:45:55.182Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard",
+      "link": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
+      "pubDate": "2026-12-25T11:21:51.000Z",
+      "description": "Encore mis en œuvre par le 4e Régiment de Chasseurs [RCh], rattaché à la 27e Brigade d’Infanterie de Montagne [BIM], l’engin blindé de reconnaissance et d’appui-feu AMX-10RCR a eu maintes occasions de démontrer sa capacité à évoluer en milieu montagnard, comme par exemple en Afghanistan. Son successeur, le Jaguar, saura-t-il en faire autant ? Pour...\nCet article Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Zone Militaire vous souhaite un très joyeux Noël 2026 !",
+      "link": "https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/",
+      "pubDate": "2026-12-25T10:00:12.000Z",
+      "description": "Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que vous soyez en famille, en opération, seuls ou avec vos frères d’armes, Zone Militaire vous souhaite un heureux Noël 2026. Une pensée particulière pour ceux qui, ici ou ailleurs, au bout du monde ou dans le silence d’un...\nCet article Zone Militaire vous souhaite un très joyeux Noël 2026 ! est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Le plan du SSA pour transformer trains et bus en ambulances improvisées",
+      "link": "https://forcesoperations.com/le-plan-du-ssa-pour-transformer-trains-et-bus-en-ambulances-improvisees/",
+      "pubDate": "2026-12-25T09:22:43.000Z",
+      "description": "Modifier certains véhicules civils pour l'évacuation médicale, c'est l'idée soutenue par le Service de santé des armées (SSA) pour répondre à l'enjeu accru de mobilité qu'imposerait un engagement opérationnel d'envergure. \nThe post Le plan du SSA pour transformer trains et bus en ambulances improvisées appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
     {
       "title": "Poutine rompt le silence et prononce une phrase sur la menace russe en Europe : « Personne ne veut entendre ce que je vais dire »",
       "link": "https://armees.com/poutine-rompt-le-silence-et-prononce-une-phrase-sur-la-menace-russe-en-europe-personne-ne-veut-entendre-ce-que-je-vais-dire/",
@@ -234,20 +255,6 @@
       "sourceKey": "geo"
     },
     {
-      "title": "Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4",
-      "link": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/",
-      "pubDate": "2026-12-22T18:35:03.000Z",
-      "description": "Lancée après les attentats jihadistes commis à Paris en janvier 2015 avec 10 000 soldats, l’opération intérieure [OPINT] Sentinelle n’a cessé d’évoluer. Désormais, elle ne concerne plus seulement la lutte contre le terrorisme étant donné qu’elle est appelée à intervenir en soutien des forces de sécurité intérieure pour traiter d’autres menaces, comme les feux de...\nCet article Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars",
-      "link": "https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/",
-      "pubDate": "2026-12-22T17:25:55.000Z",
-      "description": "Entre provocations diplomatiques et bras de fer commercial, les relations entre Washington et Ottawa sont mises à rude épreuve depuis le retour du président Trump à la Maison Blanche. Cette situation a conduit le Canada à diversifier ses partenariats et ses alliances, en se tournant notamment vers l’Union européenne. Ainsi, il a rejoint l’initiative SAFE...\nCet article Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
       "link": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
       "pubDate": "2026-12-21T14:30:02.000Z",
@@ -379,13 +386,6 @@
       "pubDate": "2026-12-09T19:43:17.000Z",
       "description": "Cette arme, pouvant atteindre une cible à plus de 2 500 kilomètres, pourrait être livrée aux forces armées à l’horizon 2035. Paris et la Commission s’inquiètent des lacunes européennes dans ce domaine face à la Russie.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Victoire au Danemark pour la mitrailleuse FN Evolys",
-      "link": "https://forcesoperations.com/victoire-au-danemark-pour-la-mitrailleuse-fn-evolys/",
-      "pubDate": "2026-12-09T09:32:25.000Z",
-      "description": "Après la France, la mitrailleuse légère FN Evolys de l'armurier belge FN Herstal a cette fois convaincu les forces armées danoises. Un contrat vient d'être signé pour des premières livraisons imminentes.\nThe post Victoire au Danemark pour la mitrailleuse FN Evolys appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "« L’augmentation des dépenses militaires en Europe, encouragée par Donald Trump, profite avant tout aux entreprises du continent, ce qui n’était pas le but recherché par la Maison Blanche »",
