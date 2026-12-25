@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:19:16.284Z",
+  "generatedAt": "2026-12-25T01:27:40.604Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Défense : Bruxelles demande à l’ambassadeur américain de modérer ses propos",
+      "link": "https://armees.com/belgique-washington-prevot-report-decision-defense/",
+      "pubDate": "2026-12-24T19:50:44.000Z",
+      "description": "Le report d’une décision d’achat de défense par le gouvernement belge démissionnaire a déclenché un différend avec Washington. Maxime Prévot a rappelé le 23 décembre que la décision appartient à Bruxelles.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "L’armée de l’Air & de l’Espace valide une nouvelle capacité pour le drone MQ-9A Reaper",
       "link": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/",
@@ -168,13 +175,6 @@
       "link": "https://armees.com/serbie-drones-explosion-usine-militaire-russie/",
       "pubDate": "2026-12-24T05:45:00.000Z",
       "description": "Les explosions qui ont fait au moins 20 morts dans une usine d'explosifs militaires près de Belgrade pourraient avoir été provoquées par des drones armés. Selon des responsables occidentaux cités par le New York Times, les soupçons se portent sur le renseignement militaire russe. Les autorités serbes poursuivent leurs investigations.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Ces missiles japonais qui poussent la Corée du Nord à menacer tout l’archipel",
-      "link": "https://armees.com/japon-missiles-type-25-coree-nord-menaces/",
-      "pubDate": "2026-12-24T05:25:00.000Z",
-      "description": "Douze jours après le déploiement d’un nouveau système de missiles japonais sur l’île de Hokkaidō, la Corée du Nord a étendu ses menaces à l’ensemble du Japon. Au cœur des inquiétudes de Pyongyang, la capacité nouvelle de son voisin à frapper à longue distance.",
       "sourceKey": "armees_com"
     },
     {
