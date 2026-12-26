@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:19:30.109Z",
+  "generatedAt": "2026-12-26T14:17:22.395Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,55 @@
     }
   ],
   "items": [
+    {
+      "title": "L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»",
+      "link": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
+      "pubDate": "2026-12-26T13:44:21.000Z",
+      "description": "En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils de chasse de calibre 12 optimisés par l’armurier italien Benelli pour la lutte antidrone. Plus précisément, cette arme est dotée du système «Advanced Impact», lequel augmente la vitesse de la cartouche de chevrotine d’environ 20...\nCet article L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin» est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Retraites militaires : pourquoi l’État doit sanctuariser le pouvoir d’achat des pensions",
+      "link": "https://armees.com/retraites-militaires-sanctuariser-pensions-certification-services/",
+      "pubDate": "2026-12-26T13:33:39.000Z",
+      "description": "Le statut militaire impose des obligations particulières. Jean-Baptiste Giraud propose de protéger intégralement le pouvoir d’achat des pensions militaires de retraite, à partir de services certifiés par l’autorité militaire et le SRE.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Gendarmes et militaires, le plafond de 7 000 euros épargne la reconversion dans le privé",
+      "link": "https://armees.com/retraite-militaire-2027/",
+      "pubDate": "2026-12-26T12:30:00.000Z",
+      "description": "Un ancien militaire qui signe un contrat de travail dans une entreprise en janvier 2027 pourra conserver l’intégralité de sa pension militaire. Pour ceux qui servent encore en gendarmerie mobile, une autre ligne change au 1er janvier, celle des indemnités de déplacement.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101",
+      "link": "https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/",
+      "pubDate": "2026-12-26T11:06:24.000Z",
+      "description": "Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «objet» volant avec un missile AIM-120 AMRAAM à une vingtaine de kilomètres au nord-est de la ville de Pihtipudas, située...\nCet article L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101 est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Guerre en Ukraine, début de la trêve de Noël : Macron critique le « cynisme » russe après des bombardements, le point sur la nuit",
+      "link": "https://armees.com/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-critique-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit/",
+      "pubDate": "2026-12-26T07:05:17.000Z",
+      "description": "Six morts, un siège de la Croix-Rouge touché, une trêve censée démarrer quelques heures plus tard. Comment Macron a réagi et ce que prévoient vraiment ces accords fragiles entre Kiev et Moscou.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un chasseur finlandais abat un objet non identifié qui a traversé la frontière russe",
+      "link": "https://armees.com/un-chasseur-finlandais-abat-un-objet-non-identifie-qui-a-traverse-la-frontiere-russe/",
+      "pubDate": "2026-12-26T06:35:52.000Z",
+      "description": "Un chasseur finlandais vient d'abattre un objet volant venu de Russie, une première depuis 1945. Drone ou missile ? L'origine reste mystérieuse, l'enquête s'annonce explosive.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "ISS : deux astronautes sortent en urgence dans l’espace pour réparer la veille de Noël",
+      "link": "https://armees.com/iss-deux-astronautes-sortent-en-urgence-dans-lespace-pour-reparer-la-veille-de-noel/",
+      "pubDate": "2026-12-26T06:05:13.000Z",
+      "description": "Noël sous haute tension à 400 km d'altitude : un système de refroidissement de l'ISS lâche, deux astronautes bloqués en pleine réparation. Combien de sorties spatiales faudra-t-il encore pour sauver la station ?",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Missile probablement russe en Finlande : les pays nordiques et baltes veulent renforcer leur défense aérienne",
       "link": "https://armees.com/finlande-missile-probable-russe-defense-aerienne-nordique-otan/",
@@ -164,41 +213,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Après le Swiftsure, la Royal Navy a encore 22 sous-marins nucléaires à démanteler",
-      "link": "https://armees.com/hms-swiftsure-demantelement-royal-navy/",
-      "pubDate": "2026-12-24T07:30:00.000Z",
-      "description": "Le HMS Swiftsure a passé dix-neuf ans en service et trente-quatre de plus à attendre la fin de son démantèlement. Pour ses successeurs, une bonne partie du travail se jouera à l’autre bout du pays, à Devonport.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le Paraguay mobilise ses forces armées pour 120 jours face aux inondations",
-      "link": "https://armees.com/paraguay-forces-armees-mobilisation-inondations/",
-      "pubDate": "2026-12-24T07:19:00.000Z",
-      "description": "Confronté à des inondations qui touchent plus de 200 000 personnes, le Paraguay autorise l’engagement de l’ensemble de ses moyens militaires. Un centre de coordination installé au commandement des forces armées doit organiser la réponse des différentes institutions.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : la Russie a recruté au moins 43 Thaïlandais, dont des volontaires",
-      "link": "https://armees.com/guerre-ukraine-recrutement-armee-russe-thailandais/",
-      "pubDate": "2026-12-24T07:10:00.000Z",
-      "description": "Certains pensaient trouver un emploi civil en Russie. D’autres savaient parfaitement qu’ils allaient faire la guerre. La Thaïlande reconnaît que plusieurs dizaines de ses ressortissants ont rejoint les rangs de l’armée russe. Et les sommes proposées aux candidats ont de quoi donner le vertige.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pologne, accumulation d’obstacles à la frontière russe face aux tensions grandissantes",
-      "link": "https://armees.com/pologne-accumulation-dobstacles-a-la-frontiere-russe-face-aux-tensions-grandissantes/",
-      "pubDate": "2026-12-24T07:05:39.000Z",
-      "description": "600 mines en 22 minutes : la Pologne dévoile son arsenal secret face à Kaliningrad. Tranchées, blocs de béton, mines automatisées... jusqu'où ira ce « bouclier de l'Est » attendu pour 2028 ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un Rafale neutralisé par la Chine, ce duel qui modifie tout",
-      "link": "https://armees.com/un-rafale-neutralise-par-la-chine-ce-duel-qui-modifie-tout/",
-      "pubDate": "2026-12-24T06:35:21.000Z",
-      "description": "Un missile chinois, un Rafale français abattu, et une guerre des versions entre l'Inde et le Pakistan. Pékin revendique, New Delhi se tait. Que s'est-il vraiment passé au-dessus du Cachemire ?",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales",
       "link": "https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/",
       "pubDate": "2026-12-23T18:24:06.000Z",
@@ -220,25 +234,11 @@
       "sourceKey": "geo"
     },
     {
-      "title": "Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas",
-      "link": "https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/",
-      "pubDate": "2026-12-23T15:20:00.000Z",
-      "description": "Entre 2014 et 2021, sur fond de tensions engendrées par l’annexion de la Crimée, Helsinki a recensé, chaque année, entre une et trois violations de son espace aérien par des aéronefs d’État russes, principalement au-dessus du golfe de Finlande. Après le début de la guerre en Ukraine, si leur nombre est resté stable, ces incidents...\nCet article Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
       "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
       "link": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
       "pubDate": "2026-12-23T13:00:01.000Z",
       "description": "« La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Mais l’arrivée de nouvelles technologies, le retour des guerres et l’endettement du pays menacent ce modèle.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine",
-      "link": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
-      "pubDate": "2026-12-23T11:52:36.000Z",
-      "description": "Aligner plusieurs modèles d’avions de combat n’est sans doute pas pertinent au regard des contraintes en matière de logistique, de maintien en condition opérationnelle et de formation. Pourtant, ayant reçu l’assurance que seize JAS-39 Gripen C/D allaient lui être livrés au début de l’année 2027 alors qu’elle dispose déjà de plusieurs dizaines de F-16 et...\nCet article L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Un supplément de « Made in France » pour les artilleurs slovènes",
