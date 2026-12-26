@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:01:38.884Z",
+  "generatedAt": "2026-12-26T01:14:35.185Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Missile probablement russe en Finlande : les pays nordiques et baltes veulent renforcer leur défense aérienne",
+      "link": "https://armees.com/finlande-missile-probable-russe-defense-aerienne-nordique-otan/",
+      "pubDate": "2026-12-25T20:05:37.000Z",
+      "description": "Helsinki juge désormais très probable l’origine russe de l’engin intercepté, sans établir qu’il visait la Finlande. Les huit pays nordiques et baltes veulent renforcer leur défense commune.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard",
       "link": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
@@ -189,13 +196,6 @@
       "link": "https://armees.com/un-rafale-neutralise-par-la-chine-ce-duel-qui-modifie-tout/",
       "pubDate": "2026-12-24T06:35:21.000Z",
       "description": "Un missile chinois, un Rafale français abattu, et une guerre des versions entre l'Inde et le Pakistan. Pékin revendique, New Delhi se tait. Que s'est-il vraiment passé au-dessus du Cachemire ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "AB-24 Boréal : l’aéronef qui a troqué ses armes contre des cadeaux",
-      "link": "https://armees.com/ab-24-boreal-traineau-pere-noel/",
-      "pubDate": "2026-12-24T06:30:00.000Z",
-      "description": "Mitraillettes à chocolats, canons à jouets et stocks de bombes glacées : découvrez l’AB-24 Boréal, l’aéronef de Noël conçu pour faire la paix.",
       "sourceKey": "armees_com"
     },
     {
