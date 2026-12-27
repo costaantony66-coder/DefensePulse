@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:53:02.904Z",
+  "generatedAt": "2026-12-27T08:01:37.892Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,34 @@
     }
   ],
   "items": [
+    {
+      "title": "L’Agence de l’innovation de défense va expérimenter un drone intercepteur lançable depuis une arme du fantassin",
+      "link": "https://armees.com/lagence-de-linnovation-de-defense-va-experimenter-un-drone-intercepteur-lancable-depuis-une-arme-du-fantassin/",
+      "pubDate": "2026-12-27T07:05:37.000Z",
+      "description": "Un soldat seul, une arme d'épaule, et un drone FPV neutralisé en quelques secondes. Six technologies françaises s'affrontent pour équiper nos fantassins face à la menace qui plane sur le champ de bataille.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un signal radio à 11,5 années-lumière pourrait venir d’une planète : 200 téraoctets étudiés à Bologne",
+      "link": "https://armees.com/un-signal-radio-a-115-annees-lumiere-pourrait-venir-dune-planete-200-teraoctets-etudies-a-bologne/",
+      "pubDate": "2026-12-27T06:35:10.000Z",
+      "description": "Une heure. C'est tout ce qu'il a fallu à LOFAR pour capter un signal radio mystérieux venu d'un système à 11,5 années-lumière. Planète gazeuse cachée ou interaction magnétique inédite ? Les astronomes hésitent encore.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Il sera la base pour la production en série : premier vol du nouveau prototype de l’avion de chasse turc Kaan",
+      "link": "https://armees.com/il-sera-la-base-pour-la-production-en-serie-premier-vol-du-nouveau-prototype-de-lavion-de-chasse-turc-kaan/",
+      "pubDate": "2026-12-27T06:05:32.000Z",
+      "description": "15 minutes de vol, 230 nœuds, et déjà 48 appareils vendus à l'Indonésie pour 10 milliards de dollars. Le chasseur furtif turc Kaan vient de franchir une étape que peu de pays maîtrisent.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est",
+      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
+      "pubDate": "2026-12-27T04:30:12.000Z",
+      "description": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe.",
+      "sourceKey": "geo"
+    },
     {
       "title": "Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés",
       "link": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
@@ -192,32 +220,11 @@
       "sourceKey": "fob"
     },
     {
-      "title": "Ukraine : la trêve de Noël s’étend jusqu’en mer Noire",
-      "link": "https://armees.com/ukraine-treve-noel-ordres-armees-mer-noire/",
-      "pubDate": "2026-12-24T08:30:00.000Z",
-      "description": "Les canons doivent se taire sur le front et les frappes à longue portée cesser dans les villes ukrainiennes. L’état-major de Kyiv inclut aussi les eaux de la mer Noire dans le périmètre de la trêve de Noël. Pour les civils, la consigne en cas d’alerte aérienne reste la même.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
       "link": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
       "pubDate": "2026-12-24T08:00:04.000Z",
       "description": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Face aux drones, les militaires britanniques pourront intervenir sans attendre la police",
-      "link": "https://armees.com/drones-bases-britanniques-intervention/",
-      "pubDate": "2026-12-24T08:00:00.000Z",
-      "description": "Le Royaume-Uni étend ce 24 décembre les interdictions de survol par drone à quelque 155 emplacements supplémentaires. Pour les soldats de garde, la possibilité de tirer sur un drone pose la question de l’équipement disponible dans chaque caserne.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Qui se cache derrière ShinyHunters depuis les arrestations en France ?",
-      "link": "https://armees.com/shinyhunters-attribution-attaques-arrestations/",
-      "pubDate": "2026-12-24T07:55:00.000Z",
-      "description": "À Seattle, les procureurs affirment qu’un Français avait prévu que d’autres puissent utiliser ses comptes après son arrestation. De quoi compliquer l’attribution des attaques revendiquées sous le nom de ShinyHunters, y compris celle qui a visé le FBI en septembre 2026.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales",
@@ -406,13 +413,6 @@
       "link": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
       "pubDate": "2026-12-04T09:00:05.000Z",
       "description": "La candidate du Rassemblement national prône en cas de victoire une sortie du commandement militaire intégré de l’Alliance atlantique, alors que son rival de La France insoumise se fixe toujours pour objectif une sortie « par étapes » de l’OTAN.",
-      "sourceKey": "geo"
-    },
-    {
-      "title": "La Grèce va construire un nouvel abri antiaérien à Athènes sur un ancien site olympique, le premier depuis plus de quatre-vingts ans",
-      "link": "https://www.lemonde.fr/international/article/2026/12/03/la-grece-va-construire-un-nouvel-abri-antiaerien-a-athenes-sur-un-ancien-site-olympique-le-premier-depuis-plus-de-quatre-vingts-ans_6817912_3210.html",
-      "pubDate": "2026-12-03T16:15:09.000Z",
-      "description": "La Grèce a procédé ces dernières années à une refonte de sa défense, et cette initiative s’inscrit, selon le ministre de la défense, dans la préparation préventive du pays, sans les associer à un scénario précis d’escalade militaire imminente. Ce nouvel abri doit être prêt d’ici 2030.",
       "sourceKey": "geo"
     }
   ]
