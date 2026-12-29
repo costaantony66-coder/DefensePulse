@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:05:31.580Z",
+  "generatedAt": "2026-12-29T12:39:16.718Z",
   "sources": [
     {
       "key": "opex",
@@ -24,18 +24,130 @@
   ],
   "items": [
     {
+      "title": "Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye",
+      "link": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
+      "pubDate": "2026-12-29T11:58:21.000Z",
+      "description": "Conçu par Saab à partir d’un Bombardier Global 6000 ou 6500, l’avion de détection et de commandement aéroportés [AEW&C] GlobalEye enchaîne les succès à l’exportation depuis quelques mois. Ainsi, la France en a commandé deux appareils de ce type [plus deux autres en option] et l’Otan l’a sélectionné pour remplacer les E-3A Sentry de sa...\nCet article Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Corée du Nord, que peuvent acheter les cryptomonnaies volées ?",
+      "link": "https://armees.com/coree-nord-cryptomonnaies-achats-militaires-2026/",
+      "pubDate": "2026-12-29T10:50:00.000Z",
+      "description": "Séoul attribue à Pyongyang le vol de 6,95 milliards de dollars d’actifs numériques en 2026. Pour régler certaines transactions militaires en cryptomonnaies, le régime a déjà trouvé des interlocuteurs, selon onze pays dont la France.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "L’Ukraine et la Russie vont échanger 1 400 prisonniers",
+      "link": "https://armees.com/echange-1400-prisonniers-ukraine-russie-strategie/",
+      "pubDate": "2026-12-29T09:45:00.000Z",
+      "description": "L'Ukraine et la Russie prévoient un échange de 700 prisonniers de chaque côté d'ici fin décembre 2026. Ce troisième échange en deux semaines porte le total des libérations à 3 404, illustrant les capacités logistiques des deux belligérants malgré le conflit.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Tsahal : plus de 60 % des volontaires de la promotion de novembre viennent de France",
+      "link": "https://armees.com/tsahal-volontaires-francais-recrutement-mahal/",
+      "pubDate": "2026-12-29T09:15:00.000Z",
+      "description": "L’armée israélienne attire de plus en plus de volontaires étrangers depuis les attaques du 7 octobre 2023. Et la France occupe une place particulièrement importante dans ce recrutement. Lors de la dernière incorporation du programme Mahal, en novembre 2026, plus de six recrues sur dix venaient de l’Hexagone.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Iran : quand l’US Air Force avait les bombes, mais pas de quoi les utiliser",
+      "link": "https://armees.com/guerre-iran-us-air-force-logistique-munitions/",
+      "pubDate": "2026-12-29T09:10:00.000Z",
+      "description": "Sur certaines bases américaines, les corps de bombes étaient arrivés avant les kits d’empennage. Le général qui dirigeait la campagne aérienne contre l’Iran avait raconté la mésaventure dès septembre. Une étude confidentielle révélée le 27 décembre 2026 donne la mesure des difficultés qu’a rencontrées l’US Air Force pour soutenir le rythme des frappes.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pour justifier ses frappes sur Cuba, Washington montre un drone de loisir commercialisé en 2013",
+      "link": "https://armees.com/cuba-drone-skywalker-x8-frappes-americaines/",
+      "pubDate": "2026-12-29T08:40:00.000Z",
+      "description": "Parmi les armes qui auraient justifié le bombardement du port de La Havane par les États-Unis, le 28 décembre 2026, figure un appareil que les amateurs d’aéromodélisme connaissent bien. Le Skywalker X8, une aile volante en mousse de fabrication chinoise, faisait déjà l’objet d’essais sur Internet il y a plus de treize ans.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi la guerre au Soudan s’étend vers l’Éthiopie",
+      "link": "https://armees.com/soudan-fsr-nouveau-front-escalade-militaire-2026/",
+      "pubDate": "2026-12-29T08:15:00.000Z",
+      "description": "Des combats intenses éclatent dans l'État de Gedaref, Soudan, où les Forces de soutien rapide (FSR) mènent une offensive depuis le territoire éthiopien. Le Soudan accuse l'Éthiopie de soutenir cette escalade, ouvrant un nouveau front dans la guerre civile et menaçant de déstabiliser la région.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi les radars que veut installer l’Allemagne inquiètent autant la Russie",
+      "link": "https://armees.com/russie-menace-radars-allemands-pologne-roumanie/",
+      "pubDate": "2026-12-29T08:09:00.000Z",
+      "description": "La Russie menace de frapper les futurs radars allemands en Pologne et en Roumanie en cas d’agression directe de l’OTAN. Ces équipements permettraient aux Européens de détecter plus tôt certains missiles balistiques russes et de réduire leur dépendance aux satellites américains.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Une enquête ouverte après l’inondation du HMS Glasgow en Écosse",
+      "link": "https://armees.com/hms-glasgow-inondation-fregate-type-26/",
+      "pubDate": "2026-12-29T07:45:00.000Z",
+      "description": "Dans la nuit du 25 au 26 décembre 2026, la première frégate britannique de Type 26 a pris l’eau au chantier de BAE Systems, en Écosse. Le constructeur a confirmé le 27 décembre que toute l’eau avait été pompée. L’étendue des dégâts reste inconnue.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "À Gaza, le ministère de la Santé recense au moins 1 849 morts depuis le cessez-le-feu",
+      "link": "https://armees.com/gaza-cessez-le-feu-ligne-jaune-frappes/",
+      "pubDate": "2026-12-29T07:13:00.000Z",
+      "description": "Sur les 75 000 morts annoncés le 28 décembre 2026 par le ministère de la Santé de Gaza, au moins 1 849 ont été tués depuis le cessez-le-feu. Les incidents documentés en décembre montrent comment les opérations israéliennes se poursuivent de part et d’autre de la ligne jaune.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Le directeur de la NASA appuie le retour du statut de Pluton comme planète après l’appel d’un enfant",
+      "link": "https://armees.com/le-directeur-de-la-nasa-appuie-le-retour-du-statut-de-pluton-comme-planete-apres-lappel-dun-enfant/",
+      "pubDate": "2026-12-29T07:05:20.000Z",
+      "description": "Dix ans après son dégradation, Pluton pourrait redevenir une vraie planète. Le patron de la NASA le réclame devant le Sénat, porté par la lettre bouleversante d'une écolière de 10 ans.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un allié de Poutine déploie des troupes internes à la frontière ukrainienne, nous ne craignons rien",
+      "link": "https://armees.com/un-allie-de-poutine-deploie-des-troupes-internes-a-la-frontiere-ukrainienne-nous-ne-craignons-rien/",
+      "pubDate": "2026-12-29T06:35:51.000Z",
+      "description": "Des missiles russes repérés au-dessus de Gomel, des troupes internes déployées sur toute la frontière ukrainienne... Minsk jure qu'il s'agit juste des fêtes de fin d'année. Vraiment ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : Fico demande à Poutine des trêves plus fréquentes",
+      "link": "https://armees.com/ukraine-fico-poutine-treves-prisonniers/",
+      "pubDate": "2026-12-29T06:25:00.000Z",
+      "description": "Au Kremlin, le Premier ministre slovaque a également plaidé pour davantage d’échanges de prisonniers. Les trois trêves des fêtes étaient déjà prévues avant sa visite.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Les nouveaux filtres de Gemini concernent-ils le Pentagone ?",
+      "link": "https://armees.com/google-gemini-pentagone-cryptographie-restrictions-ia/",
+      "pubDate": "2026-12-29T06:20:00.000Z",
+      "description": "Google commence à restreindre les capacités de son intelligence artificielle dans le domaine de la cryptographie. Une décision qui intéresse particulièrement le Pentagone, où Gemini est déjà utilisé pour des travaux non classifiés. La portée exacte de ces restrictions dans l’environnement militaire américain reste à préciser.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Missile russe abattu, Vladimir Poutine admet une « défaillance technique » envers la Finlande",
+      "link": "https://armees.com/missile-russe-abattu-vladimir-poutine-admet-une-defaillance-technique-envers-la-finlande/",
+      "pubDate": "2026-12-29T06:05:52.000Z",
+      "description": "Un missile russe traqué trente-cinq minutes au-dessus de la Finlande, Poutine qui s'excuse fait rarissime. Entre dysfonctionnement technique allégué et tensions avec l'OTAN, l'enquête réserve encore bien des surprises.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Anthropic assure que son test de Claude Desktop a épargné Claude for Government",
+      "link": "https://armees.com/anthropic-claude-desktop-test-antifraude-defense-americaine/",
+      "pubDate": "2026-12-29T05:45:00.000Z",
+      "description": "Le contrôle des ordinateurs révélé dans Claude Desktop n’a jamais été activé sur l’offre destinée aux administrations américaines, assure Anthropic. L’éditeur commercialise aussi, sous un nom presque identique, des modèles réservés aux environnements classifiés.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Avant les frappes sur Cuba, que savaient les parieurs de Polymarket ?",
+      "link": "https://armees.com/polymarket-cuba-frappes-secret-militaire/",
+      "pubDate": "2026-12-29T05:30:00.000Z",
+      "description": "Un pari de 1 127 dollars a précédé de 70 minutes l’annonce des frappes américaines sur Cuba. Selon le cabinet BETINT, 61 comptes récents ont misé sur une attaque américaine contre Cuba. L’affaire Maduro donne une raison de s’intéresser à leurs titulaires. Encore faut-il savoir ce que ces derniers pouvaient apprendre en lisant la presse.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter",
       "link": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
       "pubDate": "2026-12-28T18:32:02.000Z",
       "description": "Encore récemment, le Bangladesh envisageait de se procurer des avions de combat de facture européenne pour remplacer la trentaine de Chengdu J-7 [variante chinoise du MiG-21 soviétique, ndlr] et les quelques MiG-29 Fulcrum de conception russe en service au sein de ses forces aériennes. Le Rafale de Dassault Aviation fut même donné favori face à...\nCet article Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Missile russe en Finlande : Poutine cherche-t-il à éviter l’escalade avec l’OTAN ?",
-      "link": "https://armees.com/missile-russe-finlande-poutine-excuses-escalade-otan/",
-      "pubDate": "2026-12-28T18:31:38.000Z",
-      "description": "Vladimir Poutine a présenté ses excuses à Alexander Stubb après la violation de l’espace aérien finlandais par un missile russe. Helsinki exige des explications et entend décider des suites avec ses alliés de l’OTAN et de l’Union européenne.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Allemagne : La Bavière veut autoriser les entreprises «stratégiques» à abattre les drones indésirables",
@@ -59,116 +171,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Ukraine : Zelensky redoute une attaque russe avec 70 missiles avant le Nouvel An",
-      "link": "https://armees.com/ukraine-zelensky-attaque-russe-70-missiles-nouvel-an/",
-      "pubDate": "2026-12-28T14:15:00.000Z",
-      "description": "Le renseignement militaire ukrainien estime que Moscou prépare une frappe de grande ampleur. Lundi 28 décembre, Volodymyr Zelensky a précisé la menace évoquée samedi et demandé à ses ministres de relancer les alliés de Kiev.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi les compagnies sont invitées à éviter Cuba même à 10 000 mètres",
-      "link": "https://armees.com/cuba-survol-risque-defense-antiaerienne/",
-      "pubDate": "2026-12-28T14:10:00.000Z",
-      "description": "Après les frappes américaines sur La Havane, un avion de ligne qui passe au-dessus de Cuba à 10 000 mètres est tout aussi concerné par l’avis européen qu’un appareil qui s’apprête à y atterrir. L’Agence de l’Union européenne pour la sécurité aérienne (AESA) redoute notamment une erreur d’identification par la défense antiaérienne.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Une pièce de siège éjectable dans un colis de chocolats ? La piste du système de secours",
-      "link": "https://armees.com/chocolats-martin-baker-siege-ejectable-abu/",
-      "pubDate": "2026-12-28T14:10:00.000Z",
-      "description": "Un Américain aurait trouvé une pièce Martin-Baker sur ses chocolats Ghirardelli. Trois lettres, ABU, ont mis les internautes sur la piste d’un mécanisme qui intervient alors que le pilote a déjà quitté son avion.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cuba : les F-35 américains frappent La Havane, que reste-t-il du programme de drones cubain ?",
-      "link": "https://armees.com/cuba-frappes-americaines-f35-drones-la-havane/",
-      "pubDate": "2026-12-28T12:18:52.000Z",
-      "description": "Les États-Unis ont bombardé, dans la nuit du 27 au 28 décembre 2026, des installations militaires situées dans le port de La Havane. Donald Trump affirme avoir détruit le programme cubain de drones et de missiles offensifs. Une opération menée par des chasseurs furtifs F-35 dont le bilan militaire reste encore largement à établir.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Des chasseurs-bombardiers américains F-35 ont visé des installations militaires à La Havane",
       "link": "https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane/",
       "pubDate": "2026-12-28T11:52:43.000Z",
       "description": "Les premiers signes sérieux d’une possible action militaire des États-Unis contre Cuba apparurent au mois de mai, quand le site d’information Axios s’était fait l’écho d’une note confidentielle du renseignement américain affirmant que les forces cubaines auraient acquis environ 300 drones d’attaque, aériens et navals, auprès de la Russie et de l’Iran à partir de...\nCet article Des chasseurs-bombardiers américains F-35 ont visé des installations militaires à La Havane est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Comment la Finlande a neutralisé un missile russe",
-      "link": "https://armees.com/kh-101-finlande-defense-aerienne-otan-2026/",
-      "pubDate": "2026-12-28T10:25:12.000Z",
-      "description": "Le 23 décembre 2026, la Finlande a abattu un missile russe Kh-101 qui avait violé son espace aérien. Cet incident met en lumière la réactivité des défenses finlandaises et soulève des questions stratégiques pour l'OTAN.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les F-35 américains frappent Cuba, Donald Trump menace déjà de lancer une deuxième attaque",
-      "link": "https://armees.com/cuba-frappes-f35-americains-trump-drones-missiles/",
-      "pubDate": "2026-12-28T08:44:28.000Z",
-      "description": "Les États-Unis ont engagé des chasseurs furtifs F-35 contre des installations militaires cubaines dans la nuit du 27 au 28 décembre 2026. Washington affirme avoir détruit l’arsenal offensif de l’île. Donald Trump prévient qu’une riposte de La Havane entraînerait une nouvelle offensive, d’une ampleur supérieure à la première.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "StravaLeaks : les gardes du corps de Poutine révèlent un lieu caché",
-      "link": "https://armees.com/strava-fuite-securite-poutine-gardes-corps/",
-      "pubDate": "2026-12-28T08:02:30.000Z",
-      "description": "Une application de suivi d'activités sportives a permis d'identifier et de cartographier les déplacements des gardes du corps de Vladimir Poutine, révélant l'emplacement exact de résidences présumées. Ce cas d'école met en lumière la vulnérabilité créée par la fusion entre vies numériques et missions de sécurité d'État.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Frappe à Cuba : quels drones et missiles Washington dit-il avoir détruits ?",
-      "link": "https://armees.com/cuba-frappe-drones-missiles-la-havane/",
-      "pubDate": "2026-12-28T07:38:13.000Z",
-      "description": "Donald Trump décrit une activité d’assemblage et d’essais de drones dans le port de La Havane. Sur les missiles, également cités pour justifier la frappe, le président américain donne beaucoup moins de détails.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Cuba : plus de 20 avions ravitailleurs américains activés en Floride en 24 heures, un navire de guerre repéré près de l’île",
-      "link": "https://armees.com/cuba-plus-de-20-avions-ravitailleurs-americains-actives-en-floride-en-24-heures-un-navire-de-guerre-repere-pres-de-lile/",
-      "pubDate": "2026-12-28T07:05:01.000Z",
-      "description": "20 ravitailleurs, un navire de guerre à 50 km des côtes, une saisie de carburant... Entre Washington et La Havane, la tension monte d'un cran. Trump tranchera « dans les prochaines semaines ». Que prépare réellement l'armée américaine ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "FP-7 et Sapsan : ce que l’Ukraine vient de réaliser pour la première fois en Russie",
-      "link": "https://armees.com/ukraine-missiles-balistiques-fp7-sapsan-russie/",
-      "pubDate": "2026-12-28T06:45:00.000Z",
-      "description": "L’armée ukrainienne revendique une frappe combinée contre une installation militaire russe avec quatre modèles de missiles de fabrication nationale. Une opération qui confirme la montée en puissance de son programme balistique, dont les premières utilisations au combat remontent toutefois à plusieurs mois.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Poutine impose la conscription de 286 000 recrues supplémentaires en 2027",
-      "link": "https://armees.com/poutine-impose-la-conscription-de-286-000-recrues-supplementaires-en-2027/",
-      "pubDate": "2026-12-28T06:35:52.000Z",
-      "description": "286 000 hommes appelés pour 2027, un record sous Poutine. Pendant que Moscou nie tout lien avec l'Ukraine, un chiffre glaçant circule : les pertes russes dépasseraient désormais les recrutements mensuels.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Iran : Washington avait demandé un contact direct sous quelques jours pour éviter l’escalade",
-      "link": "https://armees.com/guerre-iran-etats-unis-escalade-militaire-blocus-naval/",
-      "pubDate": "2026-12-28T06:35:00.000Z",
-      "description": "Les États-Unis avaient demandé à l’Iran de reprendre rapidement le dialogue pour éviter une nouvelle escalade militaire. Plus de deux semaines après la réception présumée du message, le blocus naval américain reste en vigueur et Donald Trump envisage toujours une reprise des opérations.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "De Gaulle : le bureau où il a écrit ses Mémoires de guerre classé monument historique",
-      "link": "https://armees.com/de-gaulle-bureau-memoires-guerre-boisserie-classement/",
-      "pubDate": "2026-12-28T06:30:00.000Z",
-      "description": "À Colombey-les-Deux-Églises, le bureau dans lequel Charles de Gaulle a raconté les combats de la France libre bénéficie désormais du plus haut niveau de protection des monuments historiques. Une pièce aménagée dans une demeure que les troupes allemandes avaient incendiée pendant la Seconde Guerre mondiale.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pologne, le drone retrouvé près de Lublin pourrait être un Geran-5 russe",
-      "link": "https://armees.com/pologne-le-drone-retrouve-pres-de-lublin-pourrait-etre-un-geran-5-russe/",
-      "pubDate": "2026-12-28T06:05:49.000Z",
-      "description": "Un drone russe s'écrase en Pologne après seulement deux minutes et demie dans l'espace aérien polonais. Traces d'explosion, vitres brisées : que s'est-il vraiment passé à Miętkie-Kolonia ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Qui devait utiliser les puces Nvidia H800 du dossier Megaspeed ?",
-      "link": "https://armees.com/megaspeed-nvidia-h800-controle-exportations/",
-      "pubDate": "2026-12-28T05:30:00.000Z",
-      "description": "Singapour poursuit Megaspeed depuis le 28 décembre 2026 pour le transfert présumé de 576 serveurs. Washington avait soumis l’exportation de leurs puces vers la Chine à une licence quelques mois avant les faits. Encore faut-il savoir qui devait s’en servir.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés",
@@ -210,13 +217,6 @@
       "link": "https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/",
       "pubDate": "2026-12-26T11:06:24.000Z",
       "description": "Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «objet» volant avec un missile AIM-120 AMRAAM à une vingtaine de kilomètres au nord-est de la ville de Pihtipudas, située...\nCet article L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard",
-      "link": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
-      "pubDate": "2026-12-25T11:21:51.000Z",
-      "description": "Encore mis en œuvre par le 4e Régiment de Chasseurs [RCh], rattaché à la 27e Brigade d’Infanterie de Montagne [BIM], l’engin blindé de reconnaissance et d’appui-feu AMX-10RCR a eu maintes occasions de démontrer sa capacité à évoluer en milieu montagnard, comme par exemple en Afghanistan. Son successeur, le Jaguar, saura-t-il en faire autant ? Pour...\nCet article Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
