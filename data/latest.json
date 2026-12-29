@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:39:16.718Z",
+  "generatedAt": "2026-12-29T20:28:10.974Z",
   "sources": [
     {
       "key": "opex",
@@ -24,10 +24,80 @@
   ],
   "items": [
     {
+      "title": "Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental",
+      "link": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/",
+      "pubDate": "2026-12-29T18:18:32.000Z",
+      "description": "Aux États-Unis, le 75e régiment de rangers est une unité d’infanterie légère rattachée au commandement des opérations spéciales de l’US Army. Il en va tout autrement au Canada, où le terme «rangers» désigne un élément de la réserve des forces armées canadiennes [FAC] , dont les missions consistent à repérer et à signaler toute activité...\nCet article Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Le système AEGIS et le radar SPY-7 du futur destroyer canadien seraient trop lourds pour sa coque",
+      "link": "https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/",
+      "pubDate": "2026-12-29T17:20:08.000Z",
+      "description": "Lancé dans le cadre de la Stratégie de construction navale, publiée en 2011, le programme «Navires de combat canadiens» doit permettre de remplacer les destroyers de la classe Iroquois et les frégates de type Halifax de la Marine royale canadienne par quinze nouveaux bâtiments appartenant à la classe «Fleuves et rivières». En 2018, le ministère...\nCet article Le système AEGIS et le radar SPY-7 du futur destroyer canadien seraient trop lourds pour sa coque est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Défense : le nouveau cadre juridique des approvisionnements entre en vigueur le 30 décembre",
+      "link": "https://armees.com/defense-decret-2026-1258-cadre-approvisionnements/",
+      "pubDate": "2026-12-29T16:51:38.000Z",
+      "description": "Quatre mois après la promulgation de la loi actualisant la programmation militaire, un décret vient préciser le cadre administratif de la sécurité des approvisionnements. Son entrée en vigueur, le 30 décembre 2026, ne doit pas être confondue avec une décision particulière prise sur son fondement.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Croatie, un contrat MISTRAL peut en cacher un autre",
+      "link": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/",
+      "pubDate": "2026-12-29T16:29:12.000Z",
+      "description": "Un contrat MISTRAL succède à un autre en Croatie. Après les missiles et leurs lanceurs, MBDA sera cette fois mis à profit pour livrer des moyens de simulation. \nThe post En Croatie, un contrat MISTRAL peut en cacher un autre appeared first on FOB - Forces Operations Blog.",
+      "sourceKey": "fob"
+    },
+    {
+      "title": "Artillerie : La Section technique de l’armée de Terre a finalisé l’évaluation du CAESAr MK2",
+      "link": "https://www.opex360.com/2026/12/29/artillerie-la-section-technique-de-larmee-de-terre-a-finalise-levaluation-du-caesar-mk2/",
+      "pubDate": "2026-12-29T15:50:34.000Z",
+      "description": "Lors d’une audition parlementaire, en octobre 2025, le général Pierre Schill, alors chef d’état-major de l’armée de Terre [CEMAT], avait annoncé que les dix premiers Camions équipés d’un système d’artillerie portés au standard 2 [CAESAr MK2] allaient être livrés par KNDS France dans le courant de l’année 2026. Pour rappel, la Direction générale de l’armement...\nCet article Artillerie : La Section technique de l’armée de Terre a finalisé l’évaluation du CAESAr MK2 est apparu en premier sur Zone Militaire.",
+      "sourceKey": "opex"
+    },
+    {
+      "title": "Un raid américain pour capturer Raúl Castro ? Ce que disent les préparatifs à Guantánamo",
+      "link": "https://armees.com/cuba-raid-americain-capture-raul-castro-maduro/",
+      "pubDate": "2026-12-29T14:15:00.000Z",
+      "description": "Raúl Castro aurait demandé à ses proches de le tuer plutôt que de le laisser tomber aux mains des soldats américains. À Guantánamo, un exercice annoncé avant le bombardement de La Havane a alimenté les spéculations sur un raid comparable à celui de Caracas. Les responsables américains interrogés à l’époque jugeaient pourtant cette hypothèse moins probable.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La France maintient son plan de défense au niveau 4 jusqu’à la présidentielle",
+      "link": "https://armees.com/plan-defense-securite-nationale-niveau-4-presidentielle/",
+      "pubDate": "2026-12-29T13:50:00.000Z",
+      "description": "Le chiffre peut prêter à confusion. Sur les cinq niveaux que compte le plan de défense et de sécurité nationale, le gouvernement a retenu le deuxième en partant du bas. La première application du plan, cet automne, donne une idée de ce que cette décision implique jusque dans les mairies.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Qui peut bloquer une identité numérique enregistrée sur le téléphone d’un imposteur ?",
+      "link": "https://armees.com/securite-d-you-identite-numerique-revocation/",
+      "pubDate": "2026-12-29T13:44:00.000Z",
+      "description": "Une carte authentique, le bon code et l’appareil d’un tiers. Le scénario présenté le 27 décembre à Hambourg sur la plateforme d’essai de d-you pose un problème de cyberdéfense jusque dans la gestion de l’incident. Qui détient le moyen de couper l’accès ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Italie : une bombe capable de détruire une camionnette mobilise les démineurs avant le Nouvel An",
+      "link": "https://armees.com/italie-bomba-100-explosif-artisanal-demineurs-naples/",
+      "pubDate": "2026-12-29T13:40:00.000Z",
+      "description": "Les carabiniers italiens recherchent un explosif artisanal fabriqué à l’occasion du centenaire du club de football de Naples. Baptisé « Bomba 100 », l’engin a déjà nécessité l’intervention de spécialistes du déminage dans un immeuble d’habitation. À deux jours du réveillon, une nouvelle opération vient de conduire à la découverte d’autres explosifs.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Apollo 8 a-t-il photographié une bombe H chinoise à 104 000 km de distance ?",
+      "link": "https://armees.com/apollo-8-essai-nucleaire-chinois-lop-nur/",
+      "pubDate": "2026-12-29T12:35:00.000Z",
+      "description": "Sur le chemin du retour de la Lune, les trois Américains d’Apollo 8 auraient photographié un essai thermonucléaire chinois. Reste à savoir si l’un d’eux a seulement remarqué ce qu’un chercheur vient de retrouver, 58 ans plus tard, sur la pellicule.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye",
       "link": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
       "pubDate": "2026-12-29T11:58:21.000Z",
-      "description": "Conçu par Saab à partir d’un Bombardier Global 6000 ou 6500, l’avion de détection et de commandement aéroportés [AEW&C] GlobalEye enchaîne les succès à l’exportation depuis quelques mois. Ainsi, la France en a commandé deux appareils de ce type [plus deux autres en option] et l’Otan l’a sélectionné pour remplacer les E-3A Sentry de sa...\nCet article Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye est apparu en premier sur Zone Militaire.",
+      "description": "Conçu par Saab à partir d’un Bombardier Global 6000 ou 6500, l’avion de détection et de commandement aéroportés [AEW&C] GlobalEye enchaîne les succès à l’exportation depuis quelques mois. Ainsi, la France a commandé deux appareils de ce type [plus deux autres en option] et l’Otan l’a sélectionné pour remplacer les E-3A Sentry de sa Force...\nCet article Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
     },
     {
@@ -101,48 +171,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Un allié de Poutine déploie des troupes internes à la frontière ukrainienne, nous ne craignons rien",
-      "link": "https://armees.com/un-allie-de-poutine-deploie-des-troupes-internes-a-la-frontiere-ukrainienne-nous-ne-craignons-rien/",
-      "pubDate": "2026-12-29T06:35:51.000Z",
-      "description": "Des missiles russes repérés au-dessus de Gomel, des troupes internes déployées sur toute la frontière ukrainienne... Minsk jure qu'il s'agit juste des fêtes de fin d'année. Vraiment ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : Fico demande à Poutine des trêves plus fréquentes",
-      "link": "https://armees.com/ukraine-fico-poutine-treves-prisonniers/",
-      "pubDate": "2026-12-29T06:25:00.000Z",
-      "description": "Au Kremlin, le Premier ministre slovaque a également plaidé pour davantage d’échanges de prisonniers. Les trois trêves des fêtes étaient déjà prévues avant sa visite.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les nouveaux filtres de Gemini concernent-ils le Pentagone ?",
-      "link": "https://armees.com/google-gemini-pentagone-cryptographie-restrictions-ia/",
-      "pubDate": "2026-12-29T06:20:00.000Z",
-      "description": "Google commence à restreindre les capacités de son intelligence artificielle dans le domaine de la cryptographie. Une décision qui intéresse particulièrement le Pentagone, où Gemini est déjà utilisé pour des travaux non classifiés. La portée exacte de ces restrictions dans l’environnement militaire américain reste à préciser.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Missile russe abattu, Vladimir Poutine admet une « défaillance technique » envers la Finlande",
-      "link": "https://armees.com/missile-russe-abattu-vladimir-poutine-admet-une-defaillance-technique-envers-la-finlande/",
-      "pubDate": "2026-12-29T06:05:52.000Z",
-      "description": "Un missile russe traqué trente-cinq minutes au-dessus de la Finlande, Poutine qui s'excuse fait rarissime. Entre dysfonctionnement technique allégué et tensions avec l'OTAN, l'enquête réserve encore bien des surprises.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Anthropic assure que son test de Claude Desktop a épargné Claude for Government",
-      "link": "https://armees.com/anthropic-claude-desktop-test-antifraude-defense-americaine/",
-      "pubDate": "2026-12-29T05:45:00.000Z",
-      "description": "Le contrôle des ordinateurs révélé dans Claude Desktop n’a jamais été activé sur l’offre destinée aux administrations américaines, assure Anthropic. L’éditeur commercialise aussi, sous un nom presque identique, des modèles réservés aux environnements classifiés.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Avant les frappes sur Cuba, que savaient les parieurs de Polymarket ?",
-      "link": "https://armees.com/polymarket-cuba-frappes-secret-militaire/",
-      "pubDate": "2026-12-29T05:30:00.000Z",
-      "description": "Un pari de 1 127 dollars a précédé de 70 minutes l’annonce des frappes américaines sur Cuba. Selon le cabinet BETINT, 61 comptes récents ont misé sur une attaque américaine contre Cuba. L’affaire Maduro donne une raison de s’intéresser à leurs titulaires. Encore faut-il savoir ce que ces derniers pouvaient apprendre en lisant la presse.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter",
       "link": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
       "pubDate": "2026-12-28T18:32:02.000Z",
@@ -197,27 +225,6 @@
       "pubDate": "2026-12-27T04:30:10.000Z",
       "description": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés",
-      "link": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
-      "pubDate": "2026-12-26T15:04:11.000Z",
-      "description": "Son expérience opérationnelle n’étant plus à démontrer, le Service de santé des armées [SSA] va pourtant devoir se réapproprier certains savoir-faire afin de faire éventuellement face à un engagement de haute intensité. « Le constat est clair : nous ne sommes plus dans la logique des opérations extérieures des dernières années. Nous devons repenser des...\nCet article Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»",
-      "link": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
-      "pubDate": "2026-12-26T13:44:21.000Z",
-      "description": "En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils de chasse de calibre 12 optimisés par l’armurier italien Benelli pour la lutte antidrone. Plus précisément, cette arme est dotée du système «Advanced Impact», lequel augmente la vitesse de la cartouche de chevrotine d’environ 20...\nCet article L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin» est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
-    },
-    {
-      "title": "L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101",
-      "link": "https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/",
-      "pubDate": "2026-12-26T11:06:24.000Z",
-      "description": "Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de l’Otan, la Finlande a fait savoir que l’un de ses F/A-18 Hornet avait abattu un «objet» volant avec un missile AIM-120 AMRAAM à une vingtaine de kilomètres au nord-est de la ville de Pihtipudas, située...\nCet article L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101 est apparu en premier sur Zone Militaire.",
-      "sourceKey": "opex"
     },
     {
       "title": "Le plan du SSA pour transformer trains et bus en ambulances improvisées",
@@ -365,13 +372,6 @@
       "pubDate": "2026-12-15T05:00:19.000Z",
       "description": "Dans un entretien au « Monde », le chercheur à l’Institut français des relations internationales souligne les fragilités des forces armées britanniques et les risques qui en découlent pour la défense de l’Europe.",
       "sourceKey": "geo"
-    },
-    {
-      "title": "Le Tigre fait peau neuve",
-      "link": "https://forcesoperations.com/le-tigre-fait-peau-neuve/",
-      "pubDate": "2026-12-14T10:13:03.000Z",
-      "description": "Le premier prototype de Tigre rénové a pris les airs vendredi dernier à Marignane, depuis le tarmac d'Airbus Helicopters. De quoi entamer une nouvelle page d'un programme aux multiples rebondissements tout en relativisant certains pronostics un peu hâtifs quant à l'avenir de l'aérocombat. \nThe post Le Tigre fait peau neuve appeared first on FOB - Forces Operations Blog.",
-      "sourceKey": "fob"
     },
     {
       "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
