@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:28:10.974Z",
+  "generatedAt": "2026-12-30T01:32:59.497Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Cercles et foyers militaires : ce que change le nouveau décret sur leur organisation",
+      "link": "https://armees.com/cercles-foyers-armees-gendarmerie-decret-2026-1262/",
+      "pubDate": "2026-12-29T20:49:42.000Z",
+      "description": "Le décret du 26 décembre 2026 relatif aux cercles et foyers des forces armées entrera en vigueur le 30 décembre. Le texte actualise les règles communes de ces établissements à vocation sociale et culturelle, distingue la tutelle de la gendarmerie nationale et donne un cadre réglementaire au cercle de la DGSE.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental",
       "link": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/",
@@ -161,13 +168,6 @@
       "link": "https://armees.com/gaza-cessez-le-feu-ligne-jaune-frappes/",
       "pubDate": "2026-12-29T07:13:00.000Z",
       "description": "Sur les 75 000 morts annoncés le 28 décembre 2026 par le ministère de la Santé de Gaza, au moins 1 849 ont été tués depuis le cessez-le-feu. Les incidents documentés en décembre montrent comment les opérations israéliennes se poursuivent de part et d’autre de la ligne jaune.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Le directeur de la NASA appuie le retour du statut de Pluton comme planète après l’appel d’un enfant",
-      "link": "https://armees.com/le-directeur-de-la-nasa-appuie-le-retour-du-statut-de-pluton-comme-planete-apres-lappel-dun-enfant/",
-      "pubDate": "2026-12-29T07:05:20.000Z",
-      "description": "Dix ans après son dégradation, Pluton pourrait redevenir une vraie planète. Le patron de la NASA le réclame devant le Sénat, porté par la lettre bouleversante d'une écolière de 10 ans.",
       "sourceKey": "armees_com"
     },
     {
