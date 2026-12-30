@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:32:59.497Z",
+  "generatedAt": "2026-12-30T08:34:25.890Z",
   "sources": [
     {
       "key": "opex",
@@ -24,6 +24,111 @@
   ],
   "items": [
     {
+      "title": "France : une nouvelle unité de police pour intercepter les « taxi boats »",
+      "link": "https://armees.com/police-normandie-interception-taxi-boats-migrants-2026/",
+      "pubDate": "2026-12-30T07:58:44.000Z",
+      "description": "La France met en place une unité de police spécialisée en Normandie pour intercepter les « taxi boats » de migrants, anticipant un déplacement des trafiquants vers l'ouest. Financé par un accord franco-britannique, ce déploiement s'inscrit dans une stratégie commune de sécurisation des frontières.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Piratage de l’Assemblée nationale, que prouve la signature de 0xRuby ?",
+      "link": "https://armees.com/piratage-assemblee-0xruby-attribution/",
+      "pubDate": "2026-12-30T07:15:00.000Z",
+      "description": "Le même nom s’affiche sur les sites de l’Assemblée nationale et des élections législatives. L’identité de l’auteur reste inconnue. En France, le précédent de TV5Monde montre combien une revendication peut orienter les premières réactions.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Après les frappes ukrainiennes, Moscou a davantage de brut à écouler à 50 dollars le baril",
+      "link": "https://armees.com/frappes-ukrainiennes-raffineries-russes-exportations-oural/",
+      "pubDate": "2026-12-30T07:14:00.000Z",
+      "description": "En novembre, la Russie a pompé moins de pétrole et en a expédié davantage par la Baltique. Une partie du brut que ses raffineries endommagées par les frappes ukrainiennes ne peuvent plus traiter arrive dans les ports où la décote de l’Oural dépasse désormais 40 dollars le baril.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "162 ans après la bataille de Mobile, cinq boulets de canon interceptés à l’aéroport",
+      "link": "https://armees.com/guerre-secession-boulets-canon-aeroport-fort-morgan/",
+      "pubDate": "2026-12-30T07:07:00.000Z",
+      "description": "Les Confédérés auraient probablement apprécié de disposer de l’aviation durant la guerre de Sécession. En 2026, cinq boulets de canon provenant de l’une de leurs anciennes fortifications ont bien failli prendre l’avion. Ils n’ont malheureusement pas passé le contrôle de sécurité.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "EXCLUSIF : D’après trois sources, les renseignements israéliens ont averti Trump d’une menace venant de drones cubains",
+      "link": "https://armees.com/exclusif-dapres-trois-sources-les-renseignements-israeliens-ont-averti-trump-dune-menace-venant-de-drones-cubains/",
+      "pubDate": "2026-12-30T07:05:00.000Z",
+      "description": "Mar-a-Lago visée par des drones iraniens livrés à Cuba ? Israël l'affirme, les États-Unis restent dubitatifs. Ce qui s'est vraiment dit dans le Bureau ovale pourrait bien expliquer les frappes américaines contre La Havane.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Ce que le déficit record des États-Unis ne dit pas de la dépendance du Pentagone à ses fournisseurs étrangers",
+      "link": "https://armees.com/deficit-commercial-pentagone-fournisseurs-f35/",
+      "pubDate": "2026-12-30T06:48:00.000Z",
+      "description": "Donald Trump avait invoqué la dépendance de l’industrie de défense américaine pour justifier ses droits de douane. Vingt mois plus tard, le déficit des échanges de marchandises atteint un record de 162,7 milliards de dollars. Pour savoir ce que le Pentagone achète réellement à l’étranger, les auditeurs du Congrès ont dû aller chercher bien au-delà des contrats signés par les militaires.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un Français sur deux juge probable un attentat majeur en France en 2027",
+      "link": "https://armees.com/risque-attentat-2027-france-ipsos/",
+      "pubDate": "2026-12-30T06:47:00.000Z",
+      "description": "En un an, la part des Français qui anticipent une attaque terroriste d’ampleur sur le territoire national est passée de 41 % à 52 %, selon Ipsos. La France se classe au deuxième rang des 30 pays où l’institut a posé la question.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La NASA confirme qu’un engin spatial privé américain a touché le sol lunaire",
+      "link": "https://armees.com/la-nasa-confirme-quun-engin-spatial-prive-americain-a-touche-le-sol-lunaire/",
+      "pubDate": "2026-12-30T06:35:29.000Z",
+      "description": "Un atterrisseur privé se pose droit et stable sur la Lune, détecte des signaux GPS inédits et bat déjà un record de données scientifiques. La suite s'annonce encore plus surprenante pour les futures missions vers Mars.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Ukraine, l’avancée russe a nettement ralenti en 2026",
+      "link": "https://armees.com/ukraine-avancee-russe-bilan-territorial-2026/",
+      "pubDate": "2026-12-30T06:20:00.000Z",
+      "description": "Sur un an, la Russie a gagné environ 950 km² en Ukraine, d’après les cartes de DeepState arrêtées au 21 décembre. Sur les quatre dernières semaines de cette même période, elle en a perdu 181.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Au Mozambique, la police annonce une contre-attaque après le massacre de Manlia",
+      "link": "https://armees.com/mozambique-contre-attaque-massacre-niassa/",
+      "pubDate": "2026-12-30T06:15:00.000Z",
+      "description": "Des hommes armés ont enlevé une cinquantaine de fidèles dans une chapelle du Niassa. Trente-quatre d’entre eux ont été retrouvés morts. La police mozambicaine annonce une contre-attaque après deux assauts à cinq jours d’intervalle dans le nord du pays.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Un élu de Floride menace les Bermudes. Qui défend l’archipel ?",
+      "link": "https://armees.com/bermudes-defense-royaume-uni-otan-langevin/",
+      "pubDate": "2026-12-30T06:15:00.000Z",
+      "description": "Chandler Langevin affirme que les États-Unis assurent déjà, de fait, la défense des territoires britanniques d’outre-mer. La défense des Bermudes, dont il a publié la carte aux couleurs américaines, relève pourtant de Londres. Et pour savoir ce que l’OTAN a promis aux Bermudiens, il faut regarder où passe le tropique du Cancer.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La Chine fait une déclaration choc, Pékin annonce l’abattage d’un Rafale indien en plein ciel",
+      "link": "https://armees.com/la-chine-fait-une-declaration-choc-pekin-annonce-labattage-dun-rafale-indien-en-plein-ciel/",
+      "pubDate": "2026-12-30T06:05:09.000Z",
+      "description": "Un missile tiré à 200 kilomètres, un Rafale abattu, une version chinoise qui contredit New Delhi : la bataille aérienne de mai 2025 cache des zones d'ombre que l'Inde pourrait bien vouloir faire taire.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "« On était 70 »… Kiev diffuse un échange sur les pertes russes dans la région de Donetsk",
+      "link": "https://armees.com/ukraine-pertes-russes-donetsk-soldats-interception/",
+      "pubDate": "2026-12-30T05:46:28.000Z",
+      "description": "Moins de dix hommes resteraient sur les 70 dont parle un soldat russe dans une conversation interceptée, selon Kiev. Le renseignement militaire ukrainien les présente comme les seuls survivants. Le soldat, lui, demande si le groupe pourra un jour se replier.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Cartes papier et handicap, 10 000 anciens combattants attendent encore le remplacement",
+      "link": "https://armees.com/anciens-combattants-cartes-papier-stationnement-2027/",
+      "pubDate": "2026-12-30T05:45:00.000Z",
+      "description": "Le gouvernement inclut les anciens combattants dans la tolérance annoncée pour janvier. Pour les invalides de guerre, la carte européenne de stationnement relève d’une procédure particulière.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Google se fait voler du code de Gemini 4 Carbon, un modèle conçu notamment pour la cyberdéfense",
+      "link": "https://armees.com/vol-code-gemini-carbon-cyberdefense/",
+      "pubDate": "2026-12-30T05:21:00.000Z",
+      "description": "À Noël, un pirate a copié du code de Gemini 4 Carbon, dont Google avait d’abord réservé l’accès à certains spécialistes de la cyberdéfense. Ce qu’il faudrait savoir, désormais, c’est si l’intrus peut faire fonctionner cette intelligence artificielle sans passer par Google.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Cercles et foyers militaires : ce que change le nouveau décret sur leur organisation",
       "link": "https://armees.com/cercles-foyers-armees-gendarmerie-decret-2026-1262/",
       "pubDate": "2026-12-29T20:49:42.000Z",
@@ -45,13 +150,6 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Défense : le nouveau cadre juridique des approvisionnements entre en vigueur le 30 décembre",
-      "link": "https://armees.com/defense-decret-2026-1258-cadre-approvisionnements/",
-      "pubDate": "2026-12-29T16:51:38.000Z",
-      "description": "Quatre mois après la promulgation de la loi actualisant la programmation militaire, un décret vient préciser le cadre administratif de la sécurité des approvisionnements. Son entrée en vigueur, le 30 décembre 2026, ne doit pas être confondue avec une décision particulière prise sur son fondement.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "En Croatie, un contrat MISTRAL peut en cacher un autre",
       "link": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/",
       "pubDate": "2026-12-29T16:29:12.000Z",
@@ -66,109 +164,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Un raid américain pour capturer Raúl Castro ? Ce que disent les préparatifs à Guantánamo",
-      "link": "https://armees.com/cuba-raid-americain-capture-raul-castro-maduro/",
-      "pubDate": "2026-12-29T14:15:00.000Z",
-      "description": "Raúl Castro aurait demandé à ses proches de le tuer plutôt que de le laisser tomber aux mains des soldats américains. À Guantánamo, un exercice annoncé avant le bombardement de La Havane a alimenté les spéculations sur un raid comparable à celui de Caracas. Les responsables américains interrogés à l’époque jugeaient pourtant cette hypothèse moins probable.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La France maintient son plan de défense au niveau 4 jusqu’à la présidentielle",
-      "link": "https://armees.com/plan-defense-securite-nationale-niveau-4-presidentielle/",
-      "pubDate": "2026-12-29T13:50:00.000Z",
-      "description": "Le chiffre peut prêter à confusion. Sur les cinq niveaux que compte le plan de défense et de sécurité nationale, le gouvernement a retenu le deuxième en partant du bas. La première application du plan, cet automne, donne une idée de ce que cette décision implique jusque dans les mairies.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Qui peut bloquer une identité numérique enregistrée sur le téléphone d’un imposteur ?",
-      "link": "https://armees.com/securite-d-you-identite-numerique-revocation/",
-      "pubDate": "2026-12-29T13:44:00.000Z",
-      "description": "Une carte authentique, le bon code et l’appareil d’un tiers. Le scénario présenté le 27 décembre à Hambourg sur la plateforme d’essai de d-you pose un problème de cyberdéfense jusque dans la gestion de l’incident. Qui détient le moyen de couper l’accès ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Italie : une bombe capable de détruire une camionnette mobilise les démineurs avant le Nouvel An",
-      "link": "https://armees.com/italie-bomba-100-explosif-artisanal-demineurs-naples/",
-      "pubDate": "2026-12-29T13:40:00.000Z",
-      "description": "Les carabiniers italiens recherchent un explosif artisanal fabriqué à l’occasion du centenaire du club de football de Naples. Baptisé « Bomba 100 », l’engin a déjà nécessité l’intervention de spécialistes du déminage dans un immeuble d’habitation. À deux jours du réveillon, une nouvelle opération vient de conduire à la découverte d’autres explosifs.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Apollo 8 a-t-il photographié une bombe H chinoise à 104 000 km de distance ?",
-      "link": "https://armees.com/apollo-8-essai-nucleaire-chinois-lop-nur/",
-      "pubDate": "2026-12-29T12:35:00.000Z",
-      "description": "Sur le chemin du retour de la Lune, les trois Américains d’Apollo 8 auraient photographié un essai thermonucléaire chinois. Reste à savoir si l’un d’eux a seulement remarqué ce qu’un chercheur vient de retrouver, 58 ans plus tard, sur la pellicule.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye",
       "link": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
       "pubDate": "2026-12-29T11:58:21.000Z",
       "description": "Conçu par Saab à partir d’un Bombardier Global 6000 ou 6500, l’avion de détection et de commandement aéroportés [AEW&C] GlobalEye enchaîne les succès à l’exportation depuis quelques mois. Ainsi, la France a commandé deux appareils de ce type [plus deux autres en option] et l’Otan l’a sélectionné pour remplacer les E-3A Sentry de sa Force...\nCet article Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Corée du Nord, que peuvent acheter les cryptomonnaies volées ?",
-      "link": "https://armees.com/coree-nord-cryptomonnaies-achats-militaires-2026/",
-      "pubDate": "2026-12-29T10:50:00.000Z",
-      "description": "Séoul attribue à Pyongyang le vol de 6,95 milliards de dollars d’actifs numériques en 2026. Pour régler certaines transactions militaires en cryptomonnaies, le régime a déjà trouvé des interlocuteurs, selon onze pays dont la France.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Ukraine et la Russie vont échanger 1 400 prisonniers",
-      "link": "https://armees.com/echange-1400-prisonniers-ukraine-russie-strategie/",
-      "pubDate": "2026-12-29T09:45:00.000Z",
-      "description": "L'Ukraine et la Russie prévoient un échange de 700 prisonniers de chaque côté d'ici fin décembre 2026. Ce troisième échange en deux semaines porte le total des libérations à 3 404, illustrant les capacités logistiques des deux belligérants malgré le conflit.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Tsahal : plus de 60 % des volontaires de la promotion de novembre viennent de France",
-      "link": "https://armees.com/tsahal-volontaires-francais-recrutement-mahal/",
-      "pubDate": "2026-12-29T09:15:00.000Z",
-      "description": "L’armée israélienne attire de plus en plus de volontaires étrangers depuis les attaques du 7 octobre 2023. Et la France occupe une place particulièrement importante dans ce recrutement. Lors de la dernière incorporation du programme Mahal, en novembre 2026, plus de six recrues sur dix venaient de l’Hexagone.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Iran : quand l’US Air Force avait les bombes, mais pas de quoi les utiliser",
-      "link": "https://armees.com/guerre-iran-us-air-force-logistique-munitions/",
-      "pubDate": "2026-12-29T09:10:00.000Z",
-      "description": "Sur certaines bases américaines, les corps de bombes étaient arrivés avant les kits d’empennage. Le général qui dirigeait la campagne aérienne contre l’Iran avait raconté la mésaventure dès septembre. Une étude confidentielle révélée le 27 décembre 2026 donne la mesure des difficultés qu’a rencontrées l’US Air Force pour soutenir le rythme des frappes.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pour justifier ses frappes sur Cuba, Washington montre un drone de loisir commercialisé en 2013",
-      "link": "https://armees.com/cuba-drone-skywalker-x8-frappes-americaines/",
-      "pubDate": "2026-12-29T08:40:00.000Z",
-      "description": "Parmi les armes qui auraient justifié le bombardement du port de La Havane par les États-Unis, le 28 décembre 2026, figure un appareil que les amateurs d’aéromodélisme connaissent bien. Le Skywalker X8, une aile volante en mousse de fabrication chinoise, faisait déjà l’objet d’essais sur Internet il y a plus de treize ans.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi la guerre au Soudan s’étend vers l’Éthiopie",
-      "link": "https://armees.com/soudan-fsr-nouveau-front-escalade-militaire-2026/",
-      "pubDate": "2026-12-29T08:15:00.000Z",
-      "description": "Des combats intenses éclatent dans l'État de Gedaref, Soudan, où les Forces de soutien rapide (FSR) mènent une offensive depuis le territoire éthiopien. Le Soudan accuse l'Éthiopie de soutenir cette escalade, ouvrant un nouveau front dans la guerre civile et menaçant de déstabiliser la région.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi les radars que veut installer l’Allemagne inquiètent autant la Russie",
-      "link": "https://armees.com/russie-menace-radars-allemands-pologne-roumanie/",
-      "pubDate": "2026-12-29T08:09:00.000Z",
-      "description": "La Russie menace de frapper les futurs radars allemands en Pologne et en Roumanie en cas d’agression directe de l’OTAN. Ces équipements permettraient aux Européens de détecter plus tôt certains missiles balistiques russes et de réduire leur dépendance aux satellites américains.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Une enquête ouverte après l’inondation du HMS Glasgow en Écosse",
-      "link": "https://armees.com/hms-glasgow-inondation-fregate-type-26/",
-      "pubDate": "2026-12-29T07:45:00.000Z",
-      "description": "Dans la nuit du 25 au 26 décembre 2026, la première frégate britannique de Type 26 a pris l’eau au chantier de BAE Systems, en Écosse. Le constructeur a confirmé le 27 décembre que toute l’eau avait été pompée. L’étendue des dégâts reste inconnue.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "À Gaza, le ministère de la Santé recense au moins 1 849 morts depuis le cessez-le-feu",
-      "link": "https://armees.com/gaza-cessez-le-feu-ligne-jaune-frappes/",
-      "pubDate": "2026-12-29T07:13:00.000Z",
-      "description": "Sur les 75 000 morts annoncés le 28 décembre 2026 par le ministère de la Santé de Gaza, au moins 1 849 ont été tués depuis le cessez-le-feu. Les incidents documentés en décembre montrent comment les opérations israéliennes se poursuivent de part et d’autre de la ligne jaune.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter",
