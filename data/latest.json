@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:25:38.626Z",
+  "generatedAt": "2026-12-31T03:00:59.372Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Victimes des essais nucléaires français : le Conseil constitutionnel valide la présomption d’exposition",
+      "link": "https://armees.com/victimes-essais-nucleaires-francais-indemnisation-conseil-constitutionnel-2026/",
+      "pubDate": "2026-12-30T20:51:05.000Z",
+      "description": "Le Conseil constitutionnel a validé, le 30 décembre 2026, le principe d’une présomption irréfragable d’exposition pour certaines victimes des essais nucléaires français. Les sages ont toutefois censuré une disposition relative à l’élaboration de la liste des pathologies ouvrant droit à réparation.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Le Bangladesh commande six hélicoptères d’attaque T129 Atak auprès de la Turquie",
       "link": "https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie/",
@@ -154,13 +161,6 @@
       "link": "https://armees.com/risque-attentat-2027-france-ipsos/",
       "pubDate": "2026-12-30T06:47:00.000Z",
       "description": "En un an, la part des Français qui anticipent une attaque terroriste d’ampleur sur le territoire national est passée de 41 % à 52 %, selon Ipsos. La France se classe au deuxième rang des 30 pays où l’institut a posé la question.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "La NASA confirme qu’un engin spatial privé américain a touché le sol lunaire",
-      "link": "https://armees.com/la-nasa-confirme-quun-engin-spatial-prive-americain-a-touche-le-sol-lunaire/",
-      "pubDate": "2026-12-30T06:35:29.000Z",
-      "description": "Un atterrisseur privé se pose droit et stable sur la Lune, détecte des signaux GPS inédits et bat déjà un record de données scientifiques. La suite s'annonce encore plus surprenante pour les futures missions vers Mars.",
       "sourceKey": "armees_com"
     },
     {
