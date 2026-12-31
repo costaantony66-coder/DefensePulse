@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:00:59.372Z",
+  "generatedAt": "2026-12-31T11:05:57.102Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,111 @@
     }
   ],
   "items": [
+    {
+      "title": "L’Iran affirme que 13 navires ont heurté des mines dans le détroit d’Ormuz",
+      "link": "https://armees.com/iran-mines-detroit-ormuz-13-navires-petroliers/",
+      "pubDate": "2026-12-31T10:20:00.000Z",
+      "description": "Sept pétroliers auraient pris feu en deux heures et demie dans la nuit du 30 au 31 décembre 2026, selon Téhéran. Les alertes maritimes disponibles ne permettent de confirmer ni le bilan iranien ni l’origine des explosions.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Turquie : le retrait des S-400 relance l’accès aux F-35",
+      "link": "https://armees.com/turquie-retrait-s400-reintegration-f35-otan/",
+      "pubDate": "2026-12-31T08:30:00.000Z",
+      "description": "Le retrait des systèmes S-400 par la Turquie, officialisé le 30 décembre 2026, résout un différend majeur avec les États-Unis et permettrait la réintégration d'Ankara dans le programme F-35. Cette décision pourrait renforcer l'OTAN contre la Russie.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi les aviateurs américains s’entraînent à enquêter sur un attentat nucléaire",
+      "link": "https://armees.com/attentat-nucleaire-aviateurs-fbi-prominent-hunt/",
+      "pubDate": "2026-12-31T08:07:00.000Z",
+      "description": "Deux des unités qui ont participé à Noble Falcon 26, l’exercice d’attribution d’une attaque nucléaire annoncé par le Pentagone, se sont retrouvées en juin dans le Colorado pour un autre exercice, cette fois sous la direction du FBI.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Israël et les États-Unis ont préparé des plans de frappes communes contre l’Iran",
+      "link": "https://armees.com/israel-iran-frappes-communes-tsahal-etats-unis/",
+      "pubDate": "2026-12-31T07:47:00.000Z",
+      "description": "En Israël, Tsahal a relevé son niveau d’alerte. Une source de Belaaz avance même un délai de 24 à 72 heures. Aucune date d’attaque n’a été confirmée et les Israéliens envisagent aussi de devoir se défendre face à une offensive iranienne.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Guerre en Ukraine : Poutine voudrait recruter un million de soldats en 2027",
+      "link": "https://armees.com/guerre-ukraine-poutine-recrutement-million-soldats-russes-2027/",
+      "pubDate": "2026-12-31T07:30:27.000Z",
+      "description": "Vladimir Poutine voudrait faire entrer un million de personnes dans l’armée russe en 2027, selon le commandant ukrainien Robert Brovdi, dit « Madyar ». Pour trouver des volontaires, les régions russes ont déjà augmenté de près d’un tiers la prime moyenne à la signature. Elles en ont pourtant trouvé moins qu’en 2025, d’après les estimations de l’économiste Janis Kluge.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Deux F-16 se percutent sur le tarmac : les pilotes n’avaient même pas décollé, les images de la collision laissent les mécaniciens sans voix",
+      "link": "https://armees.com/deux-f-16-se-percutent-sur-le-tarmac-les-pilotes-navaient-meme-pas-decolle-les-images-de-la-collision-laissent-les-mecaniciens-sans-voix/",
+      "pubDate": "2026-12-31T07:05:00.000Z",
+      "description": "Un simple ordre radio ignoré, deux F-16 en flammes sur le tarmac, et pourtant aucun blessé. Comment une telle collision a-t-elle pu se produire en quelques secondes à peine ?",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Les États-Unis interdisent les paris sur leurs opérations militaires, mais sur quels sites ?",
+      "link": "https://armees.com/paris-operations-militaires-americaines-polymarket/",
+      "pubDate": "2026-12-31T07:00:00.000Z",
+      "description": "Le jour où Donald Trump a signé le DEATH BETS Act, on apprenait que 61 comptes récemment ouverts sur Polymarket avaient misé sur des frappes américaines à Cuba. La loi ne couvre pas la plateforme internationale où ces paris ont été enregistrés.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Après les frappes à Cuba, Washington peut-il sanctionner ceux qui défendent La Havane ?",
+      "link": "https://armees.com/frappes-cuba-liberte-expression-opposants-guerre/",
+      "pubDate": "2026-12-31T06:45:00.000Z",
+      "description": "Les Democratic Socialists of America veulent priver le Pentagone des crédits nécessaires à de nouvelles frappes contre Cuba. La Maison-Blanche envisagerait de leur opposer une loi anticommuniste de 1954. La Cour suprême américaine a déjà eu à décider jusqu’où la sécurité nationale permettait de restreindre les droits des opposants à une guerre.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Les modifications cérébrales post-vol spatial associées aux problèmes d’équilibre chez les astronautes",
+      "link": "https://armees.com/les-modifications-cerebrales-post-vol-spatial-associees-aux-problemes-dequilibre-chez-les-astronautes/",
+      "pubDate": "2026-12-31T06:35:21.000Z",
+      "description": "Deux millimètres et demi. C'est le déplacement du cerveau constaté chez les astronautes après un an dans l'espace, avec des conséquences directes sur leur équilibre au retour. Les chercheurs révèlent un phénomène bien plus complexe qu'imaginé.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Kim Jong-un annonce la mise en alerte de deux nouvelles unités de missiles intercontinentaux",
+      "link": "https://armees.com/coree-nord-alerte-missiles-intercontinentaux-janvier/",
+      "pubDate": "2026-12-31T06:30:00.000Z",
+      "description": "En janvier 2027, deux unités nord-coréennes doivent prendre leur service avec des lanceurs mobiles. Kim Jong-un affirme aussi avoir déployé des missiles intercontinentaux sous terre.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Pourquoi la NSA maintient deux générations de cryptographie pour la sécurité nationale",
+      "link": "https://armees.com/nsa-cryptographie-securite-nationale-cnsa-transition/",
+      "pubDate": "2026-12-31T06:30:00.000Z",
+      "description": "Les États-Unis veulent que les responsables des systèmes de sécurité nationale adoptent au plus vite les nouvelles normes de cryptographie. Dans ses consignes du 30 décembre 2026, la NSA prévoit encore le recours à la génération précédente.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Les États-Unis ont appris l’existence du programme de drones de Cuba via des renseignements venus du Venezuela",
+      "link": "https://armees.com/les-etats-unis-ont-appris-lexistence-du-programme-de-drones-de-cuba-via-des-renseignements-venus-du-venezuela/",
+      "pubDate": "2026-12-31T06:05:12.000Z",
+      "description": "Frappes américaines sur La Havane, rupture diplomatique immédiate, France et Royaume-Uni qui lâchent Washington à l'ONU: Cuba et les États-Unis au bord d'une escalade dont personne ne connaît l'issue.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Une fois le canot des migrants repéré, qui envoie les secours ?",
+      "link": "https://armees.com/sauvetage-migrants-mer-coordination-secours/",
+      "pubDate": "2026-12-31T06:00:00.000Z",
+      "description": "Au moins 4 400 personnes ont été signalées mortes ou disparues en 2026 sur six routes maritimes migratoires, selon le HCR. L’agence de l’ONU pointe notamment des difficultés de coordination entre les secours. Aux Canaries, le 10 mai, il s’est écoulé une heure environ entre le repérage d’un canot à moitié immergé et l’arrivée de la vedette.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "En Ukraine, la trêve du Nouvel An commence sous la menace des drones",
+      "link": "https://armees.com/ukraine-treve-nouvel-an-drones-front/",
+      "pubDate": "2026-12-31T04:48:00.000Z",
+      "description": "Le cessez-le-feu de 48 heures a commencé mercredi 30 décembre 2026 à 23 h 01 à Kiev. Pour l’état-major ukrainien, l’accord couvre toutes les armes, y compris en mer Noire. À Noël, les deux armées avaient largement suspendu leurs frappes à longue distance. Sur le front, les attaques de drones s’étaient poursuivies par milliers, selon Kiev.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Qui intervient après la cyberattaque contre les sites de l’Assemblée nationale ?",
+      "link": "https://armees.com/cyberattaque-assemblee-nationale-anssi-ofac-comcyber/",
+      "pubDate": "2026-12-31T04:45:00.000Z",
+      "description": "Après le piratage de deux sites, Yaël Braun-Pivet annonce une plainte et confirme que les services de l’Assemblée sont en contact avec l’ANSSI. Le parquet de Paris a confié l’enquête à l’Office anti-cybercriminalité.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Victimes des essais nucléaires français : le Conseil constitutionnel valide la présomption d’exposition",
       "link": "https://armees.com/victimes-essais-nucleaires-francais-indemnisation-conseil-constitutionnel-2026/",
@@ -52,116 +157,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Comment un recruteur russe utilisait l’IA pour suivre les candidats étrangers",
-      "link": "https://armees.com/recrutement-russe-ia-skala/",
-      "pubDate": "2026-12-30T14:45:00.000Z",
-      "description": "Les organisateurs d’une campagne visant à enrôler des étrangers dans l’armée russe avaient assigné un objectif à leur service marketing. Il leur fallait mille nouveaux contacts par jour. Pour le 27 août 2026, ils en revendiquent 1 153. Leur rapport d’activité permet de suivre ce qu’il en reste une fois passée la première prise de contact.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "En mer de Barents, les allers et retours de six méthaniers de Yamal intriguent",
-      "link": "https://armees.com/mer-barents-norvege-suivi-ais-methaniers-yamal/",
-      "pubDate": "2026-12-30T14:00:00.000Z",
-      "description": "Le 29 décembre, le Rudolf Samoylovich a fait escale à Honningsvåg après une semaine dans le secteur norvégien de la mer de Barents. À trois jours de l’embargo de l’Union européenne sur le gaz naturel liquéfié russe, les stations côtières et les satellites norvégiens permettent de reconstituer les déplacements des méthaniers jusque dans l’Arctique.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un drone pour arrêter les drones avant qu’ils n’atteignent les ports britanniques",
-      "link": "https://armees.com/drone-naval-pioneer-sentinel-ports-britanniques/",
-      "pubDate": "2026-12-30T13:55:54.000Z",
-      "description": "ACUA Ocean annonce un programme d’un million de dollars pour permettre à son drone naval Pioneer de repérer et de neutraliser des drones aériens au large des côtes britanniques. Les essais sont prévus en juin 2027.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Dmitri Medvedev menace Emmanuel Macron et invoque l’armée russe",
-      "link": "https://armees.com/medvedev-menaces-macron-dirigeants-europeens-2027/",
-      "pubDate": "2026-12-30T13:18:00.000Z",
-      "description": "Dans ses vœux pour 2027, l’ancien président russe menace sept dirigeants européens. Il évoque également une « exécution extrajudiciaire » pour Volodymyr Zelensky.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Ukraine dit avoir neutralisé 40 des 55 missiles lancés par la Russie",
-      "link": "https://armees.com/ukraine-missiles-russes-interceptions-30-decembre-2026/",
-      "pubDate": "2026-12-30T13:06:00.000Z",
-      "description": "La Russie a lancé 55 missiles et 350 drones contre l’Ukraine entre le 29 et le 30 décembre 2026, selon l’armée de l’air ukrainienne. Kiev dit avoir neutralisé 38 des 40 missiles de croisière et seulement deux des quinze engins classés comme balistiques.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona",
       "link": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/",
       "pubDate": "2026-12-30T11:27:01.000Z",
       "description": "Dans le jargon aéronautique militaire, «casser du bois» signifie endommager, voire détruire, un avion, le plus souvent lors de l’atterrissage. Mais il faudra sans doute trouver une autre expression pour qualifier la collision de deux appareils au sol, comme cela vient d’arriver à l’aéroport international de Tucson [Arizona], où est implantée la 162e Escadre de...\nCet article Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "ASUS revoit sa consigne sur les 239 modèles de PC touchés par une faille du pilote",
-      "link": "https://armees.com/faille-asus-239-pc-pilote-elevation-privileges/",
-      "pubDate": "2026-12-30T10:07:00.000Z",
-      "description": "Le 28 décembre, le site britannique d’ASUS conseillait de ne plus utiliser les ordinateurs concernés. Dans sa fiche mondiale actualisée le 30 décembre 2026, le fabricant recommande de cesser d’utiliser les pilotes vulnérables et fournit un outil pour supprimer les fichiers à risque.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Iran a-t-il livré à Cuba les drones signalés par Israël à Donald Trump ?",
-      "link": "https://armees.com/drones-iraniens-cuba-alerte-israelienne/",
-      "pubDate": "2026-12-30T09:35:00.000Z",
-      "description": "Dès l’été 2025, Donald Trump a appris de son équipe de sécurité nationale que l’Iran aurait livré à Cuba des drones susceptibles de frapper les États-Unis, révèle Reuters. Un an et demi plus tard, les services américains n’ont toujours pas pu confirmer la livraison, selon deux sources de l’agence. Et les photos publiées à l’occasion du bombardement de La Havane ne permettent guère d’en savoir plus.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les drones cubains bombardés par les États-Unis pouvaient-ils vraiment atteindre la Floride ?",
-      "link": "https://armees.com/drones-cubains-portee-floride-base-guantanamo/",
-      "pubDate": "2026-12-30T09:10:00.000Z",
-      "description": "Quelque 145 kilomètres séparent Cuba de la pointe sud de la Floride. Les drones présentés par Washington auraient eu du mal à franchir le détroit, selon plusieurs spécialistes. Une base américaine aurait en revanche pu être à leur portée, celle de Guantánamo, sur l’île même de Cuba.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "France : une nouvelle unité de police pour intercepter les « taxi boats »",
-      "link": "https://armees.com/police-normandie-interception-taxi-boats-migrants-2026/",
-      "pubDate": "2026-12-30T07:58:44.000Z",
-      "description": "La France met en place une unité de police spécialisée en Normandie pour intercepter les « taxi boats » de migrants, anticipant un déplacement des trafiquants vers l'ouest. Financé par un accord franco-britannique, ce déploiement s'inscrit dans une stratégie commune de sécurisation des frontières.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Piratage de l’Assemblée nationale, que prouve la signature de 0xRuby ?",
-      "link": "https://armees.com/piratage-assemblee-0xruby-attribution/",
-      "pubDate": "2026-12-30T07:15:00.000Z",
-      "description": "Le même nom s’affiche sur les sites de l’Assemblée nationale et des élections législatives. L’identité de l’auteur reste inconnue. En France, le précédent de TV5Monde montre combien une revendication peut orienter les premières réactions.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Après les frappes ukrainiennes, Moscou a davantage de brut à écouler à 50 dollars le baril",
-      "link": "https://armees.com/frappes-ukrainiennes-raffineries-russes-exportations-oural/",
-      "pubDate": "2026-12-30T07:14:00.000Z",
-      "description": "En novembre, la Russie a pompé moins de pétrole et en a expédié davantage par la Baltique. Une partie du brut que ses raffineries endommagées par les frappes ukrainiennes ne peuvent plus traiter arrive dans les ports où la décote de l’Oural dépasse désormais 40 dollars le baril.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "162 ans après la bataille de Mobile, cinq boulets de canon interceptés à l’aéroport",
-      "link": "https://armees.com/guerre-secession-boulets-canon-aeroport-fort-morgan/",
-      "pubDate": "2026-12-30T07:07:00.000Z",
-      "description": "Les Confédérés auraient probablement apprécié de disposer de l’aviation durant la guerre de Sécession. En 2026, cinq boulets de canon provenant de l’une de leurs anciennes fortifications ont bien failli prendre l’avion. Ils n’ont malheureusement pas passé le contrôle de sécurité.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "EXCLUSIF : D’après trois sources, les renseignements israéliens ont averti Trump d’une menace venant de drones cubains",
-      "link": "https://armees.com/exclusif-dapres-trois-sources-les-renseignements-israeliens-ont-averti-trump-dune-menace-venant-de-drones-cubains/",
-      "pubDate": "2026-12-30T07:05:00.000Z",
-      "description": "Mar-a-Lago visée par des drones iraniens livrés à Cuba ? Israël l'affirme, les États-Unis restent dubitatifs. Ce qui s'est vraiment dit dans le Bureau ovale pourrait bien expliquer les frappes américaines contre La Havane.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Ce que le déficit record des États-Unis ne dit pas de la dépendance du Pentagone à ses fournisseurs étrangers",
-      "link": "https://armees.com/deficit-commercial-pentagone-fournisseurs-f35/",
-      "pubDate": "2026-12-30T06:48:00.000Z",
-      "description": "Donald Trump avait invoqué la dépendance de l’industrie de défense américaine pour justifier ses droits de douane. Vingt mois plus tard, le déficit des échanges de marchandises atteint un record de 162,7 milliards de dollars. Pour savoir ce que le Pentagone achète réellement à l’étranger, les auditeurs du Congrès ont dû aller chercher bien au-delà des contrats signés par les militaires.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Un Français sur deux juge probable un attentat majeur en France en 2027",
-      "link": "https://armees.com/risque-attentat-2027-france-ipsos/",
-      "pubDate": "2026-12-30T06:47:00.000Z",
-      "description": "En un an, la part des Français qui anticipent une attaque terroriste d’ampleur sur le territoire national est passée de 41 % à 52 %, selon Ipsos. La France se classe au deuxième rang des 30 pays où l’institut a posé la question.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental",
