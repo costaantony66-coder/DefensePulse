@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:55:57.777Z",
+  "generatedAt": "2027-01-01T21:07:14.661Z",
   "sources": [
     {
       "key": "opex",
@@ -24,11 +24,95 @@
   ],
   "items": [
     {
+      "title": "Aide à l’Ukraine : ce que le décret italien autorise en 2027, et ce qui reste à voter",
+      "link": "https://armees.com/italie-ukraine-decret-loi-aide-militaire-2027-parlement/",
+      "pubDate": "2027-01-01T17:53:09.000Z",
+      "description": "Le décret-loi italien n° 245, publié le 31 décembre 2026 et entré en vigueur le 1er janvier 2027, proroge jusqu’à la fin de l’année le cadre d’autorisation des cessions à l’Ukraine, sous condition d’un acte d’orientation du Parlement. Il ne vaut ni décision de nouvelle livraison ni confirmation de son exécution.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "École des pupilles de l’Air et de l’Espace : préparer sa candidature pour 2027",
+      "link": "https://armees.com/prepa-militaire-pupilles-air-grenoble/",
+      "pubDate": "2027-01-01T14:49:35.000Z",
+      "description": "Filières, candidature, critères, calendrier et préparation scolaire pour entrer en prépa militaire à l’École des pupilles de l’Air et de l’Espace après la terminale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Lycée naval de Brest : trois parcours scientifiques après le bac en 2027",
+      "link": "https://armees.com/prepa-militaire-lycee-naval-brest/",
+      "pubDate": "2027-01-01T14:49:32.000Z",
+      "description": "Filières, candidature, critères, calendrier et préparation scolaire pour entrer en prépa militaire au lycée naval de Brest après la terminale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Lycée militaire d’Autun : choisir sa prépa sur Parcoursup en 2027",
+      "link": "https://armees.com/prepa-militaire-autun/",
+      "pubDate": "2027-01-01T14:49:28.000Z",
+      "description": "Filières, candidature, critères, calendrier et préparation scolaire pour entrer en prépa militaire au lycée militaire d’Autun après la terminale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Lycée militaire d’Aix-en-Provence : six parcours après le bac en 2027",
+      "link": "https://armees.com/prepa-militaire-aix-en-provence/",
+      "pubDate": "2027-01-01T14:49:17.000Z",
+      "description": "Filières, candidature, critères, calendrier et préparation scolaire pour entrer en prépa militaire au lycée militaire d’Aix-en-Provence après la terminale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prytanée national militaire de La Flèche : quelles prépas en 2027 ?",
+      "link": "https://armees.com/prepa-militaire-prytanee-la-fleche/",
+      "pubDate": "2027-01-01T14:49:12.000Z",
+      "description": "Filières, candidature, critères, calendrier et préparation scolaire pour entrer en prépa militaire au Prytanée national militaire de La Flèche après la terminale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prépa militaire à Saint-Cyr-l’École : candidater sur Parcoursup en 2027",
+      "link": "https://armees.com/prepa-militaire-saint-cyr-ecole/",
+      "pubDate": "2027-01-01T14:49:08.000Z",
+      "description": "Filières, candidature, critères, calendrier et préparation scolaire pour entrer en prépa militaire à Saint-Cyr-l’École après la terminale.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prépa militaire 2027 : un planning scolaire de quatre semaines avant Parcoursup",
+      "link": "https://armees.com/prepa-militaire-organisation-parcoursup-2027/",
+      "pubDate": "2027-01-01T14:49:04.000Z",
+      "description": "Quatre semaines de révisions et de préparation de l’orientation : checklist, planning adaptable et calendrier Parcoursup.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prépa militaire : apprendre à lire et argumenter en terminale",
+      "link": "https://armees.com/prepa-militaire-francais-dissertation-lecture/",
+      "pubDate": "2027-01-01T14:48:59.000Z",
+      "description": "Exercices originaux de compréhension, dissertation et fiche de lecture, avec correction indicative pour le passage en prépa.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prépa militaire : trois exercices de maths pour tester son niveau en terminale",
+      "link": "https://armees.com/prepa-militaire-maths-exercices-terminale/",
+      "pubDate": "2027-01-01T14:48:56.000Z",
+      "description": "Trois exercices originaux de fonctions, suites et probabilités avec corrigés et méthode de révision, pour préparer le passage du lycée à la prépa.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Prépa militaire 2027 : les six lycées de la Défense et le calendrier Parcoursup",
+      "link": "https://armees.com/prepa-militaire-parcoursup-2027/",
+      "pubDate": "2027-01-01T14:48:47.000Z",
+      "description": "Terminale : comparez les six prépas militaires, les filières MPSI, PCSI, ECG, Lettres et CPES, les étapes Parcoursup et la préparation scolaire.",
+      "sourceKey": "armees_com"
+    },
+    {
       "title": "Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili",
       "link": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
       "pubDate": "2027-01-01T12:21:09.000Z",
       "description": "Depuis ses succès aux Pays-Bas et en Indonésie avec, respectivement, la commande de quatre Blacksword Barracuda et celle de deux Scorpène Evolved, Naval Group n’a plus réussi à décrocher la moindre commande de sous-marins à l’exportation. L’industriel français a en effet été rapidement écarté du Programme de sous-marins canadiens de patrouille [douze unités prévues], avant...\nCet article Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
+    },
+    {
+      "title": "Guerre en Ukraine : le vœu de paix de Tugan Sokhiev au concert du Nouvel An de Vienne",
+      "link": "https://armees.com/guerre-en-ukraine-le-voeu-de-paix-de-tugan-sokhiev-au-concert-du-nouvel-an-de-vienne/",
+      "pubDate": "2027-01-01T12:17:36.000Z",
+      "description": "Le chef russe a souhaité la paix au monde entier au Musikverein, alors que le choix de lui confier le concert avait conduit des médias publics ukrainiens et baltes à renoncer à leur retransmission.",
+      "sourceKey": "armees_com"
     },
     {
       "title": "Meilleurs vœux pour 2027 !",
@@ -87,95 +171,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Pourquoi l’Allemagne interdit de photographier le siège du BND",
-      "link": "https://armees.com/allemagne-bnd-photos-protection-agents/",
-      "pubDate": "2026-12-31T14:10:00.000Z",
-      "description": "Depuis le 31 décembre 2026, il faut l’autorisation du renseignement extérieur allemand pour prendre une photo souvenir de son siège à Berlin. Les parlementaires se sont particulièrement intéressés à ce qui se passe à la sortie des bureaux.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Kim Jong-un annonce deux nouvelles unités de missiles intercontinentaux pour janvier",
-      "link": "https://armees.com/kim-jong-un-deux-unites-missiles-intercontinentaux-janvier-2027/",
-      "pubDate": "2026-12-31T13:35:00.000Z",
-      "description": "La Corée du Nord exclut de renoncer à son arsenal nucléaire, prévient Kim Jong-un. Le dirigeant donne une date pour la prise d’alerte de deux nouvelles unités, mais garde pour lui le nombre de missiles dont elles disposeront.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pour le réveillon, 82 unités de CRS et de gendarmerie mobile seront engagées",
-      "link": "https://armees.com/reveillon-2027-crs-gendarmerie-mobile-82-unites/",
-      "pubDate": "2026-12-31T12:45:00.000Z",
-      "description": "La France mobilisera 93 000 policiers et gendarmes dans la nuit du 31 décembre 2026 au 1er janvier 2027. En un an, l’effectif annoncé augmente de 3,3 %. Le nombre de compagnies de CRS et d’escadrons de gendarmerie mobile engagés progresse, lui, de 26 %.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "La frégate HMS Glasgow aurait «frôlé la catastrophe» après avoir pris l’eau",
       "link": "https://www.opex360.com/2026/12/31/la-fregate-hms-glasgow-aurait-frole-la-catastrophe-apres-avoir-pris-leau/",
       "pubDate": "2026-12-31T12:06:00.000Z",
       "description": "Le 26 décembre, tête de série de la classe City, la frégate de Type 26 HMS Glasgow a été victime d’une importante voie d’eau alors qu’elle était en cours d’aménagement au chantier naval de Scotstoun, en Écosse. La mise en œuvre de pompes portatives par les pompiers locaux a permis de faire baisser le niveau...\nCet article La frégate HMS Glasgow aurait «frôlé la catastrophe» après avoir pris l’eau est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "À la présidence du Conseil de l’UE, la Lituanie veut plus de moyens pour le flanc oriental",
-      "link": "https://armees.com/lituanie-presidence-conseil-ue-defense-flanc-oriental/",
-      "pubDate": "2026-12-31T10:45:00.000Z",
-      "description": "À compter du 1er janvier 2027, la Lituanie présidera pour six mois le Conseil de l’Union européenne. Vilnius veut obtenir des crédits européens pour la défense aérienne et la lutte contre les drones aux frontières orientales de l’Union.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "L’Iran affirme que 13 navires ont heurté des mines dans le détroit d’Ormuz",
-      "link": "https://armees.com/iran-mines-detroit-ormuz-13-navires-petroliers/",
-      "pubDate": "2026-12-31T10:20:00.000Z",
-      "description": "Sept pétroliers auraient pris feu en deux heures et demie dans la nuit du 30 au 31 décembre 2026, selon Téhéran. Les alertes maritimes disponibles ne permettent de confirmer ni le bilan iranien ni l’origine des explosions.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Turquie : le retrait des S-400 relance l’accès aux F-35",
-      "link": "https://armees.com/turquie-retrait-s400-reintegration-f35-otan/",
-      "pubDate": "2026-12-31T08:30:00.000Z",
-      "description": "Le retrait des systèmes S-400 par la Turquie, officialisé le 30 décembre 2026, résout un différend majeur avec les États-Unis et permettrait la réintégration d'Ankara dans le programme F-35. Cette décision pourrait renforcer l'OTAN contre la Russie.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Pourquoi les aviateurs américains s’entraînent à enquêter sur un attentat nucléaire",
-      "link": "https://armees.com/attentat-nucleaire-aviateurs-fbi-prominent-hunt/",
-      "pubDate": "2026-12-31T08:07:00.000Z",
-      "description": "Deux des unités qui ont participé à Noble Falcon 26, l’exercice d’attribution d’une attaque nucléaire annoncé par le Pentagone, se sont retrouvées en juin dans le Colorado pour un autre exercice, cette fois sous la direction du FBI.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Israël et les États-Unis ont préparé des plans de frappes communes contre l’Iran",
-      "link": "https://armees.com/israel-iran-frappes-communes-tsahal-etats-unis/",
-      "pubDate": "2026-12-31T07:47:00.000Z",
-      "description": "En Israël, Tsahal a relevé son niveau d’alerte. Une source de Belaaz avance même un délai de 24 à 72 heures. Aucune date d’attaque n’a été confirmée et les Israéliens envisagent aussi de devoir se défendre face à une offensive iranienne.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Guerre en Ukraine : Poutine voudrait recruter un million de soldats en 2027",
-      "link": "https://armees.com/guerre-ukraine-poutine-recrutement-million-soldats-russes-2027/",
-      "pubDate": "2026-12-31T07:30:27.000Z",
-      "description": "Vladimir Poutine voudrait faire entrer un million de personnes dans l’armée russe en 2027, selon le commandant ukrainien Robert Brovdi, dit « Madyar ». Pour trouver des volontaires, les régions russes ont déjà augmenté de près d’un tiers la prime moyenne à la signature. Elles en ont pourtant trouvé moins qu’en 2025, d’après les estimations de l’économiste Janis Kluge.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Deux F-16 se percutent sur le tarmac : les pilotes n’avaient même pas décollé, les images de la collision laissent les mécaniciens sans voix",
-      "link": "https://armees.com/deux-f-16-se-percutent-sur-le-tarmac-les-pilotes-navaient-meme-pas-decolle-les-images-de-la-collision-laissent-les-mecaniciens-sans-voix/",
-      "pubDate": "2026-12-31T07:05:00.000Z",
-      "description": "Un simple ordre radio ignoré, deux F-16 en flammes sur le tarmac, et pourtant aucun blessé. Comment une telle collision a-t-elle pu se produire en quelques secondes à peine ?",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les États-Unis interdisent les paris sur leurs opérations militaires, mais sur quels sites ?",
-      "link": "https://armees.com/paris-operations-militaires-americaines-polymarket/",
-      "pubDate": "2026-12-31T07:00:00.000Z",
-      "description": "Le jour où Donald Trump a signé le DEATH BETS Act, on apprenait que 61 comptes récemment ouverts sur Polymarket avaient misé sur des frappes américaines à Cuba. La loi ne couvre pas la plateforme internationale où ces paris ont été enregistrés.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Après les frappes à Cuba, Washington peut-il sanctionner ceux qui défendent La Havane ?",
-      "link": "https://armees.com/frappes-cuba-liberte-expression-opposants-guerre/",
-      "pubDate": "2026-12-31T06:45:00.000Z",
-      "description": "Les Democratic Socialists of America veulent priver le Pentagone des crédits nécessaires à de nouvelles frappes contre Cuba. La Maison-Blanche envisagerait de leur opposer une loi anticommuniste de 1954. La Cour suprême américaine a déjà eu à décider jusqu’où la sécurité nationale permettait de restreindre les droits des opposants à une guerre.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Le Bangladesh commande six hélicoptères d’attaque T129 Atak auprès de la Turquie",
