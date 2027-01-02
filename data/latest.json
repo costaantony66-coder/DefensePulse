@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:59:43.391Z",
+  "generatedAt": "2027-01-02T08:55:54.422Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,48 @@
     }
   ],
   "items": [
+    {
+      "title": "La France prête à envisager l’interception des missiles russes au-dessus de l’Ukraine, selon le chef de l’armée de l’air, provoquant la colère du Kremlin",
+      "link": "https://armees.com/la-france-prete-a-envisager-linterception-des-missiles-russes-au-dessus-de-lukraine-selon-le-chef-de-larmee-de-lair-provoquant-la-colere-du-kremlin/",
+      "pubDate": "2027-01-02T07:05:29.000Z",
+      "description": "La France envisage d'abattre des missiles russes au-dessus de l'Ukraine avant qu'ils n'atteignent l'OTAN. Moscou crie à l'escalade, Varsovie et Helsinki sont déjà partantes. Washington, lui, pose ses conditions.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La police française investit la côte isolée pour ARRÊTER les migrants en petits bateaux essayant de rejoindre la Grande-Bretagne",
+      "link": "https://armees.com/la-police-francaise-investit-la-cote-isolee-pour-arreter-les-migrants-en-petits-bateaux-essayant-de-rejoindre-la-grande-bretagne/",
+      "pubDate": "2027-01-02T06:35:01.000Z",
+      "description": "Les passeurs veulent déplacer leurs routes vers l'ouest de la Manche, mais la police française riposte déjà. Taxi boats traqués, plages surveillées : la traversée clandestine devient un pari de plus en plus risqué.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Frappes en Iran : où les États-Unis ont-ils largué la « mère de toutes les bombes » ?",
+      "link": "https://armees.com/iran-bombe-gbu-43-ile-farsi-fordo/",
+      "pubDate": "2027-01-02T06:28:03.000Z",
+      "description": "Dans la première heure de leur nouvelle offensive contre l’Iran, les États-Unis ont employé une GBU-43, la plus puissante bombe conventionnelle de leur arsenal. La cible désignée par Washington est une île du Golfe utilisée par les Gardiens de la révolution. À plusieurs centaines de kilomètres de là, Téhéran a signalé une attaque contre le site nucléaire souterrain de Fordo.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Iran EN DIRECT : tensions régionales et conséquences civiles, les dernières informations",
+      "link": "https://armees.com/en-direct-iran/",
+      "pubDate": "2027-01-02T06:21:21.000Z",
+      "description": "Les hostilités ont repris entre les États-Unis, Israël et l’Iran. Suivez les développements diplomatiques, les consignes consulaires et les perturbations civiles dans la région.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "La campagne de drones ukrainienne a fait chuter de 89 % le trafic sur la route russe vers la Crimée, selon Madyar",
+      "link": "https://armees.com/la-campagne-de-drones-ukrainienne-a-fait-chuter-de-89-le-trafic-sur-la-route-russe-vers-la-crimee-selon-madyar/",
+      "pubDate": "2027-01-02T06:05:31.000Z",
+      "description": "89 % de trafic en moins sur la route russe vers la Crimée : une seule opération de drones ukrainiens derrière ce chiffre. Son nom de code ? « Griffin's Claws ». L'histoire complète révèle bien plus.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Gendarmerie : combien de places pour devenir officier en 2027 ?",
+      "link": "https://armees.com/gendarmerie-officiers-concours-places-recrutement-2027/",
+      "pubDate": "2027-01-02T01:00:52.000Z",
+      "description": "Un arrêté publié au Journal officiel le 31 décembre 2026 fixe les plafonds de places pour plusieurs voies de recrutement des officiers de gendarmerie en 2027. Certaines offrent des dizaines de places, deux n’en offrent aucune. Pour les candidats extérieurs, des inscriptions restent possibles jusqu’au 8 janvier.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Iran : que reste-t-il du projet de réunion régionale annoncé à Téhéran ?",
       "link": "https://armees.com/iran-reunion-regionale-teheran-diplomatie-janvier-2027/",
@@ -94,27 +136,6 @@
       "sourceKey": "armees_com"
     },
     {
-      "title": "Prépa militaire : apprendre à lire et argumenter en terminale",
-      "link": "https://armees.com/prepa-militaire-francais-dissertation-lecture/",
-      "pubDate": "2027-01-01T14:48:59.000Z",
-      "description": "Exercices originaux de compréhension, dissertation et fiche de lecture, avec correction indicative pour le passage en prépa.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Prépa militaire : trois exercices de maths pour tester son niveau en terminale",
-      "link": "https://armees.com/prepa-militaire-maths-exercices-terminale/",
-      "pubDate": "2027-01-01T14:48:56.000Z",
-      "description": "Trois exercices originaux de fonctions, suites et probabilités avec corrigés et méthode de révision, pour préparer le passage du lycée à la prépa.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Prépa militaire 2027 : les six lycées de la Défense et le calendrier Parcoursup",
-      "link": "https://armees.com/prepa-militaire-parcoursup-2027/",
-      "pubDate": "2027-01-01T14:48:47.000Z",
-      "description": "Terminale : comparez les six prépas militaires, les filières MPSI, PCSI, ECG, Lettres et CPES, les étapes Parcoursup et la préparation scolaire.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili",
       "link": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
       "pubDate": "2027-01-01T12:21:09.000Z",
@@ -122,32 +143,11 @@
       "sourceKey": "opex"
     },
     {
-      "title": "Guerre en Ukraine : le vœu de paix de Tugan Sokhiev au concert du Nouvel An de Vienne",
-      "link": "https://armees.com/guerre-en-ukraine-le-voeu-de-paix-de-tugan-sokhiev-au-concert-du-nouvel-an-de-vienne/",
-      "pubDate": "2027-01-01T12:17:36.000Z",
-      "description": "Le chef russe a souhaité la paix au monde entier au Musikverein, alors que le choix de lui confier le concert avait conduit des médias publics ukrainiens et baltes à renoncer à leur retransmission.",
-      "sourceKey": "armees_com"
-    },
-    {
       "title": "Meilleurs vœux pour 2027 !",
       "link": "https://www.opex360.com/2027/01/01/meilleurs-voeux-pour-2027/",
       "pubDate": "2027-01-01T10:33:22.000Z",
       "description": "Voici donc 2027, qui promet d’être tout aussi agitée que l’année que nous venons de quitter : celle-ci a eu le mauvais goût de ne rien finir. Conflits qui s’éternisent, trêves qui n’ont de cesse de se rompre, tensions par-ci par-là, des alliances qui grincent… Bref, le monde est devenu un champ de manœuvres où...\nCet article Meilleurs vœux pour 2027 ! est apparu en premier sur Zone Militaire.",
       "sourceKey": "opex"
-    },
-    {
-      "title": "Le cargo Vega Philippa mis en sécurité à Saint-Nazaire après l’intervention de la Marine nationale",
-      "link": "https://armees.com/vega-philippa-remorquage-marine-nationale-saint-nazaire/",
-      "pubDate": "2027-01-01T09:53:27.000Z",
-      "description": "Le cargo, victime d’une panne électrique le 30 décembre 2026 au large de la Vendée, a été remorqué jusqu’à Saint-Nazaire le 31 décembre. L’opération coordonnée par la préfecture maritime a mobilisé des moyens civils et militaires. Le navire doit encore être réparé.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Les défenses aériennes ont abattu près de tous les missiles de croisière et deux des 15 missiles balistiques pendant l’attaque massive de la Russie, selon l’Armée de l’air",
-      "link": "https://armees.com/les-defenses-aeriennes-ont-abattu-pres-de-tous-les-missiles-de-croisiere-et-deux-des-15-missiles-balistiques-pendant-lattaque-massive-de-la-russie-selon-larmee-de-lair/",
-      "pubDate": "2027-01-01T07:05:59.000Z",
-      "description": "223 mineurs piégés sous terre, un mort à Boryspil, des missiles nord-coréens pointés du doigt : quelques heures avant la trêve, la Russie a frappé fort. Les détails glaçants de cette nuit d'attaque.",
-      "sourceKey": "armees_com"
     },
     {
       "title": "Les escadrons d’A400M de l’armée de l’Air & de l’Espace vont tous suivre une instruction «grand froid»",
