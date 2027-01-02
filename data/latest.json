@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:07:14.661Z",
+  "generatedAt": "2027-01-02T01:59:43.391Z",
   "sources": [
     {
       "key": "opex",
@@ -23,6 +23,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Iran : que reste-t-il du projet de réunion régionale annoncé à Téhéran ?",
+      "link": "https://armees.com/iran-reunion-regionale-teheran-diplomatie-janvier-2027/",
+      "pubDate": "2027-01-01T23:51:35.000Z",
+      "description": "Le 1er janvier 2027, l’Iran a annoncé vouloir réunir à Téhéran les ministres des Affaires étrangères de cinq pays de la région. La reprise annoncée des frappes américaines et israéliennes rend incertain le maintien de cette initiative diplomatique.",
+      "sourceKey": "armees_com"
+    },
+    {
+      "title": "Ukraine : 3 681 prisonniers rentrés en 2026 grâce aux échanges, et 57 autres libérations",
+      "link": "https://armees.com/ukraine-bilan-echanges-prisonniers-2026-3681-retours/",
+      "pubDate": "2027-01-01T20:50:42.000Z",
+      "description": "Le ministère ukrainien de la Défense dresse, le 31 décembre 2026, le bilan de neuf échanges de prisonniers. Près de la moitié des retours ainsi recensés ont eu lieu en décembre. Mais ce n’est pas encore le chiffre total des Ukrainiens libérés dans l’année.",
+      "sourceKey": "armees_com"
+    },
     {
       "title": "Aide à l’Ukraine : ce que le décret italien autorise en 2027, et ce qui reste à voter",
       "link": "https://armees.com/italie-ukraine-decret-loi-aide-militaire-2027-parlement/",
@@ -133,20 +147,6 @@
       "link": "https://armees.com/les-defenses-aeriennes-ont-abattu-pres-de-tous-les-missiles-de-croisiere-et-deux-des-15-missiles-balistiques-pendant-lattaque-massive-de-la-russie-selon-larmee-de-lair/",
       "pubDate": "2027-01-01T07:05:59.000Z",
       "description": "223 mineurs piégés sous terre, un mort à Boryspil, des missiles nord-coréens pointés du doigt : quelques heures avant la trêve, la Russie a frappé fort. Les détails glaçants de cette nuit d'attaque.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Musk a modifié sa position sur l’accès à Starlink en Ukraine après les menaces du Kremlin",
-      "link": "https://armees.com/musk-a-modifie-sa-position-sur-lacces-a-starlink-en-ukraine-apres-les-menaces-du-kremlin/",
-      "pubDate": "2027-01-01T06:35:07.000Z",
-      "description": "Starlink bridé, drones aveugles, menaces du Kremlin contre Musk : derrière les restrictions imposées à l'Ukraine se cache un bras de fer diplomatique explosif entre Washington, Kiev et Moscou, avec SpaceX pris en étau.",
-      "sourceKey": "armees_com"
-    },
-    {
-      "title": "Polonais en état d’alerte avec des chasseurs mobilisés, la Finlande reste vigilante après de fortes frappes russes",
-      "link": "https://armees.com/polonais-en-etat-dalerte-avec-des-chasseurs-mobilises-la-finlande-reste-vigilante-apres-de-fortes-frappes-russes/",
-      "pubDate": "2027-01-01T06:05:27.000Z",
-      "description": "Un missile russe trente minutes dans le ciel finlandais, un avion de reconnaissance sans plan de vol, des excuses rares de Poutine. Entre Varsovie et Helsinki, la tension monte d'un cran dangereux.",
       "sourceKey": "armees_com"
     },
     {
